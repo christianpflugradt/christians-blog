@@ -1,0 +1,18 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    permissions:
+      contents: read
+      id-token: write
+    uses: christianpflugradt/repository-catalog/.github/workflows/ci-check.yml@d43755a800bdb84e0469ccc3a6fe579a4b43f1f2 # updates/workflows/ci
+    secrets:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GATEWAY_URL: ${{ secrets.GATEWAY_URL }}
