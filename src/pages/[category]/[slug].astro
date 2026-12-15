@@ -1,16 +1,17 @@
 ---
 import { render } from "astro:content";
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import Base from "../../layouts/Base.astro";
-import { formatDate, getPosts } from "../../lib/blog";
+import { formatDate, getPosts, teaser } from "../../lib/blog";
 
 export async function getStaticPaths() {
   return (await getPosts()).map((post) => ({ params: { category: post.data.category, slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
+const preview = post.data.image && (await getImage({ src: post.data.image, width: 1200, format: "jpg" }));
 ---
-<Base title={post.data.title}>
+<Base title={post.data.title} description={teaser(post.body)} image={preview ? new URL(preview.src, Astro.site).href : undefined} type="article">
   <article class="article">
     <header>
       <h1>{post.data.title}</h1>

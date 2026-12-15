@@ -3,10 +3,11 @@ import "../styles/global.css";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import { categories } from "../lib/blog";
 
-interface Props { title: string; description?: string }
-const { title, description } = Astro.props;
+interface Props { title: string; description?: string; image?: string; type?: "website" | "article"; noindex?: boolean }
+const { title, description, image, type = "website", noindex = false } = Astro.props;
 const pageTitle = title === "Christians Blog" ? title : `${title} – Christians Blog`;
 const path = Astro.url.pathname;
+const canonical = new URL(path, Astro.site);
 ---
 <!doctype html>
 <html lang="de">
@@ -16,7 +17,16 @@ const path = Astro.url.pathname;
     <meta name="color-scheme" content="light dark" />
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
-    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:site_name" content="Christians Blog" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:url" content={canonical} />
+    {description && <meta property="og:description" content={description} />}
+    {image && <meta property="og:image" content={image} />}
+    <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
     <script is:inline>
       (() => {
         const root = document.documentElement;

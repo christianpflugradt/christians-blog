@@ -16,3 +16,21 @@ export async function getPosts(): Promise<Post[]> {
 
 export const formatDate = (date: Date) =>
   date.toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+const markup = /^([#>|`-]|\*\s|\d+\.|!\[|<)/;
+
+export function teaser(body = "", max = 160): string | undefined {
+  const paragraph = body
+    .split(/\n\s*\n/)
+    .map((block) => block.trim())
+    .find((block) => block && !markup.test(block) && !block.endsWith("](../README.md)"));
+  if (!paragraph) return undefined;
+  const text = paragraph
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\*+|`+/g, "")
+    .replace(/<[^>]+>/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return text.length <= max ? text : `${text.slice(0, max).replace(/\s+\S*$/, "")}…`;
+}
