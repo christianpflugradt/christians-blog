@@ -1,2 +1,16 @@
+include = [
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/repository-conventions/mise.toml?ref=d43755a800bdb84e0469ccc3a6fe579a4b43f1f2",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/security/mise.toml?ref=d43755a800bdb84e0469ccc3a6fe579a4b43f1f2",
+]
+
 [tools]
-node = "26"
+"github:please-behave/cli" = "4.1.0"
+node = "26.15.0"
+
+[tasks.setup]
+description = "Fetch the locked npm dependencies for CI and Git hooks"
+run = "npm ci --ignore-scripts"
+
+[tasks.format]
+description = "Format all source files"
+run = "echo 'No formatter configured'"
