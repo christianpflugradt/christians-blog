@@ -1,31 +1,11 @@
 # Christians Blog
 
-Source of [christians-blog.pflugradts.de](https://christians-blog.pflugradts.de/), a German-language blog about software development: architecture, methodologies, tools and programming languages.
+Mein Blog über Softwareentwicklung, erreichbar unter [christians-blog.pflugradts.de](https://christians-blog.pflugradts.de/). Die Artikel sind zwischen 2019 und 2025 entstanden. Neue Beiträge sind nicht geplant, das Repository halte ich aber aktuell.
 
-## Reading the content
+Die Artikel lassen sich auch hier als Markdown lesen. Einstieg ist die [Artikelübersicht](src/content/posts/README.md).
 
-The articles are plain Markdown, so you can read them right here on GitHub without building anything:
+Fehler gefunden? Dann gern ein Issue anlegen.
 
-- `src/content/posts/<slug>/index.md` is one article, with its images next to it. Category, tags and header image are in the front matter.
-- `src/content/pages/<slug>/index.md` are the static pages (about, contact, imprint, privacy).
+## Lizenz
 
-Or read the rendered blog at [christians-blog.pflugradts.de](https://christians-blog.pflugradts.de/), served by GitHub Pages.
-
-## How it works
-
-The Markdown files are the single source of truth. [Astro](https://astro.build/) turns them into a static site, and a GitHub Actions workflow publishes it to GitHub Pages on every push to `main`. The old WordPress URLs are kept (`/<category>/<slug>/`), so existing links keep working.
-
-## Working on it
-
-Requires Node.js (the version is pinned in `mise.toml`).
-
-```bash
-npm install
-npm run dev
-```
-
-`npm run build` produces the static site in `dist/`.
-
-## License
-
-The articles and images are © Christian Pflugradt, all rights reserved. Please link to an article rather than copying it.
+Die Artikel sind © Christian Pflugradt, alle Rechte vorbehalten.
