@@ -81,7 +81,7 @@ aspektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/lisp/virtuallet.lisp) geht es direkt zum Lisp-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/lisp/virtuallet.lisp) geht es direkt zum Lisp-Code von virtuallet auf GitLab.
 
 - [Webseite von SBCL (Steel Bank Common Lisp)](http://www.sbcl.org/)
 - [Liste von Common Lisp Programmen im CLiki](https://cliki.net/application)

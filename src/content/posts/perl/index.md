@@ -137,6 +137,6 @@ aspektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/perl/virtuallet.pl) geht es direkt zum Perl-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/perl/virtuallet.pl) geht es direkt zum Perl-Code von virtuallet auf GitLab.
 
 - [Vordefinierte Variablen in Perl](https://perldoc.perl.org/perlvar)

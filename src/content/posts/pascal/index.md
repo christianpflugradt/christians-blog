@@ -169,6 +169,6 @@ objektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/pascal/virtuallet.pp) geht es direkt zum Pascal-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/pascal/virtuallet.pp) geht es direkt zum Pascal-Code von virtuallet auf GitLab.
 
 - [Webseite von Free Pascal](https://www.freepascal.org/)

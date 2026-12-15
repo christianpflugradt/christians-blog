@@ -84,6 +84,6 @@ Der Übergang zu Scala 3 brachte viele Änderungen, wodurch sich das Ökosystem 
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/scala/virtuallet.scala) geht es direkt zum Scala-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/scala/virtuallet.scala) geht es direkt zum Scala-Code von virtuallet auf GitLab.
 
 [Interview mit Martin Odersky zur Entstehung von Scala](https://www.artima.com/articles/the-origins-of-scala)

@@ -98,7 +98,7 @@ Zwei Designentscheidungen von Dart gefallen mir nicht so sehr: Während man z.B.
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/dart/virtuallet.dart) geht es direkt zum Dart-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/dart/virtuallet.dart) geht es direkt zum Dart-Code von virtuallet auf GitLab.
 
 - [Dart 2 migration guide](https://dart.dev/articles/archive/dart-2)
 - [Dart 3 migration guide](https://dart.dev/resources/dart-3-migration)

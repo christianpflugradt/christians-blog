@@ -131,4 +131,3 @@ assertThat(catchThrowable(() -> { throw new RuntimeException("BAMM"); }))
 ```
 
 - [AssertJ-Dokumentation auf GitHub](https://assertj.github.io/doc/)
-- [AssertJ in PwMan3](/assertj-in-passbird/)

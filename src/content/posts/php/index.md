@@ -99,7 +99,7 @@ aspektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/php/virtuallet.php) geht es direkt zum Groovy-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/php/virtuallet.php) geht es direkt zum Groovy-Code von virtuallet auf GitLab.
 
 - [Geschichte von PHP von Rasmus Lerdorf](http://web.archive.org/web/20130729204354id_/http://itc.conversationsnetwork.org/shows/detail3298.html)
 - [Dokumentation der php.ini](https://www.php.net/manual/de/ini.php)

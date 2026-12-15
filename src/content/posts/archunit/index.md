@@ -80,4 +80,3 @@ Um ein eigenes Predicate oder eine Condition zu schreiben, wird eine generisch t
 -   ArchUnit kann verifizieren, dass alle Klassen in einem bestimmten Package einen dazugehörigen UnitTest haben, oder es etwa zu allen Repositories einen entsprechenden IntegrationTest gibt.
 
 - [Webseite von ArchUnit](https://www.archunit.org/)
-- [ArchUnit in PwMan3](/archunit-in-passbird/)

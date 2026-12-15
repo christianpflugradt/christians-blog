@@ -137,4 +137,4 @@ Auch wenn BASIC sich auf die Fahne schreibt, besonders einfach zu sein, wird Fre
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/freebasic/virtuallet.bas) geht es direkt zum FreeBASIC-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/freebasic/virtuallet.bas) geht es direkt zum FreeBASIC-Code von virtuallet auf GitLab.

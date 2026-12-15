@@ -88,7 +88,7 @@ aspektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/javascript/virtuallet.js) geht es direkt zum JavaScript-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/javascript/virtuallet.js) geht es direkt zum JavaScript-Code von virtuallet auf GitLab.
 
 - [](https://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html)[Multithreading in Node.js (experimentell)](https://nodejs.org/en/blog/release/v10.5.0/)  
 [wtf.js - Eigenheiten von JavaScript](https://wtfjs.com/)  

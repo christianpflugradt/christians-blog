@@ -312,5 +312,3 @@ public void shouldRejectBestellungIfMengeIsZero() {
 ```
 
 Faker und Fake-Objekte dienen ausschließlich dem Schreiben von Tests und gehören daher in den Testzweig. Im produktiven Code haben sie nichts verloren.
-
-- [Faker in PwMan3](/faker-in-passbird/)

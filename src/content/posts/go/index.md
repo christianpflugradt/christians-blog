@@ -97,7 +97,7 @@ aspektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/go/virtuallet.go) geht es direkt zum Go-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/go/virtuallet.go) geht es direkt zum Go-Code von virtuallet auf GitLab.
 
 - [Blogartikel von Rob Pike zur Entstehung von Go](https://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html)
 - [Liste mit Unternehmen, die intern Go einsetzen](https://github.com/golang/go/wiki/GoUsers)

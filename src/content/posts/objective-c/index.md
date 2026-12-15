@@ -65,4 +65,4 @@ Objective-C ist plattformspezifisch. Während die Entwicklung unter und für Lin
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/objective-c/virtuallet.m) geht es direkt zum Objective-C-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/objective-c/virtuallet.m) geht es direkt zum Objective-C-Code von virtuallet auf GitLab.

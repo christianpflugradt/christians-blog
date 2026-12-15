@@ -137,7 +137,7 @@ aspektorientiert |
 
 ## virtuallet
 
-virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/kotlin/virtuallet.kt) geht es direkt zum Kotlin-Code von virtuallet auf GitLab. [Hier](/referenzprojekt/) gibt es weitere Infos zu virtuallet.
+virtuallet ist ein kleines Programm von mir, welches ich in diversen Programmiersprachen implementiert habe. [Hier](https://gitlab.com/christianpflugradt/virtuallet/-/blob/main/kotlin/virtuallet.kt) geht es direkt zum Kotlin-Code von virtuallet auf GitLab.
 
 - [Android wird Kotlin-First](https://developer.android.com/kotlin/first)
 - [The Billion Dollar Mistake](https://hinchman-amanda.medium.com/null-pointer-references-the-billion-dollar-mistake-1e616534d485)
