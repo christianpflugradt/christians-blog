@@ -8,4 +8,4 @@ Fehler gefunden? Dann gern ein Issue anlegen.
 
 ## Lizenz
 
-Die Artikel sind © Christian Pflugradt, alle Rechte vorbehalten.
+Die Texte der Artikel stehen unter [CC BY-NC-ND 4.0](LICENSE-CONTENT), © Christian Pflugradt. Der Quellcode der Website steht unter [Apache-2.0](LICENSE).
