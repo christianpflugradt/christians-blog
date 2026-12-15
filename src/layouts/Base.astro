@@ -18,6 +18,8 @@ const canonical = new URL(path, Astro.site);
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     {noindex && <meta name="robots" content="noindex" />}
     <meta property="og:site_name" content="Christians Blog" />
     <meta property="og:locale" content="de_DE" />
