@@ -1,0 +1,58 @@
+---
+import "../styles/global.css";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import { categories } from "../lib/blog";
+
+interface Props { title: string; description?: string }
+const { title, description } = Astro.props;
+const pageTitle = title === "Christians Blog" ? title : `${title} – Christians Blog`;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{pageTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        let stored;
+        try { stored = localStorage.getItem("blog-theme"); } catch {}
+        const system = matchMedia("(prefers-color-scheme: dark)");
+        const apply = () => { root.dataset.theme = stored === "light" || stored === "dark" ? stored : system.matches ? "dark" : "light"; };
+        apply();
+        system.addEventListener("change", () => { if (!stored) apply(); });
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-top">
+          <a class="site-brand" href="/"><strong>Christians Blog</strong></a>
+          <ThemeToggle />
+        </div>
+        <nav class="chips" aria-label="Kategorien">
+          <a class="chip" href="/" aria-current={path === "/" ? "page" : undefined}>Alle</a>
+          {categories.map((c) => (
+            <a class="chip" href={`/category/${c.slug}/`} aria-current={path === `/category/${c.slug}/` ? "page" : undefined}>{c.name}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main class="container"><slot /></main>
+    <footer class="site-footer">
+      <div class="container">
+        <a href="/ueber-mich/">Über mich</a>
+        <a href="/kontakt/">Kontakt</a>
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+        <a href="https://pflugradts.de/">Pflugradts Lab</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+---
+---
+<button class="icon-button" type="button" data-theme-toggle aria-label="Zum hellen Theme wechseln">
+  <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4" />
+    <path d="M12 2.5v2.25m0 14.5v2.25M2.5 12h2.25m14.5 0h2.25M5.3 5.3l1.6 1.6m10.2 10.2 1.6 1.6m0-13.4-1.6 1.6M6.9 17.1l-1.6 1.6" />
+  </svg>
+  <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M20.7 14.3a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z" />
+  </svg>
+</button>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>("[data-theme-toggle]")!;
+  const root = document.documentElement;
+
+  const label = () => {
+    button.setAttribute("aria-label", root.dataset.theme === "dark" ? "Zum hellen Theme wechseln" : "Zum dunklen Theme wechseln");
+  };
+  label();
+
+  button.addEventListener("click", () => {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem("blog-theme", next);
+    } catch {
+      // the choice then applies to this page only
+    }
+    label();
+  });
+</script>

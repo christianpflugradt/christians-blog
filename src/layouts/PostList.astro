@@ -1,0 +1,9 @@
+---
+import PostCard from "../components/PostCard.astro";
+import type { Post } from "../lib/blog";
+
+interface Props { posts: Post[] }
+---
+<ul class="post-list">
+  {Astro.props.posts.map((post, index) => <PostCard post={post} first={index === 0} />)}
+</ul>

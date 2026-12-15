@@ -1,0 +1,19 @@
+---
+import { Image } from "astro:assets";
+import { categories, formatDate, postPath, type Post } from "../lib/blog";
+
+interface Props { post: Post; first?: boolean }
+const { post, first = false } = Astro.props;
+const category = categories.find((c) => c.slug === post.data.category);
+---
+<li class="card">
+  {post.data.image && (
+    <Image class="card-image" src={post.data.image} alt="" widths={[400, 800]} sizes="(min-width: 52rem) 50rem, 100vw" loading={first ? "eager" : "lazy"} />
+  )}
+  <div class="card-body">
+    <p class="eyebrow">{category?.name ?? post.data.category}</p>
+    <h2><a href={postPath(post)}>{post.data.title}</a></h2>
+    <p>{post.data.description}</p>
+    <p class="meta muted">{formatDate(post.data.date)}</p>
+  </div>
+</li>

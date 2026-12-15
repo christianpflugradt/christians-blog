@@ -1,0 +1,16 @@
+---
+import type { GetStaticPaths } from "astro";
+import Base from "../layouts/Base.astro";
+import PostList from "../layouts/PostList.astro";
+import { getPosts } from "../lib/blog";
+
+export const getStaticPaths = (async ({ paginate }) => paginate(await getPosts(), { pageSize: 10 })) satisfies GetStaticPaths;
+const { page } = Astro.props;
+---
+<Base title="Christians Blog">
+  <PostList posts={page.data} />
+  <nav class="pager" aria-label="Seiten">
+    {page.url.prev ? <a class="chip" href={page.url.prev}>← Neuere Beiträge</a> : <span />}
+    {page.url.next ? <a class="chip" href={page.url.next}>Ältere Beiträge →</a> : <span />}
+  </nav>
+</Base>

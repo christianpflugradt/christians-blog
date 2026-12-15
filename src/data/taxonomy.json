@@ -1,0 +1,84 @@
+{
+  "categories": [
+    {
+      "slug": "allgemein",
+      "name": "Allgemein",
+      "description": ""
+    },
+    {
+      "slug": "architektur",
+      "name": "Architektur",
+      "description": "Architektur beschreibt Struktur und Zusammenspiel von Komponenten innerhalb einer Software oder eines verteilten Systems. Architekturentscheidungen sind oftmals diejenigen Entscheidungen, die später nur noch mit hohem Kosten-/Zeitaufwand oder Risiko geändert werden können."
+    },
+    {
+      "slug": "entwicklung",
+      "name": "Entwicklung",
+      "description": "Hier beleuchte ich alles, was die Software-Entwicklung im Kleinen betrifft: Paradigmen, Sprachkonstrukte, Syntaxen und Entwurfsmuster"
+    },
+    {
+      "slug": "methodiken",
+      "name": "Methodiken",
+      "description": "Methodiken sind Vorgehensweisen zum Umgang mit Problemstellungen. Sie können oftmals auch außerhalb der IT angewandt werden und behalten trotz des rasanten technischen Fortschritts über längere Zeit ihre Gültigkeit."
+    },
+    {
+      "slug": "programmiersprachen",
+      "name": "Programmiersprachen",
+      "description": "Eine Programmiersprache erlaubt die Umsetzung von Datenstrukturen und Algorithmen im Rahmen ihrer Syntax. Pascal, JavaScript und TypeScript sind Programmiersprachen - Delphi, Angular und React nicht."
+    },
+    {
+      "slug": "werkzeuge",
+      "name": "Werkzeuge",
+      "description": "Werkzeuge liegen als eigenständige Software oder einbindbare Bibliotheken vor und kommen in der modernen Softwareentwicklung zum Einsatz."
+    }
+  ],
+  "tags": [
+    {
+      "slug": "dokumentation",
+      "name": "Dokumentation"
+    },
+    {
+      "slug": "domain-driven-design",
+      "name": "DDD"
+    },
+    {
+      "slug": "entscheidungsfindung",
+      "name": "Entscheidungsfindung"
+    },
+    {
+      "slug": "funktionale-programmierung",
+      "name": "Funktionale Programmierung"
+    },
+    {
+      "slug": "inversion-of-control",
+      "name": "IoC"
+    },
+    {
+      "slug": "java",
+      "name": "Java"
+    },
+    {
+      "slug": "microservices",
+      "name": "Microservices"
+    },
+    {
+      "slug": "objektorientierte-programmierung",
+      "name": "OOP"
+    },
+    {
+      "slug": "prozedurale-programmierung",
+      "name": "Prozedurale Programmierung"
+    },
+    {
+      "slug": "tests",
+      "name": "Tests"
+    },
+    {
+      "slug": "unix",
+      "name": "Unix"
+    },
+    {
+      "slug": "web",
+      "name": "Web"
+    }
+  ]
+}
