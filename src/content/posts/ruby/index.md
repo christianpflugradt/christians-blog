@@ -3,10 +3,10 @@ title: "Ruby"
 date: 2020-12-20T23:59:00
 updated: 2025-03-23T15:18:39
 category: "programmiersprachen"
-tags: []
-description: "Ruby ist eine plattformunabhängige, interpretierte, dynamisch typisierte, inhärent objektorientierte Programmiersprache, die auch prozedural, funktional und aspektorientiert …"
 image: "./Untitled-design24.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Ruby ist eine plattformunabhängige, interpretierte, dynamisch typisierte, inhärent objektorientierte Programmiersprache, die auch prozedural, funktional und aspektorientiert eingesetzt werden kann. Ruby ist Anfang der 1990er Jahre vom Japaner *Yukihiro „Matz“ Matsumoto* entwickelt worden. Der Name Ruby ist eine Anspielung auf die Sprache [Perl](../perl/index.md).
 

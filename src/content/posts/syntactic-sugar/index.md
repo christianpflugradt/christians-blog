@@ -3,10 +3,10 @@ title: "Syntactic Sugar"
 date: 2021-12-05T23:59:00
 updated: 2022-09-23T15:48:01
 category: "entwicklung"
-tags: []
-description: "Syntactic Sugar, zu Deutsch syntaktischer Zucker, ist diejenige Syntaxerweiterung einer Programmiersprache, die eine alternative Schreibweise ermöglicht, dabei aber keine neue …"
 image: "./Untitled-design12.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Syntactic Sugar, zu Deutsch syntaktischer Zucker, ist diejenige Syntaxerweiterung einer Programmiersprache, die eine alternative Schreibweise ermöglicht, dabei aber keine neue Funktionalität einführt. Das Ziel von Syntactic Sugar ist es, Code expliziter zu machen bzw. die Lesbarkeit zu verbessern. Eine Syntaxerweiterung kann als Syntactic Sugar bezeichnet werden, wenn sich der Code auch gleichbedeutend mit der vorherigen Syntax schreiben lässt.
 

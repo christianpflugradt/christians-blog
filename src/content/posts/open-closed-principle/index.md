@@ -3,10 +3,10 @@ title: "Open-Closed Principle"
 date: 2020-05-24T23:59:00
 updated: 2021-12-12T16:17:43
 category: "entwicklung"
-tags: ["objektorientierte-programmierung"]
-description: "Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag."
 image: "./Untitled-design8.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 *Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag.*
 

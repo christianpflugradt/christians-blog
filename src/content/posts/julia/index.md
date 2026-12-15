@@ -3,10 +3,10 @@ title: "Julia"
 date: 2023-01-29T23:59:00
 updated: 2024-01-10T10:46:39
 category: "programmiersprachen"
-tags: []
-description: "Julia ist eine prozedurale Sprache mit Multimethoden, funktionalen Merkmalen und Makros zur aspektorientierten Programmierung. Julia wurde von den US-amerikanischen bzw. indischen …"
 image: "./Untitled-design4.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Julia ist eine prozedurale Sprache mit Multimethoden, funktionalen Merkmalen und Makros zur aspektorientierten Programmierung. Julia wurde von den US-amerikanischen bzw. indischen Informatikern *Jeff Bezanson*, *Stefan Karpinski*, *Viral B. Shah* und *Alan Edelman* erfunden. Die Sprache ist seit 2009 in der Entwicklung. Das erste Release erschien 2012. Im Jahr 2018 wurden sowohl die Version 0.7 als auch 1.0 veröffentlicht. Der Name der Sprache wurde laut *Karpinski* einfach aus ästhetischen Gesichtspunkten gewählt und hat keine weitere Bewandtnis.
 

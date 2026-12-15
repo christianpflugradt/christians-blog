@@ -3,9 +3,9 @@ title: "Umbenennung Kategorie „Entwurfsmuster“"
 date: 2023-10-22T23:59:00
 updated: 2023-10-23T08:43:22
 category: "allgemein"
-tags: []
-description: "Gute Namen für Kategorien zu finden, ist gar nicht so einfach, denn letztlich ist Schubladendenken genau das, was ich eigentlich nicht möchte. Trotzdem ist es mir wichtig, …"
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Gute Namen für Kategorien zu finden, ist gar nicht so einfach, denn letztlich ist Schubladendenken genau das, was ich eigentlich nicht möchte. Trotzdem ist es mir wichtig, einigermaßen passende Oberbegriffe für die verschiedenen Artikel auf meinem Blog zu haben, auch um mir selbst mehr Struktur zu geben.
 

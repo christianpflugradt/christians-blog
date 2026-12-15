@@ -3,10 +3,10 @@ title: "TypeScript"
 date: 2024-04-14T23:59:00
 updated: 2024-03-22T16:56:14
 category: "programmiersprachen"
-tags: []
-description: "TypeScript ist eine funktionale und objektorientierte optional typisierte Programmiersprache, die zu JavaScript transpiliert wird und zugleich eine Obermenge derselbigen Sprache …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 TypeScript ist eine funktionale und objektorientierte optional typisierte Programmiersprache, die zu [JavaScript](../javascript/index.md) transpiliert wird und zugleich eine Obermenge derselbigen Sprache ist. Als Begründer der Sprache gilt der bei Microsoft angestellte dänische Software Engineer *Anders Hejlsberg*, der auch maßgeblich [C#](../c-sharp/index.md) mitgestaltet hat.
 

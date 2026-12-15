@@ -3,10 +3,10 @@ title: "Haskell"
 date: 2023-04-23T23:59:00
 updated: 2023-04-22T11:12:08
 category: "programmiersprachen"
-tags: []
-description: "Haskell ist eine rein funktionale Programmiersprache, die nach dem US-amerikanischen Mathematiker Haskell Brooks Curry benannt ist."
 image: "./Untitled-design7.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Haskell ist eine rein funktionale Programmiersprache, die nach dem US-amerikanischen Mathematiker *Haskell Brooks Curry* benannt ist.
 

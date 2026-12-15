@@ -3,9 +3,9 @@ title: "Neues Veröffentlichungsintervall"
 date: 2023-01-15T23:59:00
 updated: 2022-12-24T19:34:55
 category: "allgemein"
-tags: []
-description: "Ein weiteres Jahr ist rum und mittlerweile habe ich exakt 70 Artikel in den Kategorien Werkzeuge, Architektur, Entwurfsmuster, Methodiken und Programmiersprachen veröffentlicht."
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Ein weiteres Jahr ist rum und mittlerweile habe ich exakt 70 Artikel in den Kategorien [Werkzeuge](../../categories/werkzeuge.md), [Architektur](../../categories/architektur.md), Entwurfsmuster, [Methodiken](../../categories/methodiken.md) und [Programmiersprachen](../../categories/programmiersprachen.md) veröffentlicht.
 

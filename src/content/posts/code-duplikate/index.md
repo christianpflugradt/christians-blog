@@ -3,10 +3,10 @@ title: "Code-Duplikate"
 date: 2022-12-11T23:59:00
 updated: 2022-12-04T13:04:57
 category: "entwicklung"
-tags: []
-description: "Als Code-Duplikate, auf Wikipedia Quelltextklone, bezeichnet man Redundanzen im Quellcode. Es kann sich dabei um identische oder sehr ähnliche Abschnitte handeln. Code-Duplikate …"
 image: "./Untitled-design2.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Als Code-Duplikate, auf Wikipedia Quelltextklone, bezeichnet man Redundanzen im Quellcode. Es kann sich dabei um identische oder sehr ähnliche Abschnitte handeln. Code-Duplikate werden überwiegend negativ wahrgenommen, können aber auch Vorteile haben.
 

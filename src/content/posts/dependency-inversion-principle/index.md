@@ -3,10 +3,10 @@ title: "Dependency Inversion Principle"
 date: 2021-01-03T23:59:00
 updated: 2022-01-29T12:26:28
 category: "entwicklung"
-tags: ["objektorientierte-programmierung"]
-description: "Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag."
 image: "./Untitled-design26.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 *Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag.*
 

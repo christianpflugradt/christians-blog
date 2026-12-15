@@ -2,25 +2,21 @@
 import { render } from "astro:content";
 import { Image } from "astro:assets";
 import Base from "../../layouts/Base.astro";
-import { categories, formatDate, getPosts, tags } from "../../lib/blog";
+import { formatDate, getPosts } from "../../lib/blog";
 
 export async function getStaticPaths() {
   return (await getPosts()).map((post) => ({ params: { category: post.data.category, slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
-const category = categories.find((c) => c.slug === post.data.category);
-const tagNames = post.data.tags.map((slug) => ({ slug, name: tags.find((t) => t.slug === slug)?.name ?? slug }));
 ---
-<Base title={post.data.title} description={post.data.description}>
+<Base title={post.data.title}>
   <article class="article">
     <header>
-      <a class="eyebrow" href={`/category/${post.data.category}/`}>{category?.name}</a>
       <h1>{post.data.title}</h1>
       <p class="meta muted">{formatDate(post.data.date)}</p>
     </header>
     {post.data.image && <Image class="header-image" src={post.data.image} alt={post.data.imageAlt ?? ""} widths={[480, 800, 1200]} sizes="(min-width: 46rem) 44rem, 100vw" loading="eager" />}
     <div class="prose"><Content /></div>
-    {tagNames.length > 0 && <p class="tags">{tagNames.map((t) => <a class="chip" href={`/tag/${t.slug}/`}>{t.name}</a>)}</p>}
   </article>
 </Base>

@@ -3,10 +3,10 @@ title: "Renovate"
 date: 2024-02-04T23:59:00
 updated: 2023-12-23T09:44:20
 category: "werkzeuge"
-tags: []
-description: "„Software ist wie Obst“ sagte mal ein guter Kollege zu mir – und damit hatte er recht. Die meiste moderne Software wird regelmäßig aktualisiert, und wenn dies nicht mehr der Fall …"
 image: "./Untitled-design17.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 „Software ist wie Obst“ sagte mal ein guter Kollege zu mir – und damit hatte er recht. Die meiste moderne Software wird regelmäßig aktualisiert, und wenn dies nicht mehr der Fall ist, schaut man sich nach Alternativen um. Denn veraltete Software birgt das Risiko, bereits bekannte Sicherheitslücken zu enthalten, die ohne Updates weiter ausnutzbar bleiben. Seine eigene Software jederzeit auf dem aktuellen Stand zu halten, ist dabei keine triviale Aufgabe, denn moderne Software bringt in der Regel Unmengen an Abhängigen mit sich.
 

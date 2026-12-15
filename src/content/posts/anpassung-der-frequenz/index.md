@@ -3,9 +3,9 @@ title: "Anpassung der Frequenz"
 date: 2021-12-26T23:59:00
 updated: 2021-12-27T11:51:12
 category: "allgemein"
-tags: []
-description: "Über zwei volle Jahre habe ich nun im Zweiwochentakt einen neuen Beitrag veröffentlicht. Das Ergebnis sind je zehn Artikel in den Kategorien Werkzeuge, Architektur, Entwurfsmuster …"
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Über zwei volle Jahre habe ich nun im Zweiwochentakt einen neuen Beitrag veröffentlicht. Das Ergebnis sind je zehn Artikel in den Kategorien Werkzeuge, Architektur, Entwurfsmuster und Methodiken, und ganze zwölf in der Rubrik Programmiersprachen.
 

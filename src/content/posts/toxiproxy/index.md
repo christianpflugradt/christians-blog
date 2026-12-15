@@ -3,10 +3,10 @@ title: "ToxiProxy"
 date: 2022-06-05T23:59:00
 updated: 2022-06-06T17:55:05
 category: "werkzeuge"
-tags: []
-description: "Der ToxiProxy ist eine Software zur Simulation von Netzwerkeinschränkungen. ToxiProxy beinhaltet einen Proxy-Server, ein Command Line Interface zur Konfiguration des Servers sowie …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Der ToxiProxy ist eine Software zur Simulation von Netzwerkeinschränkungen. ToxiProxy beinhaltet einen Proxy-Server, ein Command Line Interface zur Konfiguration des Servers sowie ca. ein Dutzend Bindings für verschiedene Programmiersprachen.
 

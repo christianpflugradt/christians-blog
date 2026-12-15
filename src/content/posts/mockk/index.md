@@ -3,10 +3,10 @@ title: "MockK"
 date: 2024-09-01T23:59:00
 updated: 2024-08-25T16:44:46
 category: "werkzeuge"
-tags: []
-description: "Vor vier Jahren habe ich mich auf meinem Blog mit dem Java-Framework Mockito auseinandergesetzt. Mittlerweile arbeite ich bevorzugt mit Kotlin. Diese JVM-basierte Sprache hat aus …"
 image: "./Untitled-design.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Vor vier Jahren habe ich mich auf meinem Blog mit dem [Java](../java/index.md)-Framework [Mockito](../mockito-teil-1/index.md) auseinandergesetzt. Mittlerweile arbeite ich bevorzugt mit [Kotlin](../kotlin/index.md). Diese JVM-basierte Sprache hat aus den Entscheidungen von [Java](../java/index.md) viele Schlüsse gezogen und macht einiges fundamental anders. [Mockito](../mockito-teil-1/index.md) existiert zwar auch für [Kotlin](../kotlin/index.md), hat aber einige Einschränkungen. Für möglichst idiomatischen Mock-Code von [Kotlin](../kotlin/index.md)-Objekten und -Funktionen setze ich daher MockK ein.
 

@@ -3,10 +3,10 @@ title: "Domain-driven Design: Domain Event"
 date: 2020-12-06T23:59:00
 updated: 2022-07-03T14:20:17
 category: "architektur"
-tags: ["domain-driven-design"]
-description: "In dieser Mini-Serie schaue ich mir die Building Blocks im Domain-driven Design (DDD) an. Diese Bausteine gehören zum Tactical Design des DDD. Abgrenzend gibt es das Strategic …"
 image: "./Untitled-design.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 *In dieser Mini-Serie schaue ich mir die Building Blocks im Domain-driven Design (DDD) an. Diese Bausteine gehören zum Tactical Design des DDD. Abgrenzend gibt es das Strategic Design, welches sich mit den High-Level-Aspekten der Domäne als Ganzes befasst, wie der Ubiquituos Language, Bounded Contexts und Context Maps. Tactical Design ist der Hands-On-Part im DDD und die Building Blocks stellen konkrete Möglichkeiten dar, um DDD in Code zu gießen.*
 

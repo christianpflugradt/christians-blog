@@ -3,10 +3,10 @@ title: "AssertJ"
 date: 2020-04-26T23:59:00
 updated: 2021-12-12T12:17:09
 category: "werkzeuge"
-tags: ["java", "tests"]
-description: "AssertJ ist eine Bibliothek, die Assertions über ein Fluent Interface anbietet. AssertJ kann über Maven oder Gradle in ein Projekt eingebunden und in Kombination mit JUnit …"
 image: "./Untitled-design19.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 AssertJ ist eine Bibliothek, die Assertions über ein Fluent Interface anbietet. AssertJ kann über *Maven* oder *Gradle* in ein Projekt eingebunden und in Kombination mit JUnit verwendet werden.
 

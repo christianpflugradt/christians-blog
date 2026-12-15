@@ -3,10 +3,10 @@ title: "Domain Driven Design: Bounded Context"
 date: 2022-06-26T23:59:00
 updated: 2022-05-20T12:06:03
 category: "architektur"
-tags: []
-description: "Der Bounded Context ist das Zentrum des Strategic Designs im Domain-driven Design und lässt sich grob als abgegrenzter Bereich übersetzen."
 image: "./Untitled-design2.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Der Bounded Context ist das Zentrum des *Strategic Designs* im Domain-driven Design und lässt sich grob als *abgegrenzter Bereich* übersetzen.
 

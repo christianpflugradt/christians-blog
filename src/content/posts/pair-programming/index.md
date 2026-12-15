@@ -3,10 +3,10 @@ title: "Pair Programming"
 date: 2024-06-23T23:59:00
 updated: 2024-01-06T18:36:37
 category: "methodiken"
-tags: []
-description: "Der Begriff des Pair Programmings ist aus dem Extreme Programming heraus in den späten 90ern entstanden. Bei Pair Programming arbeiten zwei Entwickler gleichberechtigt gemeinsam …"
 image: "./Untitled-design3.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Der Begriff des Pair Programmings ist aus dem Extreme Programming heraus in den späten 90ern entstanden. Bei Pair Programming arbeiten zwei Entwickler gleichberechtigt gemeinsam an einer Aufgabe und schauen dabei auf den gleichen Bildschirm. Pair Programming wird im Deutschen auch als Tandem-Programmierung oder wörtlich übersetzt Paarprogrammierung bezeichnet.
 

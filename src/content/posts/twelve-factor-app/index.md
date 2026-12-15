@@ -3,10 +3,10 @@ title: "Twelve-Factor App"
 date: 2021-01-17T23:59:00
 updated: 2022-05-20T08:15:50
 category: "methodiken"
-tags: ["microservices"]
-description: "Die Twelve-Factor App ist eine Methode um Software as a Service (SaaS) zu bauen. Sie eignet sich grundsätzlich auch als Richtlinie zum Entwerfen von Microservices oder …"
 image: "./Untitled-design1-1.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Die Twelve-Factor App ist eine Methode um Software as a Service (SaaS) zu bauen. Sie eignet sich grundsätzlich auch als Richtlinie zum Entwerfen von Microservices oder Cloud-basierten Anwendungen (*cloud native*) bzw. Software, die nach dem [DevOps](../devops/index.md)-Ansatz entwickelt und betrieben wird.
 

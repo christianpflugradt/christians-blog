@@ -3,10 +3,10 @@ title: "Issue Tree"
 date: 2020-10-25T23:59:00
 updated: 2022-06-06T12:17:02
 category: "methodiken"
-tags: ["entscheidungsfindung"]
-description: "Issue Trees, zu Deutsch am ehesten als Logikbäume oder Themenbäume übersetzt, sind ein Standardwerkzeug von Unternehmensberatern und gut bezahlten Managern. Sie dienen dazu eine …"
 image: "./Untitled-design22.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Issue Trees, zu Deutsch am ehesten als Logikbäume oder Themenbäume übersetzt, sind ein Standardwerkzeug von Unternehmensberatern und gut bezahlten Managern. Sie dienen dazu eine Fragestellung in ihre Bestandteile runterzubrechen und diese wiederum weiter runterzubrechen, bis sich ein vollständiges Bild ergibt.
 

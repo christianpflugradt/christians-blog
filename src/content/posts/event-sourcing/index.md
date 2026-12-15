@@ -3,10 +3,10 @@ title: "Event Sourcing"
 date: 2021-08-15T23:59:00
 updated: 2021-07-24T11:53:13
 category: "architektur"
-tags: []
-description: "Event Sourcing ist ein Architekturmuster, bei dem sich der State einer Anwendung aus einer Folge von Events ergibt. Der Begriff Event Sourcing wurde von Martin Fowler geprägt und …"
 image: "./Untitled-design3.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Event Sourcing ist ein Architekturmuster, bei dem sich der *State* einer Anwendung aus einer Folge von Events ergibt. Der Begriff Event Sourcing wurde von Martin Fowler geprägt und kann so verstanden werden, dass der Zustand in eine Menge von Events als die Quelle aller Wahrheiten ausgelagert wird.
 

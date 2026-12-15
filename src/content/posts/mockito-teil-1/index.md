@@ -3,10 +3,10 @@ title: "Mockito Teil 1"
 date: 2020-11-22T23:59:00
 updated: 2022-01-29T11:48:57
 category: "werkzeuge"
-tags: ["java", "tests"]
-description: "Mockito ist eine Java-Bibliothek um Objekte zu mocken und für mich ein unverzichtbares Werkzeug beim Schreiben von Tests. Ein Mock ist eine Attrappe eines Objektes. Mockito …"
 image: "./Untitled-design27.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Mockito ist eine [Java](../java/index.md)-Bibliothek um Objekte zu *mocken* und für mich ein unverzichtbares Werkzeug beim Schreiben von Tests. Ein Mock ist eine Attrappe eines Objektes. Mockito erzeugt ein solches durch Ableitung. Eine Unit mit komplexen Abhängigkeiten lässt sich wunderbar isoliert testen, indem die Abhängigkeiten durch Mocks ersetzt werden.
 

@@ -3,10 +3,10 @@ title: "C#"
 date: 2022-09-18T23:59:00
 updated: 2022-08-27T12:29:30
 category: "programmiersprachen"
-tags: []
-description: "C# ist eine kompilierte, statisch typisierte, objektorientiere, funktionale und aspektorientierte Programmiersprache. Die Entwicklung begann im Jahr 1999 geleitet durch den bei …"
 image: "./Untitled-design8.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 C# ist eine kompilierte, statisch typisierte, objektorientiere, funktionale und aspektorientierte Programmiersprache. Die Entwicklung begann im Jahr 1999 geleitet durch den bei Microsoft angestellten dänischen Programmierer *Anders Hejlsberg*. Im darauffolgenden Jahr wurde C# auf Microsofts Professional Developers Conference vorgestellt. Die Version C# 1.0 erschien im Jahr 2002. Seit 2003 ist C# ISO-standardisiert.
 

@@ -3,10 +3,10 @@ title: "Bitoperationen"
 date: 2022-04-03T23:59:00
 updated: 2022-04-04T13:23:14
 category: "entwicklung"
-tags: []
-description: "Bitweise Operationen sind die einfachsten und schnellsten Operationen, die Computer durchführen können, und auf die sich alle höheren Operationen zurückführen lassen. Dieser …"
 image: "./Untitled-design.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Bitweise Operationen sind die einfachsten und schnellsten Operationen, die Computer durchführen können, und auf die sich alle höheren Operationen zurückführen lassen. Dieser Artikel befasst sich auf der einen Seite mit den Grundlagen von Bitoperationen und auf der anderen Seite damit, wie und wo man sie praktisch verwenden kann.
 

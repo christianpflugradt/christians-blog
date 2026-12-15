@@ -3,9 +3,9 @@ title: "Blogpause"
 date: 2026-02-15T23:59:00
 updated: 2026-02-15T11:24:03
 category: "allgemein"
-tags: []
-description: "Mein letzter Beitrag auf diesem Blog ist vom 1. Juni 2025. Wer in den vergangenen Monaten vorbeigeschaut hat, wird festgestellt haben, dass ich meinen zuvor recht konstanten …"
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Mein letzter Beitrag auf diesem Blog ist vom 1. Juni 2025. Wer in den vergangenen Monaten vorbeigeschaut hat, wird festgestellt haben, dass ich meinen zuvor recht konstanten Veröffentlichungsrhythmus seitdem nicht mehr eingehalten habe. Da dies kein einmaliger Ausreißer war, sondern sich über einen längeren Zeitraum fortgesetzt hat, möchte ich an dieser Stelle ein kurzes Update geben.
 

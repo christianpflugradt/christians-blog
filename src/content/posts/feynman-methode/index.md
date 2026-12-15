@@ -3,10 +3,10 @@ title: "Feynman-Methode"
 date: 2022-08-28T23:59:00
 updated: 2023-03-24T10:50:32
 category: "methodiken"
-tags: []
-description: "Die Feynman-Methode oder auch Feynman-Technik ist eine Vorgehensweise, um ein Thema tiefgreifend zu durchdringen. Benannt ist die Methode nach dem Physiker und Nobelpreisträger …"
 image: "./Untitled-design5.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Die Feynman-Methode oder auch Feynman-Technik ist eine Vorgehensweise, um ein Thema tiefgreifend zu durchdringen. Benannt ist die Methode nach dem Physiker und Nobelpreisträger *Richard Feynman*, der sich neben der Naturwissenschaft auch mit dem Thema Lernen und der Wissensvermittlung, insbesondere aber der Identifizierung von und dem Umgang mit Wissenslücken auseinandergesetzt hat.
 

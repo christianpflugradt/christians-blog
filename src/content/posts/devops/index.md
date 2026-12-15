@@ -3,10 +3,10 @@ title: "DevOps"
 date: 2022-04-24T23:59:00
 updated: 2022-04-03T11:06:09
 category: "methodiken"
-tags: []
-description: "DevOps ist eine Sammlung von Methodiken und Werkzeugen, aber auch eine Kultur, eine Philosophie, eine Denkweise. Der Begriff ist eine Art Kofferwort, das sich aus Development …"
 image: "./pocket-knife-ge2d2632e9_1920.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 DevOps ist eine Sammlung von Methodiken und Werkzeugen, aber auch eine Kultur, eine Philosophie, eine Denkweise. Der Begriff ist eine Art Kofferwort, das sich aus *Development* (Entwicklung) und *Operations* (Betrieb) zusammensetzt.
 

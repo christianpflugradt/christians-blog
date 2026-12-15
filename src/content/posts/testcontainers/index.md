@@ -3,10 +3,10 @@ title: "Testcontainers"
 date: 2020-03-01T23:59:00
 updated: 2021-09-12T09:00:48
 category: "werkzeuge"
-tags: ["tests"]
-description: "Testcontainers ist eine mit JUnit integrierbare Bibliothek für Integrationstests, die über Maven oder Gradle in eine bestehende Testlandschaft eingebunden werden kann."
 image: "./Untitled-design11.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Testcontainers ist eine mit JUnit integrierbare Bibliothek für Integrationstests, die über *Maven* oder *Gradle* in eine bestehende Testlandschaft eingebunden werden kann.
 

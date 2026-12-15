@@ -6,108 +6,108 @@ Kategorien: [Allgemein](../categories/allgemein.md) · [Architektur](../categori
 
 Seiten: [Über mich](../pages/ueber-mich/index.md) · [Kontakt](../pages/kontakt/index.md) · [Impressum](../pages/impressum/index.md) · [Datenschutz](../pages/datenschutz/index.md)
 
-- 2026-12-15 · [Umzug auf GitHub Pages](umzug-auf-github-pages/index.md) · Allgemein
-- 2026-02-15 · [Blogpause](blogpause/index.md) · Allgemein
-- 2025-06-01 · [Microservices: Macro-Auswirkungen](microservices-macro-auswirkungen/index.md) · Architektur
-- 2025-04-20 · [dig](dig/index.md) · Werkzeuge
-- 2025-03-09 · [Ada](ada/index.md) · Programmiersprachen
-- 2025-01-26 · [Cargo Cult](cargo-cult/index.md) · Methodiken
-- 2024-12-15 · [The Billion Dollar Mistake](the-billion-dollar-mistake/index.md) · Entwicklung
-- 2024-11-10 · [Scala](scala/index.md) · Programmiersprachen
-- 2024-10-06 · [Apache Kafka](apache-kafka/index.md) · Architektur
-- 2024-09-01 · [MockK](mockk/index.md) · Werkzeuge
-- 2024-07-28 · [FreeBASIC](freebasic/index.md) · Programmiersprachen
-- 2024-06-23 · [Pair Programming](pair-programming/index.md) · Methodiken
-- 2024-05-19 · [Law of Demeter](law-of-demeter/index.md) · Entwicklung
-- 2024-04-14 · [TypeScript](typescript/index.md) · Programmiersprachen
-- 2024-03-10 · [Qualitätsszenarien](qualitaetsszenarien/index.md) · Architektur
-- 2024-02-04 · [Renovate](renovate/index.md) · Werkzeuge
-- 2023-12-31 · [R](r/index.md) · Programmiersprachen
-- 2023-12-03 · [EventStorming](eventstorming/index.md) · Methodiken
-- 2023-11-05 · [Zeitkomplexität](zeitkomplexitaet/index.md) · Entwicklung
-- 2023-10-22 · [Umbenennung Kategorie „Entwurfsmuster“](umbenennung-kategorie-entwurfsmuster/index.md) · Allgemein
-- 2023-10-08 · [Objective-C](objective-c/index.md) · Programmiersprachen
-- 2023-09-10 · [Qualitätsmerkmale](qualitaetsmerkmale/index.md) · Architektur
-- 2023-08-13 · [OWASP Dependency Check](owasp-dependency-check/index.md) · Werkzeuge
-- 2023-07-16 · [Dart](dart/index.md) · Programmiersprachen
-- 2023-06-18 · [Incident-Post-Mortem-Analyse](incident-post-mortem-analyse/index.md) · Methodiken
-- 2023-05-21 · [Currying](currying/index.md) · Entwicklung
-- 2023-04-23 · [Haskell](haskell/index.md) · Programmiersprachen
-- 2023-03-26 · [Big Ball of Mud](big-ball-of-mud/index.md) · Architektur
-- 2023-02-26 · [Vim](vim/index.md) · Werkzeuge
-- 2023-01-29 · [Julia](julia/index.md) · Programmiersprachen
-- 2023-01-15 · [Neues Veröffentlichungsintervall](neues-veroeffentlichungsintervall/index.md) · Allgemein
-- 2023-01-01 · [Shuhari](shuhari/index.md) · Methodiken
-- 2022-12-11 · [Code-Duplikate](code-duplikate/index.md) · Entwicklung
-- 2022-11-20 · [Scheme](scheme/index.md) · Programmiersprachen
-- 2022-10-30 · [Feature Flags](feature-flags/index.md) · Architektur
-- 2022-10-09 · [Let’s Encrypt](lets-encrypt/index.md) · Werkzeuge
-- 2022-09-18 · [C#](c-sharp/index.md) · Programmiersprachen
-- 2022-08-28 · [Feynman-Methode](feynman-methode/index.md) · Methodiken
-- 2022-08-07 · [Design by Contract](design-by-contract/index.md) · Entwicklung
-- 2022-07-17 · [Rust](rust/index.md) · Programmiersprachen
-- 2022-06-26 · [Domain Driven Design: Bounded Context](domain-driven-design-bounded-context/index.md) · Architektur
-- 2022-06-05 · [ToxiProxy](toxiproxy/index.md) · Werkzeuge
-- 2022-05-15 · [Fortran](fortran/index.md) · Programmiersprachen
-- 2022-04-24 · [DevOps](devops/index.md) · Methodiken
-- 2022-04-03 · [Bitoperationen](bitoperationen/index.md) · Entwicklung
-- 2022-03-13 · [Kotlin](kotlin/index.md) · Programmiersprachen
-- 2022-03-06 · [Überarbeitung Tracking, Cookies und Datenschutz](test/index.md) · Allgemein
-- 2022-02-20 · [Anti-Corruption Layer](anti-corruption-layer/index.md) · Architektur
-- 2022-01-30 · [Sed Teil 2](sed-teil-2/index.md) · Werkzeuge
-- 2022-01-09 · [Common Lisp](common-lisp/index.md) · Programmiersprachen
-- 2021-12-26 · [Anpassung der Frequenz](anpassung-der-frequenz/index.md) · Allgemein
-- 2021-12-19 · [Scrum](scrum/index.md) · Methodiken
-- 2021-12-05 · [Syntactic Sugar](syntactic-sugar/index.md) · Entwicklung
-- 2021-11-21 · [C++](cpp/index.md) · Programmiersprachen
-- 2021-11-07 · [CQRS](cqrs/index.md) · Architektur
-- 2021-10-24 · [Sed Teil 1](sed-teil-1/index.md) · Werkzeuge
-- 2021-10-10 · [Pascal](pascal/index.md) · Programmiersprachen
-- 2021-09-26 · [Kanban](kanban/index.md) · Methodiken
-- 2021-09-12 · [Prototypenbasierte Programmierung](prototypenbasierte-programmierung/index.md) · Entwicklung
-- 2021-08-29 · [PHP](php/index.md) · Programmiersprachen
-- 2021-08-15 · [Event Sourcing](event-sourcing/index.md) · Architektur
-- 2021-08-01 · [Awk](awk/index.md) · Werkzeuge
-- 2021-07-18 · [Groovy](groovy/index.md) · Programmiersprachen
-- 2021-07-04 · [Cynefin](cynefin/index.md) · Methodiken
-- 2021-06-20 · [Dependency Injection](dependency-injection/index.md) · Entwicklung
-- 2021-06-06 · [Perl](perl/index.md) · Programmiersprachen
-- 2021-05-23 · [Hexagonale Architektur](hexagonale-architektur/index.md) · Architektur
-- 2021-05-09 · [Guice](guice/index.md) · Werkzeuge
-- 2021-04-25 · [JavaScript](javascript/index.md) · Programmiersprachen
-- 2021-04-11 · [Twelve-Factor App: Review](twelve-factor-app-review/index.md) · Methodiken
-- 2021-03-28 · [Closure](closure/index.md) · Entwicklung
-- 2021-03-14 · [Go](go/index.md) · Programmiersprachen
-- 2021-02-28 · [Richardson Maturity Model](richardson-maturity-model/index.md) · Architektur
-- 2021-02-14 · [Mockito Teil 2](mockito-teil-2/index.md) · Werkzeuge
-- 2021-01-31 · [Lua](lua/index.md) · Programmiersprachen
-- 2021-01-17 · [Twelve-Factor App](twelve-factor-app/index.md) · Methodiken
-- 2021-01-03 · [Dependency Inversion Principle](dependency-inversion-principle/index.md) · Entwicklung
-- 2020-12-20 · [Ruby](ruby/index.md) · Programmiersprachen
-- 2020-12-06 · [Domain-driven Design: Domain Event](domain-driven-design-domain-event/index.md) · Architektur
-- 2020-11-22 · [Mockito Teil 1](mockito-teil-1/index.md) · Werkzeuge
-- 2020-11-08 · [C](c/index.md) · Programmiersprachen
-- 2020-10-25 · [Issue Tree](issue-tree/index.md) · Methodiken
-- 2020-10-11 · [Interface Segregation Principle](interface-segregation-principle/index.md) · Entwicklung
-- 2020-09-27 · [Java](java/index.md) · Programmiersprachen
-- 2020-09-13 · [Domain-driven Design: Factory und Repository](domain-driven-design-factory-und-repository/index.md) · Architektur
-- 2020-08-30 · [Semantic Release](semantic-release/index.md) · Werkzeuge
-- 2020-08-16 · [Python](python/index.md) · Programmiersprachen
-- 2020-08-09 · [Neue Rubrik Programmiersprachen](neue-rubrik-programmiersprachen/index.md) · Allgemein
-- 2020-08-02 · [Architecture Decision Record](architecture-decision-records/index.md) · Methodiken
-- 2020-07-19 · [Liskov-Substitution Principle](liskov-substitution-principle/index.md) · Entwicklung
-- 2020-07-05 · [Domain-driven Design: Entity, Aggregate und Domain Service](domain-driven-design-entity-aggregate-und-domain-service/index.md) · Architektur
-- 2020-06-21 · [Lombok](lombok/index.md) · Werkzeuge
-- 2020-06-07 · [OODA-Loop](ooda-loop/index.md) · Methodiken
-- 2020-05-24 · [Open-Closed Principle](open-closed-principle/index.md) · Entwicklung
-- 2020-05-10 · [Domain-driven Design: Value Object](domain-driven-design-value-object/index.md) · Architektur
-- 2020-04-26 · [AssertJ](assertj/index.md) · Werkzeuge
-- 2020-04-12 · [Problemlösungsprozess](problemloesungsprozess/index.md) · Methodiken
-- 2020-03-29 · [Single Responsibility Principle](single-responsibility-principle/index.md) · Entwicklung
-- 2020-03-15 · [Domain-driven Design: Subdomain](domain-driven-design-subdomain/index.md) · Architektur
-- 2020-03-01 · [Testcontainers](testcontainers/index.md) · Werkzeuge
-- 2020-02-16 · [Brainwriting](brainwriting/index.md) · Methodiken
-- 2020-02-02 · [Faker](faker/index.md) · Entwicklung
-- 2020-01-19 · [HATEOAS](hateoas/index.md) · Architektur
-- 2020-01-05 · [ArchUnit](archunit/index.md) · Werkzeuge
-- 2019-12-29 · [Christians Blog](christians-blog/index.md) · Allgemein
+- 2026-12-15 · [Umzug auf GitHub Pages](umzug-auf-github-pages/index.md) · [Allgemein](../categories/allgemein.md)
+- 2026-02-15 · [Blogpause](blogpause/index.md) · [Allgemein](../categories/allgemein.md)
+- 2025-06-01 · [Microservices: Macro-Auswirkungen](microservices-macro-auswirkungen/index.md) · [Architektur](../categories/architektur.md)
+- 2025-04-20 · [dig](dig/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2025-03-09 · [Ada](ada/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2025-01-26 · [Cargo Cult](cargo-cult/index.md) · [Methodiken](../categories/methodiken.md)
+- 2024-12-15 · [The Billion Dollar Mistake](the-billion-dollar-mistake/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2024-11-10 · [Scala](scala/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2024-10-06 · [Apache Kafka](apache-kafka/index.md) · [Architektur](../categories/architektur.md)
+- 2024-09-01 · [MockK](mockk/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2024-07-28 · [FreeBASIC](freebasic/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2024-06-23 · [Pair Programming](pair-programming/index.md) · [Methodiken](../categories/methodiken.md)
+- 2024-05-19 · [Law of Demeter](law-of-demeter/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2024-04-14 · [TypeScript](typescript/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2024-03-10 · [Qualitätsszenarien](qualitaetsszenarien/index.md) · [Architektur](../categories/architektur.md)
+- 2024-02-04 · [Renovate](renovate/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2023-12-31 · [R](r/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2023-12-03 · [EventStorming](eventstorming/index.md) · [Methodiken](../categories/methodiken.md)
+- 2023-11-05 · [Zeitkomplexität](zeitkomplexitaet/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2023-10-22 · [Umbenennung Kategorie „Entwurfsmuster“](umbenennung-kategorie-entwurfsmuster/index.md) · [Allgemein](../categories/allgemein.md)
+- 2023-10-08 · [Objective-C](objective-c/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2023-09-10 · [Qualitätsmerkmale](qualitaetsmerkmale/index.md) · [Architektur](../categories/architektur.md)
+- 2023-08-13 · [OWASP Dependency Check](owasp-dependency-check/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2023-07-16 · [Dart](dart/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2023-06-18 · [Incident-Post-Mortem-Analyse](incident-post-mortem-analyse/index.md) · [Methodiken](../categories/methodiken.md)
+- 2023-05-21 · [Currying](currying/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2023-04-23 · [Haskell](haskell/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2023-03-26 · [Big Ball of Mud](big-ball-of-mud/index.md) · [Architektur](../categories/architektur.md)
+- 2023-02-26 · [Vim](vim/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2023-01-29 · [Julia](julia/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2023-01-15 · [Neues Veröffentlichungsintervall](neues-veroeffentlichungsintervall/index.md) · [Allgemein](../categories/allgemein.md)
+- 2023-01-01 · [Shuhari](shuhari/index.md) · [Methodiken](../categories/methodiken.md)
+- 2022-12-11 · [Code-Duplikate](code-duplikate/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2022-11-20 · [Scheme](scheme/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2022-10-30 · [Feature Flags](feature-flags/index.md) · [Architektur](../categories/architektur.md)
+- 2022-10-09 · [Let’s Encrypt](lets-encrypt/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2022-09-18 · [C#](c-sharp/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2022-08-28 · [Feynman-Methode](feynman-methode/index.md) · [Methodiken](../categories/methodiken.md)
+- 2022-08-07 · [Design by Contract](design-by-contract/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2022-07-17 · [Rust](rust/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2022-06-26 · [Domain Driven Design: Bounded Context](domain-driven-design-bounded-context/index.md) · [Architektur](../categories/architektur.md)
+- 2022-06-05 · [ToxiProxy](toxiproxy/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2022-05-15 · [Fortran](fortran/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2022-04-24 · [DevOps](devops/index.md) · [Methodiken](../categories/methodiken.md)
+- 2022-04-03 · [Bitoperationen](bitoperationen/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2022-03-13 · [Kotlin](kotlin/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2022-03-06 · [Überarbeitung Tracking, Cookies und Datenschutz](test/index.md) · [Allgemein](../categories/allgemein.md)
+- 2022-02-20 · [Anti-Corruption Layer](anti-corruption-layer/index.md) · [Architektur](../categories/architektur.md)
+- 2022-01-30 · [Sed Teil 2](sed-teil-2/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2022-01-09 · [Common Lisp](common-lisp/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-12-26 · [Anpassung der Frequenz](anpassung-der-frequenz/index.md) · [Allgemein](../categories/allgemein.md)
+- 2021-12-19 · [Scrum](scrum/index.md) · [Methodiken](../categories/methodiken.md)
+- 2021-12-05 · [Syntactic Sugar](syntactic-sugar/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2021-11-21 · [C++](cpp/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-11-07 · [CQRS](cqrs/index.md) · [Architektur](../categories/architektur.md)
+- 2021-10-24 · [Sed Teil 1](sed-teil-1/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2021-10-10 · [Pascal](pascal/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-09-26 · [Kanban](kanban/index.md) · [Methodiken](../categories/methodiken.md)
+- 2021-09-12 · [Prototypenbasierte Programmierung](prototypenbasierte-programmierung/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2021-08-29 · [PHP](php/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-08-15 · [Event Sourcing](event-sourcing/index.md) · [Architektur](../categories/architektur.md)
+- 2021-08-01 · [Awk](awk/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2021-07-18 · [Groovy](groovy/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-07-04 · [Cynefin](cynefin/index.md) · [Methodiken](../categories/methodiken.md)
+- 2021-06-20 · [Dependency Injection](dependency-injection/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2021-06-06 · [Perl](perl/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-05-23 · [Hexagonale Architektur](hexagonale-architektur/index.md) · [Architektur](../categories/architektur.md)
+- 2021-05-09 · [Guice](guice/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2021-04-25 · [JavaScript](javascript/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-04-11 · [Twelve-Factor App: Review](twelve-factor-app-review/index.md) · [Methodiken](../categories/methodiken.md)
+- 2021-03-28 · [Closure](closure/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2021-03-14 · [Go](go/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-02-28 · [Richardson Maturity Model](richardson-maturity-model/index.md) · [Architektur](../categories/architektur.md)
+- 2021-02-14 · [Mockito Teil 2](mockito-teil-2/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2021-01-31 · [Lua](lua/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2021-01-17 · [Twelve-Factor App](twelve-factor-app/index.md) · [Methodiken](../categories/methodiken.md)
+- 2021-01-03 · [Dependency Inversion Principle](dependency-inversion-principle/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2020-12-20 · [Ruby](ruby/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2020-12-06 · [Domain-driven Design: Domain Event](domain-driven-design-domain-event/index.md) · [Architektur](../categories/architektur.md)
+- 2020-11-22 · [Mockito Teil 1](mockito-teil-1/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2020-11-08 · [C](c/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2020-10-25 · [Issue Tree](issue-tree/index.md) · [Methodiken](../categories/methodiken.md)
+- 2020-10-11 · [Interface Segregation Principle](interface-segregation-principle/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2020-09-27 · [Java](java/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2020-09-13 · [Domain-driven Design: Factory und Repository](domain-driven-design-factory-und-repository/index.md) · [Architektur](../categories/architektur.md)
+- 2020-08-30 · [Semantic Release](semantic-release/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2020-08-16 · [Python](python/index.md) · [Programmiersprachen](../categories/programmiersprachen.md)
+- 2020-08-09 · [Neue Rubrik Programmiersprachen](neue-rubrik-programmiersprachen/index.md) · [Allgemein](../categories/allgemein.md)
+- 2020-08-02 · [Architecture Decision Record](architecture-decision-records/index.md) · [Methodiken](../categories/methodiken.md)
+- 2020-07-19 · [Liskov-Substitution Principle](liskov-substitution-principle/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2020-07-05 · [Domain-driven Design: Entity, Aggregate und Domain Service](domain-driven-design-entity-aggregate-und-domain-service/index.md) · [Architektur](../categories/architektur.md)
+- 2020-06-21 · [Lombok](lombok/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2020-06-07 · [OODA-Loop](ooda-loop/index.md) · [Methodiken](../categories/methodiken.md)
+- 2020-05-24 · [Open-Closed Principle](open-closed-principle/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2020-05-10 · [Domain-driven Design: Value Object](domain-driven-design-value-object/index.md) · [Architektur](../categories/architektur.md)
+- 2020-04-26 · [AssertJ](assertj/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2020-04-12 · [Problemlösungsprozess](problemloesungsprozess/index.md) · [Methodiken](../categories/methodiken.md)
+- 2020-03-29 · [Single Responsibility Principle](single-responsibility-principle/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2020-03-15 · [Domain-driven Design: Subdomain](domain-driven-design-subdomain/index.md) · [Architektur](../categories/architektur.md)
+- 2020-03-01 · [Testcontainers](testcontainers/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2020-02-16 · [Brainwriting](brainwriting/index.md) · [Methodiken](../categories/methodiken.md)
+- 2020-02-02 · [Faker](faker/index.md) · [Entwicklung](../categories/entwicklung.md)
+- 2020-01-19 · [HATEOAS](hateoas/index.md) · [Architektur](../categories/architektur.md)
+- 2020-01-05 · [ArchUnit](archunit/index.md) · [Werkzeuge](../categories/werkzeuge.md)
+- 2019-12-29 · [Christians Blog](christians-blog/index.md) · [Allgemein](../categories/allgemein.md)

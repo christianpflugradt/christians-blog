@@ -3,10 +3,10 @@ title: "PHP"
 date: 2021-08-29T23:59:00
 updated: 2024-01-10T08:06:30
 category: "programmiersprachen"
-tags: []
-description: "PHP ist eine interpretierte, dynamisch (optional) typisierte Programmiersprache und unterstützt objektorientierte, funktionale und aspektorientierte Programmierung. PHP ist 1994 …"
 image: "./Untitled-design4.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 PHP ist eine interpretierte, dynamisch (optional) typisierte Programmiersprache und unterstützt objektorientierte, funktionale und aspektorientierte Programmierung. PHP ist 1994 von dem dänisch-kanadischen Entwickler *Rasmus Lerdorf* gestartet worden und war ursprünglich nicht als Programmiersprache gedacht. Die erste Version von PHP bestand aus einer Reihe von *CGI*-Programmen (*Common Gateway Interface*) und stand für *Personal Home Page*. Mit Version 3 im Jahre 1997 wurde der volle Name hinter PHP offiziell auf das rekursive Akronym *PHP: Hypertext Preprocessor* geändert.
 

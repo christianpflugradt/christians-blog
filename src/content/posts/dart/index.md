@@ -3,10 +3,10 @@ title: "Dart"
 date: 2023-07-16T23:59:00
 updated: 2024-01-10T10:50:42
 category: "programmiersprachen"
-tags: []
-description: "Dart war ursprünglich als moderne Alternative zu JavaScript konzipiert, um für dessen Schwächen eine bessere Lösung anzubieten. Aktuell, im Jahr 2023, wird Dart überwiegend in …"
 image: "./Untitled-design10.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Dart ist eine objektorientierte Programmiersprache mit funktionalen Elementen und einem optionalen Typsystem, die 2011 das erste Mal vorgestellt worden ist. Die Sprache wurde bei Google von *Lars Bak*, *Gilad Bracha* und *Kasper Verdich Lund* designed und erschien 2013 in der Version 1.0. 2018 erschien Dart 2 und im Jahr 2023 die Version Dart 3. Seit 2014 ist Dart ECMA-standardisiert.
 

@@ -3,10 +3,10 @@ title: "Rust"
 date: 2022-07-17T23:59:41
 updated: 2024-01-10T10:42:12
 category: "programmiersprachen"
-tags: []
-description: "Rust ist eine kompilierte, statisch typisierte, prozedurale und funktionale Programmiersprache, die auch Teilaspekte objektorientierter Programmierung wie Polymorphie abbildet. …"
 image: "./Untitled-design6.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Rust ist eine kompilierte, statisch typisierte, prozedurale und funktionale Programmiersprache, die auch Teilaspekte objektorientierter Programmierung wie Polymorphie abbildet. Die Sprache entstand um 2006 aus einem persönlichen Projekt des Mozilla-Mitarbeiters *Graydon Hoare*, wird seit 2009 offiziell von Mozilla gesponsort und wurde 2010 erstmalig öffentlich bekannt gemacht. Am 15. Mai 2015 erschien die erste stabile Version von Rust.
 

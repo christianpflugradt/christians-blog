@@ -3,10 +3,10 @@ title: "Design by Contract"
 date: 2022-08-07T23:59:00
 updated: 2023-03-24T10:49:39
 category: "entwicklung"
-tags: []
-description: "Design by Contract (DbC) ist ein Konzept aus der strukturierten bzw. prozeduralen Programmierung, das sich auch auf objektorientierte Programmierung und andere Paradigmen …"
 image: "./Untitled-design4.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Design by Contract (DbC) ist ein Konzept aus der strukturierten bzw. prozeduralen Programmierung, das sich auch auf objektorientierte Programmierung und andere Paradigmen übertragen lässt. Der Begriff wurde von *Bertrand Meyer* geprägt und fand das erste Mal 1986 Erwähnung. In seiner Programmiersprache *Eiffel* ist Design by Contract als fester Bestandteil verankert.
 

@@ -3,10 +3,10 @@ title: "Kotlin"
 date: 2022-03-13T23:59:00
 updated: 2022-04-03T11:40:50
 category: "programmiersprachen"
-tags: []
-description: "Kotlin ist eine kompilierte, statisch typisierte Programmiersprache, die prozedurale, objektorientierte, funktionale und aspektorientierte Programmierung vereint. Kotlin wird …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Kotlin ist eine kompilierte, statisch typisierte Programmiersprache, die prozedurale, objektorientierte, funktionale und aspektorientierte Programmierung vereint. Kotlin wird vorrangig in Bytecode für die JVM übersetzt und kann damit wie ein [Java](../java/index.md)-Programm ausgeführt werden. Es ist jedoch auch möglich, Kotlin nativ zu kompilieren oder zu [JavaScript](../javascript/index.md) zu transpilieren.
 

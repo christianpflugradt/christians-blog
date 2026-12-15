@@ -3,9 +3,9 @@ title: "Umzug auf GitHub Pages"
 date: 2026-12-15T23:59:00
 updated: 2026-12-15T23:59:00
 category: "allgemein"
-tags: []
-description: "Dieser Blog ist umgezogen. Er läuft nicht mehr auf WordPress, sondern als statische Seite auf GitHub Pages, die Adressen der Beiträge sind dabei gleich geblieben."
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Dieser Blog ist umgezogen. Er läuft nicht mehr auf WordPress, sondern als statische Seite auf GitHub Pages, die Adressen der Beiträge sind dabei gleich geblieben.
 

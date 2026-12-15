@@ -3,10 +3,10 @@ title: "Big Ball of Mud"
 date: 2023-03-26T23:59:00
 updated: 2023-03-24T10:47:53
 category: "architektur"
-tags: []
-description: "Die Bezeichnung Big Ball of Mud wurde durch einen gleichnamigen Artikel aus dem Jahr 1997 von Brian Foote und Joseph Yoder geprägt:"
 image: "./Untitled-design6.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Als Big Ball of Mud (BBoM) bezeichnet man ein Softwaresystem, das keine durchgängige Architektur besitzt, viele unerwünschte Querbeziehungen zwischen Modulen, Klassen und Funktionen aufweist und in Bezug auf Änderungen sehr fragil und fehleranfällig ist. Der BBoM gilt als Architektur-Anti-Pattern und wird oft bei Legacy-Systemen angetroffen.
 

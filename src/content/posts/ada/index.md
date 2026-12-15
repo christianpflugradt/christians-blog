@@ -3,10 +3,10 @@ title: "Ada"
 date: 2025-03-09T23:59:00
 updated: 2025-03-23T15:33:09
 category: "programmiersprachen"
-tags: []
-description: "Ada ist eine statisch typisierte, strukturierte und objektorientierte Programmiersprache, die ursprünglich im Auftrag des US-Verteidigungsministeriums unter Leitung von Jean David …"
 image: "./Untitled-design.png"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Ada ist eine statisch typisierte, strukturierte und objektorientierte Programmiersprache, die ursprünglich im Auftrag des US-Verteidigungsministeriums unter Leitung von *Jean David Ichbiah* entwickelt wurde. Benannt nach *Ada Lovelace*, der ersten Programmiererin überhaupt, wurde Ada Anfang der 1980er Jahre als Antwort auf die Vielfalt inkompatibler Sprachen im militärischen Umfeld geschaffen. Ziel war es, eine verlässliche, wartbare und hochsichere Sprache zu entwickeln, die komplexen Anforderungen gerecht wird und langfristige Wartbarkeit garantiert.
 

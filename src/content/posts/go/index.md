@@ -3,10 +3,10 @@ title: "Go"
 date: 2021-03-14T23:59:00
 updated: 2024-01-10T08:02:18
 category: "programmiersprachen"
-tags: ["prozedurale-programmierung"]
-description: "Go ist eine kompilierbare, statisch typisierte und prozedurale Programmiersprache. Zu einem gewissen Grad unterstützt Go objektorientierte, funktionale und aspektorientierte …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Go ist eine kompilierbare, statisch typisierte und prozedurale Programmiersprache. Zu einem gewissen Grad unterstützt Go objektorientierte, funktionale und aspektorientierte Programmierung. Die Sprache ist ursprünglich 2007 von *Robert Griesemer*, *Rob Pike* und *Ken Thompson* bei Google entworfen worden. Der Öffentlichkeit bekannt gemacht wurde Go 2009. Die erste stabile Version erschien 2012.
 

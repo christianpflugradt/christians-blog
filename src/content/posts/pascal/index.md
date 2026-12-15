@@ -3,10 +3,10 @@ title: "Pascal"
 date: 2021-10-10T23:59:00
 updated: 2024-01-10T07:56:07
 category: "programmiersprachen"
-tags: ["prozedurale-programmierung"]
-description: "Pascal ist eine kompilierte, statisch typisierte Programmiersprache, die seit Anfang der 1970er Jahre von dem schweizer Informatiker Niklaus Wirth entwickelt wurde. Der Name wurde …"
 image: "./Untitled-design7.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Pascal ist eine kompilierte, statisch typisierte Programmiersprache, die seit Anfang der 1970er Jahre von dem schweizer Informatiker *Niklaus Wirth* entwickelt wurde. Der Name wurde als Tribut an den französischen Mathematiker, Physiker und Philosophen *Blaise Pascal* gewählt.
 

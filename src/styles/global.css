@@ -141,8 +141,6 @@ main { padding: 2rem 0 4rem; }
 }
 .astro-code span { color: light-dark(var(--shiki-light), var(--shiki-dark)); font-style: light-dark(var(--shiki-light-font-style, normal), var(--shiki-dark-font-style, normal)); }
 
-.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2.5rem; }
-.tags .chip { font-size: 0.85rem; }
 
 @media (max-width: 40rem) {
   body { font-size: 1rem; }

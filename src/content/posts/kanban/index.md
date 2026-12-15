@@ -3,10 +3,10 @@ title: "Kanban"
 date: 2021-09-26T23:59:00
 updated: 2021-12-27T11:56:22
 category: "methodiken"
-tags: []
-description: "Kanban ist eine agile Vorgehensweise in der Softwareentwicklung. Die Methode zielt darauf ab, den Fluss von Arbeit transparent zu machen, Überlastungen zu vermeiden, Engpässe zu …"
 image: "./Untitled-design6.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Kanban ist eine agile Vorgehensweise in der Softwareentwicklung. Die Methode zielt darauf ab, den Fluss von Arbeit transparent zu machen, Überlastungen zu vermeiden, Engpässe zu identifizieren und den Durchsatz zu erhöhen.
 

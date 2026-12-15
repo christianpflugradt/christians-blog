@@ -3,10 +3,10 @@ title: "Sed Teil 1"
 date: 2021-10-24T23:59:00
 updated: 2022-01-15T13:39:28
 category: "werkzeuge"
-tags: []
-description: "Sed steht für Stream Editor und ist ein Unix-Werkzeug zur Verarbeitung von Text. Es kann Text aus Dateien und Pipes (inklusive stdin) einlesen und wird üblicherweise dafür …"
 image: "./Untitled-design8.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Sed steht für Stream Editor und ist ein Unix-Werkzeug zur Verarbeitung von Text. Es kann Text aus Dateien und Pipes (inklusive stdin) einlesen und wird üblicherweise dafür genutzt, Text anhand von Mustern zu filtern oder zu ersetzen.
 

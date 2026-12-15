@@ -3,10 +3,10 @@ title: "The Billion Dollar Mistake"
 date: 2024-12-15T23:59:00
 updated: 2024-12-16T07:57:05
 category: "entwicklung"
-tags: []
-description: "Der britische Informatiker Sir Charles Antony Richard Hoare, besser bekannt als Tony Hoare, gilt als Erfinder des Quicksort-Algorithmus. Zu seinen weiteren Errungenschaften zählen …"
 image: "./Untitled-design2.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Der britische Informatiker *Sir Charles Antony Richard Hoare*, besser bekannt als *Tony Hoare*, gilt als Erfinder des Quicksort-Algorithmus. Zu seinen weiteren Errungenschaften zählen das Hoare-Kalkül, die formale Sprache CSP (Communicating Sequential Processes) und seine Arbeit an der Programmiersprache *ALGOL W*, in der er die Nullreferenz einführte.
 

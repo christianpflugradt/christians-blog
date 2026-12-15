@@ -3,10 +3,10 @@ title: "Cynefin"
 date: 2021-07-04T11:20:00
 updated: 2022-06-06T12:28:57
 category: "methodiken"
-tags: ["entscheidungsfindung"]
-description: "Cynefin ist ein Framework zur Entscheidungsfindung. Es unterstützt dabei, den Kontext eines Projektes, eines Produktes oder einer Organisation begreifbar zu machen und Situationen …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Cynefin ist ein Framework zur Entscheidungsfindung. Es unterstützt dabei, den Kontext eines Projektes, eines Produktes oder einer Organisation begreifbar zu machen und Situationen richtig einzuordnen, um daraus Vorgehensstrategien ableiten zu können.
 

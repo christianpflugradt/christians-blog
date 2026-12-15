@@ -3,10 +3,10 @@ title: "Python"
 date: 2020-08-16T23:59:00
 updated: 2021-12-17T16:59:22
 category: "programmiersprachen"
-tags: []
-description: "Python ist eine plattformunabhängige, interpretierte, dynamisch typisierte, prozedurale und objektorientierte Programmiersprache, die aber auch funktionale und aspektoriente …"
 image: "./Untitled-design.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Python ist eine plattformunabhängige, interpretierte, dynamisch typisierte, prozedurale und objektorientierte Programmiersprache, die aber auch funktionale und aspektoriente Paradigmen unterstützt. Die Sprache ist Anfang der 1990er Jahre von dem Niederländer *Guido van Rossum* ins Leben gerufen worden. Bis 2018 war Guido van Rossum als *Benevolent Dictator For Life* (BDFL) maßgeblich für die Leitung und Designentscheidungen bei der Weiterentwicklung der Sprache verantwortlich. Der Name Python ist in Anlehnung an die britische Komikertruppe *Monty Python* gewählt worden.
 

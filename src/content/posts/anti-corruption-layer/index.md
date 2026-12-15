@@ -3,10 +3,10 @@ title: "Anti-Corruption Layer"
 date: 2022-02-20T23:59:00
 updated: 2022-07-03T14:19:53
 category: "architektur"
-tags: []
-description: "Der Anti-Corruption Layer (ACL) ist ein Muster (Pattern) aus dem Strategic Design im Domain-driven Design (DDD) von Eric Evans."
 image: "./Untitled-design18.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Der Anti-Corruption Layer (ACL) ist ein Muster (*Pattern*) aus dem *Strategic Design* im Domain-driven Design (DDD) von Eric Evans.
 

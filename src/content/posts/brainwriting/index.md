@@ -3,10 +3,10 @@ title: "Brainwriting"
 date: 2020-02-16T23:59:00
 updated: 2020-10-26T16:13:45
 category: "methodiken"
-tags: []
-description: "Das Brainwriting ist eine alternative Vorgehensweise zum Brainstorming."
 image: "./Untitled-design12.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Das Brainwriting ist eine alternative Vorgehensweise zum Brainstorming.
 

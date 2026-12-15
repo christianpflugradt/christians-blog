@@ -3,10 +3,10 @@ title: "Scala"
 date: 2024-11-10T23:59:00
 updated: 2024-11-03T09:26:53
 category: "programmiersprachen"
-tags: []
-description: "Scala ist eine funktionale und objektorientierte, auf der Java Virtual Machine basierte Programmiersprache. Die Sprache wurde 2001 von dem deutschen Informatiker Martin Odersky an …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Scala ist eine funktionale und objektorientierte, auf der Java Virtual Machine basierte Programmiersprache. Die Sprache wurde 2001 von dem deutschen Informatiker *Martin Odersky* an der eidgenössischen technischen Hochschule von Lausanne in der Schweiz ins Leben gerufen wurde. Scala ist ein Kofferwort, das sich aus „scalable“ und „language“ zusammensetzt.
 

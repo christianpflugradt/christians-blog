@@ -3,10 +3,10 @@ title: "EventStorming"
 date: 2023-12-03T23:59:00
 updated: 2023-11-20T07:53:43
 category: "methodiken"
-tags: []
-description: "EventStorming ist ein Verfahren in Form eines Workshop, um herauszufinden, was in einer Domäne passiert. Die Methodik geht auf Alberto Brandolini zurück und fand im Jahr 2012 …"
 image: "./Untitled-design15.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 EventStorming ist ein Verfahren in Form eines Workshop, um herauszufinden, was in einer Domäne passiert. Die Methodik geht auf *Alberto Brandolini* zurück und fand im Jahr 2012 ihren Anfang. EventStorming wurde im Kontext von Domain-driven Design entwickelt und kann als ein Teil davon betrachtet werden.
 

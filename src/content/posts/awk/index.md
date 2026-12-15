@@ -3,10 +3,10 @@ title: "Awk"
 date: 2021-08-01T23:59:00
 updated: 2022-01-29T10:02:55
 category: "werkzeuge"
-tags: ["unix"]
-description: "Awk ist eine Programmiersprache und domänenspezifische Sprache zur Verarbeitung tabellarisch strukturierter Daten, die in den 1970ern in den Bell Labs entstanden ist. Der Name …"
 image: "./Untitled-design2.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Awk ist eine Programmiersprache und domänenspezifische Sprache zur Verarbeitung tabellarisch strukturierter Daten, die in den 1970ern in den *Bell Labs* entstanden ist. Der Name leitet sich von den drei Erfindern der Sprache ab, *Alfred Aho*, *Peter Weinberger* und *Brian Kernighan*, und wurde wohl auch in Anlehnung an den Alkenvogel (Englisch: Auk) gewählt.
 

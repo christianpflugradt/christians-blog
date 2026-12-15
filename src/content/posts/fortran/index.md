@@ -3,10 +3,10 @@ title: "Fortran"
 date: 2022-05-15T23:59:00
 updated: 2025-03-23T15:17:33
 category: "programmiersprachen"
-tags: []
-description: "Fortran ist eine kompilierte, statisch typisierte, prozedurale Programmiersprache, die seit 2003 auch Objektorientierung beherrscht. Fortran gilt als die älteste höhere …"
 image: "./Untitled-design.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Fortran ist eine kompilierte, statisch typisierte, prozedurale Programmiersprache, die seit 2003 auch Objektorientierung beherrscht. Fortran gilt als die älteste höhere Programmiersprache und steht für *Formula Translating System*. Der Vorschlag zur Entwicklung der Sprache kam 1953 von *John W. Backus* bei IBM, der auch das Team leitete, das die erste Version der Sprache entwickelte. 1957 erschien der erste Fortran-Compiler. Seit 1966 ist Fortran ISO-standardisiert.
 

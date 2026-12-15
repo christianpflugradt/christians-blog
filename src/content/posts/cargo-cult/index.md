@@ -3,10 +3,10 @@ title: "Cargo Cult"
 date: 2025-01-26T23:59:00
 updated: 2025-03-19T08:03:37
 category: "methodiken"
-tags: []
-description: "Wenn Organisationen trotz modernster Methoden und Technologien auf Herausforderungen stoßen, kann eine Ursache im sogenannten „Cargo Cult“-Denken liegen – der oberflächlichen …"
 image: "./Untitled-design3.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Wenn Organisationen trotz modernster Methoden und Technologien auf Herausforderungen stoßen, kann eine Ursache im sogenannten „Cargo Cult“-Denken liegen – der oberflächlichen Nachahmung erfolgreicher Methoden ohne ein tiefgehendes Verständnis ihrer grundlegenden Prinzipien.
 

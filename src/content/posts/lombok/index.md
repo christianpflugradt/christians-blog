@@ -3,10 +3,10 @@ title: "Lombok"
 date: 2020-06-21T23:59:00
 updated: 2024-01-10T07:54:55
 category: "werkzeuge"
-tags: ["java"]
-description: "Boilerplate-Code ist ein ständiger Begleiter im Java-Umfeld. Die Mehrheit aller Getter und Setter tun genau das, was man erwartet: Den Wert einer Variablen eins zu eins zu setzen …"
 image: "./Untitled-design6.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Boilerplate-Code ist ein ständiger Begleiter im [Java](../java/index.md)-Umfeld. Die Mehrheit aller Getter und Setter tun genau das, was man erwartet: Den Wert einer Variablen eins zu eins zu setzen bzw. zurückzugeben. `equals()` und `hashcode()`, da wo sie benötigt werden, beziehen oftmals alle Felder einer Klasse mit ein. `toString()` liefert eine lesbare Aneinanderreihung der Werte aller Felder einer Klasse und Konstruktoren setzen die Werte aller Felder einer Klasse oder zumindest der Felder, die unveränderbar (*immutable*) sein sollen. All das führt zu einer Menge Code, die dann mitunter vom Wesentlichen ablenkt. Und hier setzt Lombok an.
 

@@ -3,10 +3,10 @@ title: "Feature Flags"
 date: 2022-10-30T23:59:00
 updated: 2023-03-24T10:49:02
 category: "architektur"
-tags: []
-description: "Feature Flags, auch unter anderen Bezeichnungen wie etwa Feature Toggles bekannt, sind Software-Schalter, die Code aktivieren oder deaktivieren."
 image: "./Untitled-design.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Feature Flags, auch unter anderen Bezeichnungen wie etwa *Feature Toggles* bekannt, sind Software-Schalter, die Code aktivieren oder deaktivieren.
 

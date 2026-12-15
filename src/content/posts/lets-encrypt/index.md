@@ -3,10 +3,10 @@ title: "Let’s Encrypt"
 date: 2022-10-09T23:59:00
 updated: 2022-07-30T09:31:17
 category: "werkzeuge"
-tags: []
-description: "Let’s Encrypt ist eine nicht gewinnorientierte Zertifizierungsstelle (Certificate Authority, CA), die kostenlose X.509-TLS-Zertifikate anbietet. Zertifikate von Let’s Encrypt …"
 image: "./Untitled-design7.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Let’s Encrypt ist eine nicht gewinnorientierte Zertifizierungsstelle (*Certificate Authority*, CA), die kostenlose X.509-TLS-Zertifikate anbietet. Zertifikate von Let’s Encrypt finden aktuell auf über 265 Millionen Webseiten Anwendung. Der Service von Let’s Encrypt ist 2015 gestartet und wird unter anderem von der *Electronic Frontier Foundation* (EFF), der *Mozilla Foundation*, dem Hoster *OVH*, *Cisco Systems*, *Facebook*, *Google*, *AWS*, *Nginx* und der *Bill and Melinda Gates Foundation* gesponsort. Let’s Encrypt hat es sich zum Ziel gesetzt, dass weltweit alle Webseiten durch den Einsatz von HTTPS sicherer und datenschutzfreundlicher werden.
 

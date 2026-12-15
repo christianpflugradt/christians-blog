@@ -30,55 +30,5 @@
       "name": "Werkzeuge",
       "description": "Werkzeuge liegen als eigenständige Software oder einbindbare Bibliotheken vor und kommen in der modernen Softwareentwicklung zum Einsatz."
     }
-  ],
-  "tags": [
-    {
-      "slug": "dokumentation",
-      "name": "Dokumentation"
-    },
-    {
-      "slug": "domain-driven-design",
-      "name": "DDD"
-    },
-    {
-      "slug": "entscheidungsfindung",
-      "name": "Entscheidungsfindung"
-    },
-    {
-      "slug": "funktionale-programmierung",
-      "name": "Funktionale Programmierung"
-    },
-    {
-      "slug": "inversion-of-control",
-      "name": "IoC"
-    },
-    {
-      "slug": "java",
-      "name": "Java"
-    },
-    {
-      "slug": "microservices",
-      "name": "Microservices"
-    },
-    {
-      "slug": "objektorientierte-programmierung",
-      "name": "OOP"
-    },
-    {
-      "slug": "prozedurale-programmierung",
-      "name": "Prozedurale Programmierung"
-    },
-    {
-      "slug": "tests",
-      "name": "Tests"
-    },
-    {
-      "slug": "unix",
-      "name": "Unix"
-    },
-    {
-      "slug": "web",
-      "name": "Web"
-    }
   ]
 }

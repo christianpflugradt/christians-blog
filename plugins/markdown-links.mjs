@@ -1,7 +1,7 @@
 // The Markdown files link to each other by relative file path, so they can be read on GitHub.
 // This plugin turns those links into the URLs of the built site:
 //   posts/<slug>/index.md -> /<category>/<slug>/    pages/<slug>/index.md -> /<slug>/
-//   categories/<slug>.md  -> /category/<slug>/      tags/<slug>.md        -> /tag/<slug>/
+//   categories/<slug>.md  -> /category/<slug>/
 //   posts/README.md       -> /
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
@@ -26,7 +26,6 @@ function siteUrl(contentPath, link, sourceFile) {
   }
   if ((match = /^pages\/([^/]+)\/index\.md$/.exec(contentPath))) return `/${match[1]}/`;
   if ((match = /^categories\/([^/]+)\.md$/.exec(contentPath))) return `/category/${match[1]}/`;
-  if ((match = /^tags\/([^/]+)\.md$/.exec(contentPath))) return `/tag/${match[1]}/`;
   return fail();
 }
 

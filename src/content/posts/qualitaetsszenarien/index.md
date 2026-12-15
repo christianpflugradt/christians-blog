@@ -3,10 +3,10 @@ title: "Qualitätsszenarien"
 date: 2024-03-10T23:59:00
 updated: 2023-12-23T16:32:39
 category: "architektur"
-tags: []
-description: "In meinem vorherigen Beitrag in der Kategorie Architektur habe ich mich mit Qualitätsmerkmalen befasst. Nun soll es, wie damals angekündigt, um Qualitätsszenarien gehen. Ich …"
 image: "./Untitled-design.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 In [meinem vorherigen Beitrag](../qualitaetsmerkmale/index.md) in der Kategorie [Architektur](../../categories/architektur.md) habe ich mich mit Qualitätsmerkmalen befasst. Nun soll es, wie damals angekündigt, um Qualitätsszenarien gehen. Ich arbeite in diesem Artikel wieder mit dem Beispiel meines Passwortmanagers. Dieser hat nun endlich einen neuen Namen gefunden! Zum Zeitpunkt des vorherigen Beitrags trug er noch den Namen *PwMan3*. Ich werde den alten Artikel so belassen, von nun aber den neuen Namen *Passbird* verwenden.
 

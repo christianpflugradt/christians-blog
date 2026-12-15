@@ -3,10 +3,10 @@ title: "Hexagonale Architektur"
 date: 2021-05-23T23:59:00
 updated: 2022-06-05T12:00:34
 category: "architektur"
-tags: ["microservices"]
-description: "Die hexagonale Architektur ist ein Architekturansatz, der eine Software in lose gekoppelte Komponenten unterteilt, die Technik von der Fachlichkeit trennt und die Austauschbarkeit …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Die hexagonale Architektur ist ein Architekturansatz, der eine Software in lose gekoppelte Komponenten unterteilt, die Technik von der Fachlichkeit trennt und die Austauschbarkeit der Komponenten erleichtert. Damit ist die hexagonale Architektur besonders geeignet für langlebige Softwaresysteme mit einer komplexen Fachdomäne.
 

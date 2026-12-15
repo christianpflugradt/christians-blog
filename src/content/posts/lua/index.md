@@ -3,10 +3,10 @@ title: "Lua"
 date: 2021-01-31T22:39:00
 updated: 2022-01-29T19:41:57
 category: "programmiersprachen"
-tags: []
-description: "Lua ist eine plattformunabhängige, interpretierte, dynamisch typisierte Skriptsprache, die objektorientierte, funktionale und aspektorientierte Programmierung unterstützt. Die …"
 image: "./Untitled-design25.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Lua ist eine plattformunabhängige, interpretierte, dynamisch typisierte Skriptsprache, die objektorientierte, funktionale und aspektorientierte Programmierung unterstützt. Die Sprache wurde 1993 von den Brasilianern *Roberto Ierusalimschy*, *Luiz Henrique de Figueiredo* und *Waldemar Celes* in der *Computer Graphics Technology Group* der Päpstlichen Katholischen Universität von Rio de Janeiro entwickelt.
 

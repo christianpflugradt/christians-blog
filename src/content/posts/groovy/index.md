@@ -3,10 +3,10 @@ title: "Groovy"
 date: 2021-07-18T23:59:00
 updated: 2021-08-06T10:54:56
 category: "programmiersprachen"
-tags: []
-description: "Groovy ist eine optional typisierte Programmiersprache auf der Java-Plattform und unterstützt objektorientierte, prozedurale, funktionale und aspektorientierte Programmierung. …"
 image: "./Untitled-design1-1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Groovy ist eine optional typisierte Programmiersprache auf der Java-Plattform und unterstützt objektorientierte, prozedurale, funktionale und aspektorientierte Programmierung. *James Strachan* kündigte Groovy im Jahr 2003 an. 2004 wurde die Sprache im JSR 241 (*Java Specification Request*) standardisiert. Die Version 1.0 erschien im Jahr 2007, *Strachan* hatte das Projekt jedoch kurz zuvor wieder verlassen.
 

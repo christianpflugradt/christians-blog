@@ -3,9 +3,9 @@ title: "Überarbeitung Tracking, Cookies und Datenschutz"
 date: 2022-03-06T23:59:00
 updated: 2022-03-11T08:29:54
 category: "allgemein"
-tags: []
-description: "Das im Januar 2022 vom Landgericht München gefällte Urteil (Az. 3 O 17493/20) zum Einsatz von Google Fonts habe ich zum Anlass genommen, meinen Blog im ersten Quartal 2022 in …"
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Das im Januar 2022 vom Landgericht München gefällte Urteil (Az. 3 O 17493/20) zum Einsatz von Google Fonts habe ich zum Anlass genommen, meinen Blog im ersten Quartal 2022 in dieser Hinsicht zu überarbeiten. Gegenstand des Urteils war die dynamische Einbindung von Google Fonts auf einer Webseite, die zur Folge hatte, dass die dynamischen IP-Adressen der Webseitenbesucher ohne vorherige Einwilligung an Google übertragen wurden.
 

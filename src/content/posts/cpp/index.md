@@ -3,10 +3,10 @@ title: "C++"
 date: 2021-11-21T23:59:00
 updated: 2022-09-23T15:48:55
 category: "programmiersprachen"
-tags: []
-description: "C++ ist eine kompilierte, statisch typisierte Programmiersprache, die sowohl prozedurale, als auch objektorientierte, funktionale und aspektorientierte Programmierung ermöglicht …"
 image: "./Untitled-design13.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 C++ ist eine kompilierte, statisch typisierte Programmiersprache, die sowohl prozedurale, als auch objektorientierte, funktionale und aspektorientierte Programmierung ermöglicht und seit 1979 vom dänischen Informatiker *Bjarne Stroustrup* entwickelt wird. C++ ist seit 1998 ISO-standardisiert.
 

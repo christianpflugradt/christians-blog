@@ -3,9 +3,9 @@ title: "Neue Rubrik Programmiersprachen"
 date: 2020-08-09T23:59:00
 updated: 2021-12-26T16:59:36
 category: "allgemein"
-tags: []
-description: "Ich habe in der Vergangenheit mit einer Vielzahl an Programmiersprachen gearbeitet. Wirklich versiert bin ich aber nur in Java und Python. Mit der Programmiersprache Java arbeite …"
 ---
+
+[Allgemein](../../categories/allgemein.md) · [Alle Artikel](../README.md)
 
 Ich habe in der Vergangenheit mit einer Vielzahl an Programmiersprachen gearbeitet. Wirklich versiert bin ich aber nur in Java und Python. Mit der Programmiersprache Java arbeite ich fast täglich seit etwa zehn Jahren. Darüber hinaus war ich an drei Softwareprojekten beteiligt, die mit Python umgesetzt wurden. Python setze ich auch intensiv für individuelle Monitoringskripte auf Basis von Nagios ein. Durch das Monitoring habe ich auch oberflächliche Erfahrungen mit Perl und VBScript gesammelt. Ein paar Jahre lang habe ich eine Warenwirtschaft weiterentwickelt, deren Frontend in Pascal geschrieben ist. Über einen ähnlichen Zeitraum habe ich eine in Angular geschriebene Anwendung mitentwickelt und dadurch meine Erfahrung in JavaScript und Typescript ausgebaut. In meinem aktuellen Umfeld habe ich die Chance, Ruby etwas näher kennenzulernen.
 

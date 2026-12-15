@@ -2,7 +2,6 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import taxonomy from "../data/taxonomy.json";
 
 export const categories = taxonomy.categories;
-export const tags = taxonomy.tags;
 
 export type Post = CollectionEntry<"posts">;
 export type Page = CollectionEntry<"pages">;

@@ -3,10 +3,10 @@ title: "Perl"
 date: 2021-06-06T23:59:00
 updated: 2024-01-10T08:04:25
 category: "programmiersprachen"
-tags: []
-description: "Perl ist eine plattformunabhängige, interpretierte, dynamisch typisierte Skriptsprache, die prozedurale, funktionale, aspektorientierte und seit Version 5 auch objektorientierte …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Perl ist eine plattformunabhängige, interpretierte, dynamisch typisierte Skriptsprache, die prozedurale, funktionale, aspektorientierte und seit Version 5 auch objektorientierte Programmierung unterstützt. Perl wurde 1987 von *Larry Wall* ins Leben gerufen. Die aktuelle Major-Version 5 gibt es bereits seit 1994, jedoch erscheinen weiterhin regelmäßig neue Aktualisierungen, zum Zeitpunkt dieses Beitrags zuletzt die Version 5.32 im Juni 2020.
 

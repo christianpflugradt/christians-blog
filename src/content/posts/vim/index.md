@@ -3,10 +3,10 @@ title: "Vim"
 date: 2023-02-26T23:59:00
 updated: 2023-03-04T10:59:58
 category: "werkzeuge"
-tags: []
-description: "Vim ist ein Texteditor mit einer Fülle an Modi und Befehlen, um ohne Einsatz einer Maus effizient Textinhalte bearbeiten zu können. Vim ist mein Standardwerkzeug, wenn ich auf der …"
 image: "./peacock-g0a3bf251b_1920.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Vim ist ein Texteditor mit einer Fülle an Modi und Befehlen, um ohne Einsatz einer Maus effizient Textinhalte bearbeiten zu können. Vim ist mein Standardwerkzeug, wenn ich auf der Shell unterwegs bin, sei es auf meinem Linux-Desktop, meinem Linux-Server, auf einem meiner Raspberry Pis oder meinem beruflich eingesetzten MacBook.
 

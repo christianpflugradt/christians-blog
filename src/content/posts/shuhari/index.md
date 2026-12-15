@@ -3,10 +3,10 @@ title: "Shuhari"
 date: 2023-01-01T23:59:00
 updated: 2022-12-24T13:09:35
 category: "methodiken"
-tags: []
-description: "Shuhari (守破離) beschreibt den Weg des Lernens in drei Schritten und wird auf Fuhaku Kawakami, einen japanischen Meister der Teezeremonie aus dem 18. Jahrhundert, zurückgeführt. …"
 image: "./Untitled-design3.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Shuhari (守破離) beschreibt den Weg des Lernens in drei Schritten und wird auf Fuhaku Kawakami, einen japanischen Meister der Teezeremonie aus dem 18. Jahrhundert, zurückgeführt. Shuhari kann auf verschiedenste Disziplinen angewandt werden, etwa das Erlernen einer Sportart oder eines Musikinstrumentes. Es wird aber auch häufig bei der Einführung agiler Methodiken wie [Scrum](../scrum/index.md) oder [Kanban](../kanban/index.md) angeführt.
 

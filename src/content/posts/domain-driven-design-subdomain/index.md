@@ -3,10 +3,10 @@ title: "Domain-driven Design: Subdomain"
 date: 2020-03-15T23:59:00
 updated: 2022-05-20T08:04:16
 category: "architektur"
-tags: ["domain-driven-design"]
-description: "Subdomains sind ein Aspekt aus dem Strategic Design im Domain-driven Design (DDD) von Eric Evans. Sie unterteilen die Fachlichkeit in Core Domain, Supporting Subdomains und …"
 image: "./Untitled-design18.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Subdomains sind ein Aspekt aus dem *Strategic Design* im Domain-driven Design (DDD) von Eric Evans. Sie unterteilen die Fachlichkeit in Core Domain, Supporting Subdomains und Generic Subdomains. Nach meinem Verständnis lassen sie sich auf ein ganzes Unternehmen, aber auch auf eine von einem Bereich verantwortete Systemlandschaft oder eine konkrete Software anwenden.
 

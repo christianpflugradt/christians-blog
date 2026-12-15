@@ -3,10 +3,10 @@ title: "Architecture Decision Record"
 date: 2020-08-02T23:59:00
 updated: 2021-12-14T14:01:56
 category: "methodiken"
-tags: ["dokumentation"]
-description: "Ein Architecture Decision Record (ADR) dokumentiert eine bedeutsame Architekturentscheidung (AD). Ein ADR sollte"
 image: "./Untitled-design3.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Ein Architecture Decision Record (ADR) dokumentiert eine bedeutsame Architekturentscheidung (AD). Ein ADR sollte
 

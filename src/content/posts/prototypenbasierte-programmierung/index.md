@@ -3,10 +3,10 @@ title: "Prototypenbasierte Programmierung"
 date: 2021-09-12T23:59:00
 updated: 2023-10-09T08:25:49
 category: "entwicklung"
-tags: ["objektorientierte-programmierung"]
-description: "Die prototypenbasierte Programmierung ist ein objektorientiertes Programmierparadigma und eine Alternative zur klassenbasierten Programmierung. Prototypenbasierte Programmierung …"
 image: "./Untitled-design5.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Die prototypenbasierte Programmierung ist ein objektorientiertes Programmierparadigma und eine Alternative zur klassenbasierten Programmierung. Prototypenbasierte Programmierung kam erstmals Mitte der 80er Jahre mit der Programmiersprache *Self* auf. Der populärste Vertreter dieses Paradigmas ist [JavaScript](../javascript/index.md).
 

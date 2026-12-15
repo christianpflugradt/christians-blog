@@ -3,10 +3,10 @@ title: "JavaScript"
 date: 2021-04-25T23:59:00
 updated: 2022-06-05T11:05:50
 category: "programmiersprachen"
-tags: ["funktionale-programmierung"]
-description: "JavaScript ist eine interpretierte, dynamisch typisierte und ereignisorientierte Programmiersprache. JavaScript ermöglicht objektorientierte, funktionale und aspektorientierte …"
 image: "./Untitled-design2.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 JavaScript ist eine interpretierte, dynamisch typisierte und ereignisorientierte Programmiersprache. JavaScript ermöglicht objektorientierte, funktionale und aspektorientierte Programmierung. Der erste Prototyp der Sprache wurde im Mai 1995, damals noch unter dem Namen Mocha, innerhalb von zehn Tagen von *Brendan Eich* entwickelt.
 

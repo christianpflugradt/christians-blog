@@ -3,10 +3,10 @@ title: "ArchUnit"
 date: 2020-01-05T23:59:00
 updated: 2021-12-10T13:58:45
 category: "werkzeuge"
-tags: ["java", "tests"]
-description: "ArchUnit ist eine Bibliothek für Java-Anwendungen, die Tests der Java-Anwendungsarchitektur ermöglicht. ArchUnit realisiert dies durch Bytecode-Analyse. ArchUnit-Assertions werden …"
 image: "./Untitled-design14.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 ArchUnit ist eine Bibliothek für [Java](../java/index.md)-Anwendungen, die Tests der Java-Anwendungsarchitektur ermöglicht. ArchUnit realisiert dies durch Bytecode-Analyse. ArchUnit-Assertions werden über eine Fluent API geschrieben.
 

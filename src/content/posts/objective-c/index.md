@@ -3,10 +3,10 @@ title: "Objective-C"
 date: 2023-10-08T23:59:00
 updated: 2024-01-10T10:52:26
 category: "programmiersprachen"
-tags: []
-description: "Objective-C ist lange Zeit die Programmiersprache für macOS und iOS gewesen. Außerhalb dieses Ökosystems gibt es wenig Gründe, Objective-C gegenüber einer anderen Sprache zu …"
 image: "./Untitled-design13.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Objective-C ist eine objektorientierte, an *Smalltalk* angelehnte Programmiersprache. Sie wurde in den 1980er Jahren von *Brad Cox* und *Tom Love* erfunden und 1988 von der Firma NeXT für das Betriebssystem NeXTSTEP lizensiert. Nachdem Apple 1996 NeXT akquirierte, wurde Objective-C intensiv für das damals frisch erschienene Betriebssystem Mac OS X und später iOS eingesetzt. 2006 ist Objective-C 2.0 erschienen und hat unter anderem eine automatische Speicherbereinigung und Unterstützung für 64bit-Systeme eingeführt. Mit der Ankündigung von *Swift* im Jahre 2014 hat Objective-C an Bedeutung verloren.
 

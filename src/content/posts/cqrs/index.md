@@ -3,10 +3,10 @@ title: "CQRS"
 date: 2021-11-07T23:59:00
 updated: 2021-10-24T10:20:10
 category: "architektur"
-tags: []
-description: "Command Query Responsibility Segregation (CQRS) ist ein Architekturentwurfsmuster zur Trennung von lesenden und schreibenden Zugriffen. Der Begriff wurde 2010 von Greg Young …"
 image: "./Untitled-design11.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Command Query Responsibility Segregation (CQRS) ist ein Architekturentwurfsmuster zur Trennung von lesenden und schreibenden Zugriffen. Der Begriff wurde 2010 von *Greg Young* geprägt und hat sich schnell etabliert.
 

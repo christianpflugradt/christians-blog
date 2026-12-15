@@ -3,10 +3,10 @@ title: "Twelve-Factor App: Review"
 date: 2021-04-11T23:59:00
 updated: 2022-05-20T08:15:51
 category: "methodiken"
-tags: ["microservices"]
-description: "Nachdem ich im letzten Beitrag die Twelve-Factor App vorgestellt habe, möchte ich in diesem Beitrag meine Meinung zu den einzelnen Aspekten dieser Methode darlegen."
 image: "./Untitled-design2.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Nachdem ich im letzten Beitrag die Twelve-Factor App vorgestellt habe, möchte ich in diesem Beitrag meine Meinung zu den einzelnen Aspekten dieser Methode darlegen.
 

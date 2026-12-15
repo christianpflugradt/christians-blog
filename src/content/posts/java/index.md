@@ -3,10 +3,10 @@ title: "Java"
 date: 2020-09-27T23:59:00
 updated: 2022-05-20T08:12:48
 category: "programmiersprachen"
-tags: ["java", "objektorientierte-programmierung"]
-description: "Java ist eine plattformunabhängige, kompilierbare, statisch typisierte und objektorientierte Programmiersprache. Mit der Einführung von Annotationen in Java 5 unterstützt Java …"
 image: "./Untitled-design20.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Java ist eine plattformunabhängige, kompilierbare, statisch typisierte und objektorientierte Programmiersprache. Mit der Einführung von Annotationen in Java 5 unterstützt Java auch aspektorientierte Programmierung. Seit Java 8 unterstützt Java mit Lambda-Funktionen auch funktionale Programmierung.
 

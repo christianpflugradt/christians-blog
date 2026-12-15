@@ -3,10 +3,10 @@ title: "OODA-Loop"
 date: 2020-06-07T23:59:00
 updated: 2021-12-12T16:31:37
 category: "methodiken"
-tags: ["entscheidungsfindung"]
-description: "Die OODA-Loop ist ein Konzept militärischen Ursprungs, das sich auf verschiedenste Bereiche anwenden lässt und auch in der IT interessant ist. Das Akronym OODA steht für …"
 image: "./Untitled-design7.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Die OODA-Loop ist ein Konzept militärischen Ursprungs, das sich auf verschiedenste Bereiche anwenden lässt und auch in der IT interessant ist. Das Akronym OODA steht für Observe-Orient-Decide-Act und beschreibt einen Entscheidungsprozess, der in einer Endlosschleife immer wieder abgespielt wird.
 

@@ -3,10 +3,10 @@ title: "Zeitkomplexität"
 date: 2023-11-05T23:59:00
 updated: 2023-11-04T10:56:57
 category: "entwicklung"
-tags: []
-description: "Zeitkomplexität (Englisch: Time Complexity) bezeichnet den Zeitbedarf eines Algorithmus in Bezug auf seine Eingabedaten. Über sie lässt sich die zeitliche Effizienz eines …"
 image: "./Untitled-design14.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Zeitkomplexität (Englisch: *Time Complexity*) bezeichnet den Zeitbedarf eines Algorithmus in Bezug auf seine Eingabedaten. Über sie lässt sich die zeitliche Effizienz eines Algorithmus bewerten und Alternativen gegenüberstellen, etwa zur Verschlüsselung, Komprimierung, Suche oder Sortierung von Daten.
 

@@ -3,10 +3,10 @@ title: "Currying"
 date: 2023-05-21T23:59:00
 updated: 2023-05-19T09:57:37
 category: "entwicklung"
-tags: []
-description: "Currying ist eine Technik, um eine Funktion mit mehreren Argumenten in eine Abfolge von Funktionen mit jeweils nur einem Argument umzuwandeln."
 image: "./Untitled-design8.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Currying ist eine Technik, um eine Funktion mit mehreren Argumenten in eine Abfolge von Funktionen mit jeweils nur einem Argument umzuwandeln.
 

@@ -3,10 +3,10 @@ title: "Sed Teil 2"
 date: 2022-01-30T23:59:00
 updated: 2022-01-15T18:12:16
 category: "werkzeuge"
-tags: []
-description: "Im ersten Teil habe ich anhand vieler Beispiele die absoluten Basics von Sed gezeigt. In diesem zweiten Teil möchte ich ein bisschen tiefer einsteigen, einen kurzen Blick auf die …"
 image: "./Untitled-design17.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Im [ersten Teil](../sed-teil-1/index.md) habe ich anhand vieler Beispiele die absoluten Basics von Sed gezeigt. In diesem zweiten Teil möchte ich ein bisschen tiefer einsteigen, einen kurzen Blick auf die genaue Funktionsweise von Sed werfen und eine Einführung in die zur Verfügung stehenden Puffer, die gleichzeitige Betrachtung mehrerer Zeilen und Kontrollflussmöglichkeiten geben.
 

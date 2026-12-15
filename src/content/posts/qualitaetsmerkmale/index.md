@@ -3,10 +3,10 @@ title: "Qualitätsmerkmale"
 date: 2023-09-10T23:59:00
 updated: 2023-08-15T11:56:57
 category: "architektur"
-tags: []
-description: "Eine Tür dient dem Betreten und Verlassen eines Raumes oder Gebäudes. Sie kann geöffnet und geschlossen werden. An eine Außentür werden andere Anforderung gestellt, als an eine …"
 image: "./Untitled-design12.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Eine Tür dient dem Betreten und Verlassen eines Raumes oder Gebäudes. Sie kann geöffnet und geschlossen werden. An eine Außentür werden andere Anforderung gestellt, als an eine Innentür, die zwei angrenzende Räume in einem Wohnbereich verbindet. Eine Außentür muss bestimmten Witterungsbedingungen standhalten. Sie schützt vor Wind und Regen. Sie hält im Winter die Wärme drinnen und im Sommer die Hitze draußen. Sie bietet einen gewissen Schutz vor Unbefugten und lässt sich mit verschiedenen Schlössern verwenden. Sie kann mit Türspion oder Briefschlitz ausgestattet sein, automatisch ins Schloss fallen oder sich per Näherungssensor öffnen. Sie erlaubt es kleinen Kindern und auch besonders großen Menschen, hindurch zu schreiten, Menschen im Rollstuhl, mit Fahrrad, Kinderwagen oder auch einem großen Paket in den Händen.
 

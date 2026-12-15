@@ -3,10 +3,10 @@ title: "Closure"
 date: 2021-03-28T23:59:00
 updated: 2022-06-04T15:14:41
 category: "entwicklung"
-tags: ["funktionale-programmierung"]
-description: "Eine Closure ist eine „Funktion erster Klasse“ (first-class function) inklusive der lokalen Variablen ihres Entstehungskontextes. Die Funktion hat auf diese Variablen Zugriff, …"
 image: "./Untitled-design3.jpg"
 ---
+
+[Entwicklung](../../categories/entwicklung.md) · [Alle Artikel](../README.md)
 
 Eine Closure ist eine „Funktion erster Klasse“ (*first-class function*) inklusive der lokalen Variablen ihres Entstehungskontextes. Die Funktion hat auf diese Variablen Zugriff, auch außerhalb des Gültigkeitsbereiches der übergeordneten Funktion bzw. auch, nachdem die übergeordnete Funktion bereits durchlaufen ist. Darum wird Closure im Deutschen auch als *Funktionsabschluss* übersetzt.
 

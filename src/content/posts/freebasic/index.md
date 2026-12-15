@@ -3,10 +3,10 @@ title: "FreeBASIC"
 date: 2024-07-28T23:59:00
 updated: 2024-01-10T07:56:52
 category: "programmiersprachen"
-tags: []
-description: "FreeBASIC ist eine prozedurale Programmiersprache aus der BASIC-Sprachfamilie, die stark an QuickBASIC angelehnt ist. Die Entwicklung begann im Herbst 2004. Als Initiator des …"
 image: "./Untitled-design4.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 FreeBASIC ist eine prozedurale Programmiersprache aus der BASIC-Sprachfamilie, die stark an QuickBASIC angelehnt ist. Die Entwicklung begann im Herbst 2004. Als Initiator des Projektes gilt der Brasilianer *Andre Victor T. Vincentini*. 2014 erschien FreeBASIC in der Version 1.00.0, welche unter anderem 64-Bit-Unterstützung beinhaltete.
 

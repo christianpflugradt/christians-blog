@@ -3,10 +3,10 @@ title: "Guice"
 date: 2021-05-09T23:59:00
 updated: 2022-06-05T11:34:37
 category: "werkzeuge"
-tags: ["inversion-of-control", "java"]
-description: "Google Guice ist ein leichtgewichtiges Framework für Dependency Injection (DI) in Java und damit eine gute Wahl für ein Java-Programm, das ohne ein Framework wie Spring oder eine …"
 image: "./Untitled-design2.jpg"
 ---
+
+[Werkzeuge](../../categories/werkzeuge.md) · [Alle Artikel](../README.md)
 
 Google Guice ist ein leichtgewichtiges Framework für [Dependency Injection](../dependency-injection/index.md) (DI) in [Java](../java/index.md) und damit eine gute Wahl für ein Java-Programm, das ohne ein Framework wie Spring oder eine Java-EE-Implementierung entwickelt wird.
 

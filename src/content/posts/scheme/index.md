@@ -3,10 +3,10 @@ title: "Scheme"
 date: 2022-11-20T23:59:00
 updated: 2022-11-06T10:27:39
 category: "programmiersprachen"
-tags: []
-description: "Scheme ist eine vorrangig funktionale Sprache und ein Dialekt aus der Familie der Lisp-Sprachen. Ebenso wie später Common Lisp ist Scheme gewissermaßen ein Nachfolger des …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Scheme ist eine vorrangig funktionale Sprache und ein Dialekt aus der Familie der Lisp-Sprachen. Ebenso wie später [Common Lisp](../common-lisp/index.md) ist Scheme gewissermaßen ein Nachfolger des Dialektes *Maclisp*.
 

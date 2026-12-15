@@ -3,10 +3,10 @@ title: "Scrum"
 date: 2021-12-19T23:59:00
 updated: 2021-12-12T13:01:00
 category: "methodiken"
-tags: []
-description: "Scrum ist ein Rahmenwerk aus dem Projekt- und Produktmanagement, das vorrangig in der Softwareentwicklung eingesetzt wird. Die Idee ist den beiden US-amerikanischen …"
 image: "./Untitled-design16.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Scrum ist ein Rahmenwerk aus dem Projekt- und Produktmanagement, das vorrangig in der Softwareentwicklung eingesetzt wird. Die Idee ist den beiden US-amerikanischen Softwareentwicklern *Jeff Sutherland* und *Ken Schwaber* um 1993 herum gekommen. Der Begriff Scrum ist allerdings noch älter und kann den beiden Wissensmanagement-Wissenschaftlern *Ikujirō Nonaka* und *Hirotaka Takeuchi* zugerechnet werden, die ihn in dem 1986 im *Harvard Business Review* veröffentlichten Beitrag *The New New Product Development Game* verwendeten. Scrum ist ein Begriff aus dem Rugby und kann mit „Gedränge“ übersetzt werden.
 

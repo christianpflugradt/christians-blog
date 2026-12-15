@@ -3,10 +3,10 @@ title: "C"
 date: 2020-11-08T23:59:00
 updated: 2023-10-09T08:26:10
 category: "programmiersprachen"
-tags: ["prozedurale-programmierung", "unix"]
-description: "C ist eine kompilierbare, statisch typisierte, prozedurale Programmiersprache, die Anfang der 1970er Jahre von den US-Amerikanern Dennis Ritchie und Ken Thompson zur …"
 image: "./Untitled-design23.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 C ist eine kompilierbare, statisch typisierte, prozedurale Programmiersprache, die Anfang der 1970er Jahre von den US-Amerikanern *Dennis Ritchie* und *Ken Thompson* zur Programmierung des Betriebssystems Unix entwickelt wurde. 1983 entwickelte das *American National Standards Institute* (ANSI) einen Standard der Sprache C, der seitdem auch als ANSI C, Standard C oder C89 bezeichnet wird. Dieser Standard wurde kurz darauf auch von der *International Organization for Standardization* (ISO) als C90 übernommen, wobei sich C89 und C90 auf dieselbe Version der Sprache C beziehen. Der C-Standard wird seitdem von der internationalen Arbeitsgruppe ISO/IEC JTC 1/SC22/WG14 weiterentwickelt. Die daraus bisher resultierenden Versionen mit den Kurznamen C99, C11 und C18 beziehen sich namentlich jeweils auf ihr Erscheinungsjahr.
 

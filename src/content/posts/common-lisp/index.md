@@ -3,10 +3,10 @@ title: "Common Lisp"
 date: 2022-01-09T23:59:00
 updated: 2022-05-20T08:17:08
 category: "programmiersprachen"
-tags: []
-description: "Common Lisp ist eine in erster Linie funktionale Programmiersprache, die aspektorientierte und mit CLOS, dem Common Lisp Object System, auch objektorientierte Programmierung …"
 image: "./Untitled-design15.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 Common Lisp ist eine in erster Linie funktionale Programmiersprache, die aspektorientierte und mit CLOS, dem *Common Lisp Object System*, auch objektorientierte Programmierung ermöglicht.
 

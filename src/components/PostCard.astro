@@ -13,7 +13,6 @@ const category = categories.find((c) => c.slug === post.data.category);
   <div class="card-body">
     <p class="eyebrow">{category?.name ?? post.data.category}</p>
     <h2><a href={postPath(post)}>{post.data.title}</a></h2>
-    <p>{post.data.description}</p>
     <p class="meta muted">{formatDate(post.data.date)}</p>
   </div>
 </li>

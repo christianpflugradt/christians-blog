@@ -3,10 +3,10 @@ title: "Problemlösungsprozess"
 date: 2020-04-12T23:59:00
 updated: 2021-09-12T09:02:18
 category: "methodiken"
-tags: ["entscheidungsfindung"]
-description: "Der Problemlösungsprozess beschreibt eine strukturierte Herangehensweise zur Lösung eines Problems. Dabei soll ausgehend von einem IST-Zustand ein SOLL-Zustand erreicht werden. Um …"
 image: "./Untitled-design10.jpg"
 ---
+
+[Methodiken](../../categories/methodiken.md) · [Alle Artikel](../README.md)
 
 Der Problemlösungsprozess beschreibt eine strukturierte Herangehensweise zur Lösung eines Problems. Dabei soll ausgehend von einem IST-Zustand ein SOLL-Zustand erreicht werden. Um eine geeignete, nachhaltige Lösung finden zu können, sollte man zunächst versuchen das Problem zu verstehen.
 

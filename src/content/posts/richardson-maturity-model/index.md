@@ -3,10 +3,10 @@ title: "Richardson Maturity Model"
 date: 2021-02-28T23:59:00
 updated: 2022-06-04T14:22:43
 category: "architektur"
-tags: ["web"]
-description: "Das Richardson Maturity Model (RMM) von Leonard Richardson aus dem Jahr 2008 ist ein Modell zur Klassifizierung von Web-APIs hinsichtlich ihrer RESTfulness. REST steht hier …"
 image: "./Untitled-design1.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Das Richardson Maturity Model (RMM) von *Leonard Richardson* aus dem Jahr 2008 ist ein Modell zur Klassifizierung von Web-APIs hinsichtlich ihrer *RESTfulness*. REST steht hier repräsentativ für die Möglichkeiten des World Wide Webs als Tech-Stack für Webservices und das RMM misst, inwieweit ein Webservice von diesen Gebrauch macht.
 

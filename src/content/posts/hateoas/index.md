@@ -3,10 +3,10 @@ title: "HATEOAS"
 date: 2020-01-19T23:59:00
 updated: 2021-12-10T13:56:10
 category: "architektur"
-tags: ["web"]
-description: "Die Abkürzung HATEOAS steht für Hypermedia as the Engine of Application State und bezeichnet einen Aspekt der REST-Architektur, eine REST-Schnittstelle über Verlinkungen erkundbar …"
 image: "./Untitled-design16.jpg"
 ---
+
+[Architektur](../../categories/architektur.md) · [Alle Artikel](../README.md)
 
 Die Abkürzung HATEOAS steht für *Hypermedia as the Engine of Application State* und bezeichnet einen Aspekt der REST-Architektur, eine REST-Schnittstelle über Verlinkungen erkundbar zu machen. Ein Client, der eine solche REST-Schnittstelle konsumiert, benötigt idealerweise nur die Root-URL, da er alle Ressourcen der Schnittstelle von dort über Verlinkungen erreicht.
 

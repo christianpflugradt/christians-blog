@@ -3,10 +3,10 @@ title: "R"
 date: 2023-12-31T23:59:00
 updated: 2024-01-10T10:53:41
 category: "programmiersprachen"
-tags: []
-description: "R ist eine Sprache mit einer ganz klaren Zielgruppe: Im Gegensatz zu fast allen auf meinem Blog vorgestellten Sprachen handelt es sich in erster Linie nicht um eine …"
 image: "./Untitled-design16.jpg"
 ---
+
+[Programmiersprachen](../../categories/programmiersprachen.md) · [Alle Artikel](../README.md)
 
 R ist eine funktionale und objektorientierte Programmiersprache für statistische Berechnungen und Graphiken. R ist weitestgehend zu der ursprünglich 1976 erschienen Sprache *S* kompatibel und kann als freie Implementierung derselbigen betrachtet werden. R wurde seit 1992 von den beiden Statistikern *Ross Ihaka* und *Robert Gentleman* an der Universität Auckland in Neuseeland entwickelt.
 
