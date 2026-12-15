@@ -8,4 +8,5 @@ Fehler gefunden? Dann gern ein Issue anlegen.
 
 ## Lizenz
 
-Die Texte der Artikel stehen unter [CC BY-NC-ND 4.0](LICENSE-CONTENT), © Christian Pflugradt. Der Quellcode der Website steht unter [Apache-2.0](LICENSE).
+- Die Texte in `src/content` (Artikel und Seiten, ohne die Bilder) stehen unter [CC BY-NC-ND 4.0](LICENSE-CONTENT), © Christian Pflugradt.
+- Der übrige Quellcode der Website steht unter [Apache-2.0](LICENSE).
