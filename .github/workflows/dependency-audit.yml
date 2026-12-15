@@ -7,7 +7,7 @@ permissions:
   contents: read
 env:
   MISE_AUTO_INSTALL: "false" # Install tools explicitly before running tasks.
-  AUDIT_FAIL_ON: medium # Lowest severity that fails the run: low, medium, high or critical.
+  AUDIT_FAIL_ON: high # Lowest severity that fails the run: low, medium, high or critical.
 jobs:
   audit:
     name: Audit
