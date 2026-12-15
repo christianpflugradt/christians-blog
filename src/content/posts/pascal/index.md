@@ -20,7 +20,7 @@ Weitere bekannte Pascal Compiler, die noch aktiv gepflegt werden, sind der in Ob
 
 Pascal war ursprünglich als Lehrsprache konzipiert. Aufgrund der mitgelieferten IDE, sehr schneller Kompilierzeiten und geschicktem Marketing hat Turbo Pascal in den 1980er Jahren sehr schnell an Popularität gewonnen. Seit Mitte der 1990er Jahre gibt es Delphi als einen populären Vertreter des Rapid Application Developments (RAD). Zu der Zeit, wo das Wasserfallmodell noch die Norm war, ermöglichte RAD ein sehr schnelles Prototyping.
 
-Heute bietet Pascal keine wesentlichen Alleinstellungsmerkmale mehr. Als eine sehr schnelle, kompilierte, statisch typisierte Sprache kann es am besten mit [C](/programmiersprachen/c/) und [C++](/programmiersprachen/cpp/) verglichen werden und differenziert sich von diesen beiden Sprachen vor allem durch seine sehr leicht lesbare Syntax.
+Heute bietet Pascal keine wesentlichen Alleinstellungsmerkmale mehr. Als eine sehr schnelle, kompilierte, statisch typisierte Sprache kann es am besten mit [C](../c/index.md) und [C++](../cpp/index.md) verglichen werden und differenziert sich von diesen beiden Sprachen vor allem durch seine sehr leicht lesbare Syntax.
 
 ## Einsatzbereiche
 
@@ -32,7 +32,7 @@ Ein heute immer noch sehr populäres in Object Pascal geschriebenes Programm ist
 
 ## Pros
 
-Pascal ist eine leicht zu erlernende Sprache mit einer gut lesbaren Syntax. Als eine kompilierte Sprache ist Pascal ähnlich schnell wie [C](/programmiersprachen/c/) und bietet eine gute Assembler-Integration für weitere Performanceoptimierungen.
+Pascal ist eine leicht zu erlernende Sprache mit einer gut lesbaren Syntax. Als eine kompilierte Sprache ist Pascal ähnlich schnell wie [C](../c/index.md) und bietet eine gute Assembler-Integration für weitere Performanceoptimierungen.
 
 Sprach-Features von Pascal, die ich interessant finde, sind Enums, Sets und eingeschränkte Wertebereiche. Der folgende Code verdeutlicht deren Verwendung:
 
@@ -79,7 +79,7 @@ Buchstaben ist ein `Set`, das die Buchstaben A bis F als Datentyp `char` enthäl
 
 ## Cons
 
-Pascal ist eine sehr geschwätzige Sprache. Statt Klammern oder Einrückungen wird ein Block über die Statements `begin` und `end` definiert. In Sprachen wie [C](/programmiersprachen/c/), [Go](/programmiersprachen/go/) oder [Java](/programmiersprachen/java/) wird der Beginn eines Blockes typischerweise in der gleichen Zeile eingeleitet wie z.B. der Schleifen- oder Methodenkopf. In Pascal besteht ein If-Else-Block bereits aus sechs Zeilen zusätzlich zu den eigentlichen Block-Inhalten. Verschachtelungen können dadurch sehr unübersichtlich werden und Funktionen/Prozeduren passen schnell nicht mehr auf eine Bildschirmseite.
+Pascal ist eine sehr geschwätzige Sprache. Statt Klammern oder Einrückungen wird ein Block über die Statements `begin` und `end` definiert. In Sprachen wie [C](../c/index.md), [Go](../go/index.md) oder [Java](../java/index.md) wird der Beginn eines Blockes typischerweise in der gleichen Zeile eingeleitet wie z.B. der Schleifen- oder Methodenkopf. In Pascal besteht ein If-Else-Block bereits aus sechs Zeilen zusätzlich zu den eigentlichen Block-Inhalten. Verschachtelungen können dadurch sehr unübersichtlich werden und Funktionen/Prozeduren passen schnell nicht mehr auf eine Bildschirmseite.
 
 Mit Object Pascal ist die Verwendung von Klassen möglich. Sämtliche Felder und Funktionen/Prozeduren einer Klasse müssen als Typ deklariert werden, und werden dann zusätzlich noch implementiert. Der folgende Code verdeutlicht dies:
 
@@ -121,7 +121,7 @@ Aus lehrender Sicht finde ich die Differenzierung zwischen Prozeduren und Funkti
 
 In der Praxis führt dies dazu, dass z.B. vier Integer-Variablen deklariert werden müssen, um über die Prozedur `GetDate()` des Free Pascal Compilers das aktuelle Jahr zu beziehen. Die Prozedur erwartet vier Integers für den Monat, das Jahr, den Tag des Monats und den Tag der Woche und füllt diese Argumente dann (Seiteneffekt). Wenn mich die anderen Informationen nicht interessieren, führt dies zu mehr Code als nötig, der dann vom Wesentlichen ablenkt und mehr Wartung erfordert, denn es muss natürlich sichergestellt sein, dass die zusätzlichen Variablen nicht zu Programmfehlern führen können.
 
-Zu weiterem Boilerplate-Code führt die strikte Typisierung. In [Java](/programmiersprachen/java/) beispielsweise können alle Objekte und auch primitive Datentypen in einem String konkateniert werden. In Pascal führt dies zu Kompilierfehlern. Um z.B. einen Integer in einem String auszugeben, muss eine entsprechende String-Formatierungsfunktion oder die Funktion `IntToStr()` verwendet werden. Pascal kennt übrigens keine mehrzeiligen Zeichenketten. Der Typ `string`, ein `array of char`, hält maximal 255 Zeichen. Um beliebig lange Strings abzubilden, kann stattdessen der Typ `AnsiString` verwendet werden.
+Zu weiterem Boilerplate-Code führt die strikte Typisierung. In [Java](../java/index.md) beispielsweise können alle Objekte und auch primitive Datentypen in einem String konkateniert werden. In Pascal führt dies zu Kompilierfehlern. Um z.B. einen Integer in einem String auszugeben, muss eine entsprechende String-Formatierungsfunktion oder die Funktion `IntToStr()` verwendet werden. Pascal kennt übrigens keine mehrzeiligen Zeichenketten. Der Typ `string`, ein `array of char`, hält maximal 255 Zeichen. Um beliebig lange Strings abzubilden, kann stattdessen der Typ `AnsiString` verwendet werden.
 
 Pascal verwendet als Zuweisungsoperator `:=` was mathematisch sauberer ist als der Operator `=` aber vor allem auch bedeutet, dass man jedes Mal zwei Zeichen für den Zuweisungsoperator eingeben muss. Bei vielen Tastaturlayouts sind das zwei Mal zwei Tasten, wenn beide Zeichen nur bei gedrückter Shift-Taste erzeugt werden können.
 
@@ -135,7 +135,7 @@ Pascal bietet keine nativen Collections abseits von Arrays und Sets. Arrays habe
 
 Die verschiedenen Pascal-Compiler sind untereinander nicht kompatibel. Viele Funktionen der Standard-Bibliotheken sind Compiler-spezifisch.
 
-Genau wie [C](/programmiersprachen/c/) hat Pascal keine automatische Speicherbereinigung. Dadurch können Pascal-Programme extrem schnell sein, es erhöht sich aber auch die Gefahr von Programmfehlern und im speziellen *Memory Leaks*.
+Genau wie [C](../c/index.md) hat Pascal keine automatische Speicherbereinigung. Dadurch können Pascal-Programme extrem schnell sein, es erhöht sich aber auch die Gefahr von Programmfehlern und im speziellen *Memory Leaks*.
 
 ## Datenblatt
 

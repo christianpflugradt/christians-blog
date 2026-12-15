@@ -81,7 +81,7 @@ Mit Python kommt auch eine REPL (read evaluate print loop), die ich persönlich 
 
 ## Cons
 
-Wie andere Interpretersprachen ist Python langsamer als Sprachen wie [C](/programmiersprachen/c/) und [Go](/programmiersprachen/go/), was aber versucht wird mit auf Performance getrimmten Implementierungen der Sprache wie Cython und MicroPython auszugleichen.
+Wie andere Interpretersprachen ist Python langsamer als Sprachen wie [C](../c/index.md) und [Go](../go/index.md), was aber versucht wird mit auf Performance getrimmten Implementierungen der Sprache wie Cython und MicroPython auszugleichen.
 
 Mein größter Kritikpunkt an Python ist der Einsatz von Einrückungen als Strukturelemente, ähnlich wie in der Auszeichnungssprache YAML. Während andere Sprachen Blöcke durch geschweifte Klammern oder das Schlüsselwort `end` begrenzen, tut Python dies durch Einrückungen (Tabs oder mehrere Leerzeichen), was nur dann gut funktioniert, wenn alle beteiligten Entwickler die gleiche Tablänge verwenden.
 
@@ -138,7 +138,7 @@ Ein weiterer Kritikpunkt ist die Syntax bei der Listenverarbeitung, die in Pytho
 '\n'.join([''.join(['\t{:3}'.format(col) for col in row]) for row in res])
 ```
 
-Ich verwende Python sehr gerne zum Skripting und Prototyping sowie für kleinere Programme, setze für größere Geschäftsanwendungen aber lieber auf eine Sprache wie [Java](/programmiersprachen/java/), die mir mehr Freiheiten bei der Modellierung einer Geschäftsdomäne gibt.
+Ich verwende Python sehr gerne zum Skripting und Prototyping sowie für kleinere Programme, setze für größere Geschäftsanwendungen aber lieber auf eine Sprache wie [Java](../java/index.md), die mir mehr Freiheiten bei der Modellierung einer Geschäftsdomäne gibt.
 
 ## Datenblatt
 

@@ -16,7 +16,7 @@ In diesem Beitrag setze ich mich neben FreeBASIC auch mit der BASIC-Sprachfamili
 
 BASIC – Beginners‘ All-purpose Symbolic Instruction Code – ist eine Sprachfamilie, die ihren Ursprung im Jahr 1963 hat. Die beiden Professoren *John George Kemeny* und *Thomas Eugene Kurtz* entwickelten das erste BASIC am Dartmouth College für das Betriebssystem Dartmouth Time Sharing System (DTSS). Zur Differenzierung wurde es erst später als Dartmouth BASIC bezeichnet.
 
-BASIC orientierte sich in der Syntax an [Fortran](/programmiersprachen/fortran/) und *Algol* und erschien als Fortsetzung der ein Jahr zuvor von John George Kemeny entwickelten sehr rudimentären Sprache *Dartmouth Oversimplified Programming Experiment* (DOPE). Mit der Entwicklung dieser Sprachen zielten Kemeny und Kurtz darauf ab, Studenten und Lehrkräften den einfachen Umgang mit Computern zu ermöglichen.
+BASIC orientierte sich in der Syntax an [Fortran](../fortran/index.md) und *Algol* und erschien als Fortsetzung der ein Jahr zuvor von John George Kemeny entwickelten sehr rudimentären Sprache *Dartmouth Oversimplified Programming Experiment* (DOPE). Mit der Entwicklung dieser Sprachen zielten Kemeny und Kurtz darauf ab, Studenten und Lehrkräften den einfachen Umgang mit Computern zu ermöglichen.
 
 > Our vision was that every student on campus should have access to a computer, and any faculty member should be able to use a computer in the classroom whenever appropriate. It was as simple as that.
 >
@@ -30,7 +30,7 @@ Bereits zu Beginn in den 1970er Jahren gab es über ein Dutzend BASIC-Dialekte. 
 
 Microsoft QuickBASIC erschien ursprünglich 1985 als integrierte Entwicklungsumgebung mit BASIC-Compiler für MS-DOS. Mit QBasic erschien 1991 eine Art Nachfolger für MS-DOS und Windows, der bis einschließlich Windows ME mit dem Betriebssystem ausgeliefert wurde. QBasic blieb abwärtskompatibel, brachte aber zugleich modernere Konzepte in die Sprache ein, wie Labels als Sprungadresse alternativ zu Zeilennummern, Subroutinen und strukturierte Typen.
 
-Mit dem Erscheinen moderner Sprachen wie [C](/programmiersprachen/c/), [Python](/programmiersprachen/python/), [Java](/programmiersprachen/java/) oder [JavaScript](/programmiersprachen/javascript/) und immer leistungsfähigerer Heimcomputer und Betriebssysteme verlor BASIC massiv an Bedeutung und wird heutzutage primär von Hobbyisten verwendet. Bemerkenswert für BASIC ist, dass viele heutzutage noch in Weiterentwicklung befindlichen Dialekte proprietär sind.
+Mit dem Erscheinen moderner Sprachen wie [C](../c/index.md), [Python](../python/index.md), [Java](../java/index.md) oder [JavaScript](../javascript/index.md) und immer leistungsfähigerer Heimcomputer und Betriebssysteme verlor BASIC massiv an Bedeutung und wird heutzutage primär von Hobbyisten verwendet. Bemerkenswert für BASIC ist, dass viele heutzutage noch in Weiterentwicklung befindlichen Dialekte proprietär sind.
 
 Einer der modernen Vertreter von BASIC ist Visual Basic von Microsoft, das 1991 seinen Anfang nahm. Dieser Zweig von BASIC-Sprachen, zu dem auch Visual Basic for Applications (VBA) und Visual Basic Script (VBScript) zählen, zielt vergleichbar mit Delphi auf *Rapid Application Development* ab und hat in seiner Gesamtheit mit dem ursprünglichen BASIC nicht mehr viel zu tun.
 
@@ -96,13 +96,13 @@ FreeBASIC hat wie die meisten BASIC-Dialekte eine an menschliche Sprache angeleh
 
 FreeBASIC bietet native Unterstützungen für Vollbildanwendungen und populäre Graphikbibliotheken wie *OpenGL*, *SDL* und *Cairo* und taugt durchaus zur Entwicklung einfacher Spiele.
 
-FreeBASIC kann Anfängern, die systemnahe Programmierung erlernen wollen, als Sprungbrett dienen, um sich in einem zweiten Schritt mit Sprachen wie [C](/programmiersprachen/c/) und [Pascal](/programmiersprachen/pascal/) vertraut zu machen.
+FreeBASIC kann Anfängern, die systemnahe Programmierung erlernen wollen, als Sprungbrett dienen, um sich in einem zweiten Schritt mit Sprachen wie [C](../c/index.md) und [Pascal](../pascal/index.md) vertraut zu machen.
 
 ## Cons
 
-FreeBASIC differenziert wie [Pascal](/programmiersprachen/pascal/)-ähnliche Sprachen zwischen Subroutinen und Funktionen, wobei nur letztere einen Rückgabewert besitzen. Diese Unterscheidung hat aus meiner persönlichen Sicht mehr Nachteile als Vorteile, da sie die Syntax in erster Linie komplizierter macht als sie sein müsste.
+FreeBASIC differenziert wie [Pascal](../pascal/index.md)-ähnliche Sprachen zwischen Subroutinen und Funktionen, wobei nur letztere einen Rückgabewert besitzen. Diese Unterscheidung hat aus meiner persönlichen Sicht mehr Nachteile als Vorteile, da sie die Syntax in erster Linie komplizierter macht als sie sein müsste.
 
-Wie auch in [Pascal](/programmiersprachen/pascal/) gibt es mehrere Möglichkeiten, einen Wert aus einer Funktion zurückzugeben. Es können zwei implizite Variablen dafür verwendet werden, von denen die erste den Namen der Funktion trägt und die andere `FUNCTION` heißt, oder es kann ein Wert direkt mit `RETURN` zurückgegeben werden, was im Gegensatz zu den Alternativen auch direkt die Funktion beendet. Auch hier finde ich, dass die Differenzierung wenig Vorteile hat, aber die Sprache im Gegenzug komplizierter macht.
+Wie auch in [Pascal](../pascal/index.md) gibt es mehrere Möglichkeiten, einen Wert aus einer Funktion zurückzugeben. Es können zwei implizite Variablen dafür verwendet werden, von denen die erste den Namen der Funktion trägt und die andere `FUNCTION` heißt, oder es kann ein Wert direkt mit `RETURN` zurückgegeben werden, was im Gegensatz zu den Alternativen auch direkt die Funktion beendet. Auch hier finde ich, dass die Differenzierung wenig Vorteile hat, aber die Sprache im Gegenzug komplizierter macht.
 
 Auch bei der Deklaration einer Variablen via `DIM` gibt es zwei Alternativen: `DIM AS <TYPE> <VARIABLE>` ist gleichwertig mit `DIM <VARIABLE> AS TYPE`. Wie schon zuvor erhöht dies unnötig die Komplexität bei einer Sprache, die es als primäres Ziel hat, Anfängern einen Einstieg in die Programmierung zu bieten.
 

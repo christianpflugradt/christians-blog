@@ -12,11 +12,11 @@ C++ ist eine kompilierte, statisch typisierte Programmiersprache, die sowohl pro
 
 ## Alleinstellungsmerkmale
 
-C++ ist ein Superset (Obermenge) von [C](/programmiersprachen/c/), also vollständig mit diesem kompatibel. Damit gehört es zu den schnellsten High-Level-Sprachen und ist z.B. schneller als [Go](/programmiersprachen/go/) und [Rust](/programmiersprachen/rust/). C++ ist über die Jahre enorm gewachsen, bietet eine Vielzahl an Abstraktionen und Konzepten und eine riesige Standardbibliothek. C++ ist die Sprache der Wahl, wenn ein ähnliches Performance-Niveau wie mit [C](/programmiersprachen/c/) erreicht werden soll, aber auch ein hoher Bedarf an objektorientierten Strukturierungsmöglichkeiten wie Polymorphie besteht. Einige Konzepte in C++ sind so einzigartig, dass sie in keiner oder kaum einer anderen Sprache angetroffen werden, etwa *Friend Declarations*.
+C++ ist ein Superset (Obermenge) von [C](../c/index.md), also vollständig mit diesem kompatibel. Damit gehört es zu den schnellsten High-Level-Sprachen und ist z.B. schneller als [Go](../go/index.md) und [Rust](../rust/index.md). C++ ist über die Jahre enorm gewachsen, bietet eine Vielzahl an Abstraktionen und Konzepten und eine riesige Standardbibliothek. C++ ist die Sprache der Wahl, wenn ein ähnliches Performance-Niveau wie mit [C](../c/index.md) erreicht werden soll, aber auch ein hoher Bedarf an objektorientierten Strukturierungsmöglichkeiten wie Polymorphie besteht. Einige Konzepte in C++ sind so einzigartig, dass sie in keiner oder kaum einer anderen Sprache angetroffen werden, etwa *Friend Declarations*.
 
 ## Einsatzbereiche
 
-C++ wird vor allem in Anwendungen mit graphischen Komponenten und hohen Ansprüchen an die Performance eingesetzt. Es dient dabei häufig als Ergänzung zu [C](/programmiersprachen/c/) und kommt zum Einsatz, wenn der prozedurale Ansatz von [C](/programmiersprachen/c/) zu kurz kommt, etwa in der GUI-Entwicklung. C++ ist aber auch eine beliebte Sprache im Embedded-Umfeld, für Treiber und Compiler sowie im Machine Learning und in der Wissenschaft.
+C++ wird vor allem in Anwendungen mit graphischen Komponenten und hohen Ansprüchen an die Performance eingesetzt. Es dient dabei häufig als Ergänzung zu [C](../c/index.md) und kommt zum Einsatz, wenn der prozedurale Ansatz von [C](../c/index.md) zu kurz kommt, etwa in der GUI-Entwicklung. C++ ist aber auch eine beliebte Sprache im Embedded-Umfeld, für Treiber und Compiler sowie im Machine Learning und in der Wissenschaft.
 
 Viele Standardwerkzeuge verschiedener Betriebssysteme sind in C++ programmiert, darunter die GNU Compiler Collection (GCC), der Advanced Package Manager (APT) und die Laufzeitumgebung Cygwin. Viele Graphikprogramme wie Adobe Photoshop und Blender sind in C++ geschrieben, ebenso komplexe Client-Software wie MS Office, Google Earth und der Video LAN Player.
 
@@ -24,7 +24,7 @@ C++ ist eine beliebte Sprache in der Datenbankentwicklung und kommt unter andere
 
 Die meisten Spiele-Engines basieren auf C++, etwa die Unreal Engine, CryEngine, Unity und die id Tech Engines.
 
-Bei der systemnahen Entwicklung, vor allem bei Werkzeugen ohne graphische Komponente, steht C++ in starker Konkurrenz zu [C](/programmiersprachen/c/).
+Bei der systemnahen Entwicklung, vor allem bei Werkzeugen ohne graphische Komponente, steht C++ in starker Konkurrenz zu [C](../c/index.md).
 
 ## Pros
 
@@ -36,11 +36,11 @@ C++ ist auch eine gute Wahl, weil es einem die Grundlagen von Computern näher b
 
 ## Cons
 
-Die große Vielfalt an Abstraktionen kann als Nachteil gesehen und als Argument gegen C++ und für [C](/programmiersprachen/c/) verwendet werden.
+Die große Vielfalt an Abstraktionen kann als Nachteil gesehen und als Argument gegen C++ und für [C](../c/index.md) verwendet werden.
 
-Als Sprache mit manueller Speicherverwaltung gelten für C++ ähnliche Nachteile wie für [C](/programmiersprachen/c/) und [Pascal](/programmiersprachen/pascal/). Der Gewinn an Kontrolle und Performance bzw. Effizienz geht zu Lasten der Komplexität und Fehleranfälligkeit.
+Als Sprache mit manueller Speicherverwaltung gelten für C++ ähnliche Nachteile wie für [C](../c/index.md) und [Pascal](../pascal/index.md). Der Gewinn an Kontrolle und Performance bzw. Effizienz geht zu Lasten der Komplexität und Fehleranfälligkeit.
 
-Durch die hohe Komplexität ist die Entwicklungsgeschwindigkeit eher langsam als in modernen Sprachen wie [Python](/programmiersprachen/python/) und [Ruby](/programmiersprachen/ruby/). Gleichzeitig ist es schwieriger auf dem Arbeitsmarkt gute Entwickler für C++ zu finden, als solche für andere populäre Sprachen wie [Java](/programmiersprachen/java/) und [C#](/programmiersprachen/c-sharp/).
+Durch die hohe Komplexität ist die Entwicklungsgeschwindigkeit eher langsam als in modernen Sprachen wie [Python](../python/index.md) und [Ruby](../ruby/index.md). Gleichzeitig ist es schwieriger auf dem Arbeitsmarkt gute Entwickler für C++ zu finden, als solche für andere populäre Sprachen wie [Java](../java/index.md) und [C#](../c-sharp/index.md).
 
 Funktionen in C++ sind leider keine First-Class Functions. Damit bietet C++ nur eingeschränkte Unterstützung für funktionale Programmierung.
 

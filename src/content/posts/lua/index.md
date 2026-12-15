@@ -14,7 +14,7 @@ Für die Sprache als Nachfolger der *Simple Object Language* (SOL) – *Sol* ist
 
 ## Alleinstellungsmerkmale
 
-Lua ist leichtgewichtig, schnell und einfach in andere Programme einzubinden. Der Lua-Interpreter inklusive der Standardbibliothek besteht aus unter 30,000 Zeilen [C](/programmiersprachen/c/)-Code und beansprucht in Summe weniger als 1 Megabyte an Speicherplatz. Lua gilt im Vergleich zu anderen Skriptsprachen wie [Python](/programmiersprachen/python/), [Ruby](/programmiersprachen/ruby/) und [PHP](/programmiersprachen/php/) als sehr schnell. Lua bietet eine API für [C](/programmiersprachen/c/) und damit eine einfache Interaktionsmöglichkeit zwischen [C](/programmiersprachen/c/)– und Lua-Code.
+Lua ist leichtgewichtig, schnell und einfach in andere Programme einzubinden. Der Lua-Interpreter inklusive der Standardbibliothek besteht aus unter 30,000 Zeilen [C](../c/index.md)-Code und beansprucht in Summe weniger als 1 Megabyte an Speicherplatz. Lua gilt im Vergleich zu anderen Skriptsprachen wie [Python](../python/index.md), [Ruby](../ruby/index.md) und [PHP](../php/index.md) als sehr schnell. Lua bietet eine API für [C](../c/index.md) und damit eine einfache Interaktionsmöglichkeit zwischen [C](../c/index.md)– und Lua-Code.
 
 ## Einsatzbereiche
 
@@ -24,11 +24,11 @@ Folgende Softwares u.a. können mit Lua-Skripten erweitert werden: Adobe Photosh
 
 ## Pros
 
-Die vorrangigen Vorteile der Sprache Lua sind ihre Geschwindigkeit, die geringe Installationsgröße und die bidirektionale Interationsmöglichkeit mit Code der Sprachen [C](/programmiersprachen/c/) und [C++](/programmiersprachen/cpp/).
+Die vorrangigen Vorteile der Sprache Lua sind ihre Geschwindigkeit, die geringe Installationsgröße und die bidirektionale Interationsmöglichkeit mit Code der Sprachen [C](../c/index.md) und [C++](../cpp/index.md).
 
 Durch seine einfache Syntax, wenige Datentypen und den kleinen Funktionsumfang eignet sich Lua gut als Einsteigersprache. Wenn man sich für eine der Anwendungen, die durch Lua erweitert werden können, oder Videospiele begeistert, kann sich der Einstieg in Lua fast spielerisch gestalten.
 
-Funktionen sind in Lua First-Class Citizens und ermöglichen damit die Umsetzung von *Currying* und [Closures](/entwicklung/closure/).
+Funktionen sind in Lua First-Class Citizens und ermöglichen damit die Umsetzung von *Currying* und [Closures](../closure/index.md).
 
 Das mächtigste Werkzeug in Lua ist der einzige strukturierte Datentyp *Table*, der ein assoziatives Array darstellt, welches alle anderen Datentypen (außer *nil*) speichern kann. Jedem Table kann ein *Meta Table* zugeordnet werden, womit die Möglichkeit geschaffen wird Operatoren für diesen Table zu überladen. Mithilfe von Tables und Meta Tables lässt sich z.B. auch Objektorientierung realisieren.
 

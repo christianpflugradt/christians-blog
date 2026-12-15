@@ -14,7 +14,7 @@ Sed ist in den Jahren 1973 und 1974 in den *Bell Labs* von *Lee E. McMahon* entw
 
 ## Einordnung
 
-Genau wie [Awk](/werkzeuge/awk/) sehe ich Sed als nützliches Werkzeug im CI/CD-Umfeld und für gelegentliche Textverarbeitungsaufgaben. Ein Sed-Aufruf, der bestimmte Informationen aus einer Datei ausliest, ist wesentlich kompakter als z.B. ein [Python](/programmiersprachen/python/)-Skript, das den gleichen Zweck erfüllen könnte, und daher für einfache Aufgaben für mich die erste Wahl.
+Genau wie [Awk](../awk/index.md) sehe ich Sed als nützliches Werkzeug im CI/CD-Umfeld und für gelegentliche Textverarbeitungsaufgaben. Ein Sed-Aufruf, der bestimmte Informationen aus einer Datei ausliest, ist wesentlich kompakter als z.B. ein [Python](../python/index.md)-Skript, das den gleichen Zweck erfüllen könnte, und daher für einfache Aufgaben für mich die erste Wahl.
 
 Es sind mehrere Varianten von Sed im Umlauf, die sich mehr oder weniger geringfügig unterscheiden. Mir bekannt sind GNU Sed, welches mit den meisten Linux-Distributionen mit ausgeliefert wird und FreeBSD Sed, welches der Standard auf OS X ist. Die beiden Varianten unterscheiden sich in einigen Details hinsichtlich der Sed-Flags und der Escape-Sequenzen. Für diesen Beitrag verwende ich GNU Sed.
 

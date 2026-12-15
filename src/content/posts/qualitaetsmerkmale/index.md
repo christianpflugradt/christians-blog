@@ -120,11 +120,11 @@ Wir sollten vermeiden, bei der Formulierung von Qualitätszielen Lösungen vorzu
 
 ## Ableitung von Entscheidungen
 
-Auf Basis der formulierten Qualitätsziele lassen sich (Architektur-)Entscheidungen treffen. Gleichzeitig stellen sie sicher, dass getroffene Entscheidungen zu den Qualitätszielen des Produktes passen und können als Argumentationsgrundlage für fundierte und langlebige Entscheidungen genutzt werden. Allen Projekt- bzw. Produktbeteiligten geben Qualitätsziele Klarheit bzgl. der Ausrichtung des Produktes. Früher oder später kommt es in jedem Projekt zu Fluktuation. Entscheidungen können deutlich stabiler und langlebiger sein, wenn auch neuen Mitgliedern transparent ist, warum bestimmte Entscheidungen getroffen wurden. So lässt sich auch leichter bewerten, ob eine Entscheidung zu einem späteren Zeitpunkt noch beibehalten werden soll, oder sich die Sachlage geändert hat. Unterstützend können [Architecture Decision Records](/methodiken/architecture-decision-records/) angefertigt werden.
+Auf Basis der formulierten Qualitätsziele lassen sich (Architektur-)Entscheidungen treffen. Gleichzeitig stellen sie sicher, dass getroffene Entscheidungen zu den Qualitätszielen des Produktes passen und können als Argumentationsgrundlage für fundierte und langlebige Entscheidungen genutzt werden. Allen Projekt- bzw. Produktbeteiligten geben Qualitätsziele Klarheit bzgl. der Ausrichtung des Produktes. Früher oder später kommt es in jedem Projekt zu Fluktuation. Entscheidungen können deutlich stabiler und langlebiger sein, wenn auch neuen Mitgliedern transparent ist, warum bestimmte Entscheidungen getroffen wurden. So lässt sich auch leichter bewerten, ob eine Entscheidung zu einem späteren Zeitpunkt noch beibehalten werden soll, oder sich die Sachlage geändert hat. Unterstützend können [Architecture Decision Records](../architecture-decision-records/index.md) angefertigt werden.
 
 Zur Veranschaulichung führe ich hier einige Entscheidungen auf, die ich für das Produkt PwMan3 auf Basis meiner formulierten Qualitätsziele getroffen habe:
 
--   PwMan3 wird mit der [Java](/programmiersprachen/java/)-Platform umgesetzt (**Wartbarkeit** und **Wiederherstellbarkeit**)
+-   PwMan3 wird mit der [Java](../java/index.md)-Platform umgesetzt (**Wartbarkeit** und **Wiederherstellbarkeit**)
 -   PwMan3 verwendet für den Zugriff ein System aus Kurzbegriffen, üblicherweise ist nur eine einzelne Interaktion notwendig, um eine Aktion durchzuführen (**Bedienbarkeit**)
 -   PwMan3 sichert unwiderrufliche Aktionen bei Bedarf durch eine Sicherheitsabfrage ab (**Bedienbarkeit**)
 -   PwMan3 legt sensible Daten nur möglichst kurz im Arbeitsspeicher ab (**Vertraulichkeit**)
@@ -132,11 +132,11 @@ Zur Veranschaulichung führe ich hier einige Entscheidungen auf, die ich für da
 -   PwMan3 bietet keine Möglichkeit zur Passwortwiederherstellung (**Vertraulichkeit**)
 -   PwMan3 ist 100% offline, es gibt keine automatische Aktualisierung, Synchronisation oder Schnittstelle zu anderen Diensten (**Vertraulichkeit** und **Wartbarkeit**)
 -   PwMan3 bietet keine Integration in andere Software, etwa als Webbrowser-Plugin (**Vertraulichkeit** und **Wartbarkeit**)
--   PwMan3 ist modular aufgebaut und orientiert sich an [hexagonaler Architektur](/architektur/hexagonale-architektur/) (**Wartbarkeit**)
--   PwMan3 hat eine hohe Testabdeckung und sichert seine Architektur mit [ArchUnit](/werkzeuge/archunit/) ab (**Wartbarkeit**)
+-   PwMan3 ist modular aufgebaut und orientiert sich an [hexagonaler Architektur](../hexagonale-architektur/index.md) (**Wartbarkeit**)
+-   PwMan3 hat eine hohe Testabdeckung und sichert seine Architektur mit [ArchUnit](../archunit/index.md) ab (**Wartbarkeit**)
 -   PwMan3 verwendet nur dort Abhängigkeiten, wo der Mehrwert gegenüber des Risikos als sehr hoch angesehen wird (**Vertraulichkeit** und **Wartbarkeit**)
 -   PwMan3 kann durch den simplen Austausch einer Jar-Datei aktualisiert werden (**Wiederherstellung** und **Wartbarkeit**)
 
 ## Fazit
 
-Qualitätsmerkmale geben die grobe Richtung vor und liefern Orientierungspunkte für alle Projek-/Produktbeteiligten, sie geben aber keine Antworten auf Detailfragen. Welche Ausfallszenarien etwa werden berücksichtigt und wie sehen die Wiederherstellungsmaßnahmen aus? Um auf dieser Ebene Klarheit zu schaffen und Entscheidungen zu treffen, bietet es sich an, Qualitätsszenarien zu entwickeln. Mit diesem Thema werde ich mich im nächsten Beitrag in der Kategorie [Architektur](/category/architektur/) auseinandersetzen.
+Qualitätsmerkmale geben die grobe Richtung vor und liefern Orientierungspunkte für alle Projek-/Produktbeteiligten, sie geben aber keine Antworten auf Detailfragen. Welche Ausfallszenarien etwa werden berücksichtigt und wie sehen die Wiederherstellungsmaßnahmen aus? Um auf dieser Ebene Klarheit zu schaffen und Entscheidungen zu treffen, bietet es sich an, Qualitätsszenarien zu entwickeln. Mit diesem Thema werde ich mich im nächsten Beitrag in der Kategorie [Architektur](../../categories/architektur.md) auseinandersetzen.

@@ -25,7 +25,7 @@ Das Law of Demeter besagt, dass ein Objekt nur mit Objekten in seiner unmittelba
 -   auf die an `foo` übergebenen Argumente
 -   auf Objekte, die innerhalb von `foo` instanziert werden
 
-Im Gegensatz zu vielen anderen Prinzipien wie dem [Single Responsibility Principle](/entwicklung/single-responsibility-principle/) und dem *Principle of Least Astonishment* ist ein Verstoß gegen das Law of Demeter eindeutig messbar und damit objektiv.
+Im Gegensatz zu vielen anderen Prinzipien wie dem [Single Responsibility Principle](../single-responsibility-principle/index.md) und dem *Principle of Least Astonishment* ist ein Verstoß gegen das Law of Demeter eindeutig messbar und damit objektiv.
 
 ## Beispiel
 
@@ -132,7 +132,7 @@ class Bestellservice {
 
 ## Vorteile
 
-Das Law of Demeter soll die [Wartbarkeit, Erweiterbarkeit und Testbarkeit](/architektur/qualitaetsmerkmale/) von Code verbessern. Es reduziert die Abhängigkeit zu internen Strukturen anderer Objekte und erhöht die Modularität. Ändern sich die Interna einer Klasse, so hat das Befolgen des Law of Demeter im Code insgesamt weniger Änderungen zur Folge, als wenn dies ignoriert werden würde. Ein regelmäßiges Verstoßen gegen das Law of Demeter erhöht die Kopplung verschiedener Klassen untereinander und kann langfristig in einem [Big Ball of Mud](/architektur/big-ball-of-mud/) enden. Denn je mehr Abhängigkeiten zwischen Klassen existieren, umso schwieriger wird es, die darunterliegenden Strukturen zu ändern.
+Das Law of Demeter soll die [Wartbarkeit, Erweiterbarkeit und Testbarkeit](../qualitaetsmerkmale/index.md) von Code verbessern. Es reduziert die Abhängigkeit zu internen Strukturen anderer Objekte und erhöht die Modularität. Ändern sich die Interna einer Klasse, so hat das Befolgen des Law of Demeter im Code insgesamt weniger Änderungen zur Folge, als wenn dies ignoriert werden würde. Ein regelmäßiges Verstoßen gegen das Law of Demeter erhöht die Kopplung verschiedener Klassen untereinander und kann langfristig in einem [Big Ball of Mud](../big-ball-of-mud/index.md) enden. Denn je mehr Abhängigkeiten zwischen Klassen existieren, umso schwieriger wird es, die darunterliegenden Strukturen zu ändern.
 
 Das Law of Demeter kann sich positiv auf die Software-Metrik *Response For a Class* (RFC) auswirken. Diese Metrik misst die Anzahl der möglichen aufgerufenen Methoden, die ein Aufruf einer Methode zur Folge haben kann. Diese wird potenziell dadurch reduziert, dass nur benachbarte Objekte miteinander „sprechen“.
 
@@ -150,11 +150,11 @@ Das Law of Demeter wirkt sich einerseits positiv auf die *Response for a Class* 
 
 Der Wert des Law of Demeter ist in erster Linie wie so vieles in der Software-Entwicklung kontextabhängig. Ein gutes Design enthält in der Regel weniger Verstöße gegen das Law of Demeter, als ein gewachsenes, schwer wartbares System. Aber nicht in jedem Fall sollte das Law of Demeter blind befolgt werden.
 
-Seine Stärken spielt das Law of Demeter meiner Meinung nach am besten innerhalb der Domäne aus, also dem fachlichen, möglichst Technik-freien Teil einer Software, in dem ich den größten Wert auf Verständlichkeit und nachhaltige Wartbarkeit lege. Das Beispiel weiter oben könnte aus einer Domäne nach Domain-driven Design kommen. In dem Fall wären die Bestellung ein [Aggregat](/architektur/domain-driven-design-entity-aggregate-und-domain-service/), die Bestellposition eine [Domain Entity](/architektur/domain-driven-design-entity-aggregate-und-domain-service/) innerhalb dieses Aggregats und der Preis ein [Value Object](/architektur/domain-driven-design-value-object/). Gemäß *Don’t Repeat Yourself* möchten wir vermeiden, dass Geschäftslogik dupliziert wird. Insofern ergibt sich automatisch, dass die Preisberechnung an zentraler Stelle erfolgt und dies so nah wie möglich an den beteiligten Entitäten. Kann allein aus einer Bestellung heraus der Preis berechnet werden, so wird diese Berechnung in diesem Aggregat selbst untergebracht.
+Seine Stärken spielt das Law of Demeter meiner Meinung nach am besten innerhalb der Domäne aus, also dem fachlichen, möglichst Technik-freien Teil einer Software, in dem ich den größten Wert auf Verständlichkeit und nachhaltige Wartbarkeit lege. Das Beispiel weiter oben könnte aus einer Domäne nach Domain-driven Design kommen. In dem Fall wären die Bestellung ein [Aggregat](../domain-driven-design-entity-aggregate-und-domain-service/index.md), die Bestellposition eine [Domain Entity](../domain-driven-design-entity-aggregate-und-domain-service/index.md) innerhalb dieses Aggregats und der Preis ein [Value Object](../domain-driven-design-value-object/index.md). Gemäß *Don’t Repeat Yourself* möchten wir vermeiden, dass Geschäftslogik dupliziert wird. Insofern ergibt sich automatisch, dass die Preisberechnung an zentraler Stelle erfolgt und dies so nah wie möglich an den beteiligten Entitäten. Kann allein aus einer Bestellung heraus der Preis berechnet werden, so wird diese Berechnung in diesem Aggregat selbst untergebracht.
 
 Ein Verstoß gegen das Law of Demeter in der Domäne ist für mich kein definitiver Fehler, aber auf jeden Fall ein Impuls, über die aktuelle Struktur nachzudenken.
 
-Anders verhält es sich bei reinen Datenklassen. In den meisten Sprachen wird zwischen Klassen, die Geschäftslogik beinhalten, und Klassen, die lediglich Datenstrukturen abbilden, nicht oder kaum differenziert. In [Java](/programmiersprachen/java/) kann die Verwendung von einem `record` seit kurzem ein Anhaltspunkt dafür sein, in [Kotlin](/programmiersprachen/kotlin/) ist es die `data class`.
+Anders verhält es sich bei reinen Datenklassen. In den meisten Sprachen wird zwischen Klassen, die Geschäftslogik beinhalten, und Klassen, die lediglich Datenstrukturen abbilden, nicht oder kaum differenziert. In [Java](../java/index.md) kann die Verwendung von einem `record` seit kurzem ein Anhaltspunkt dafür sein, in [Kotlin](../kotlin/index.md) ist es die `data class`.
 
 Wendet man das Law of Demeter auf eine API an, so kann dies schnell zu einem hohen Overhead führen. Nehmen wir als Beispiel wieder eine Bestellung und gehen wir davon aus, dass uns bei einem Aufruf eines API-Endpunktes lediglich das Land existiert. Der Zugriff auf das Datum könnte so aussehen: `bestellung.kunde.lieferadresse.land.isocode`
 

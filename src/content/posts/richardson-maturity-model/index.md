@@ -52,7 +52,7 @@ Auch wenn Richardson meines Wissens in seinem Vortrag nicht darauf eingegangen i
 
 ## Level 3: Hypermedia
 
-Level 3 beschreibt den Einsatz von Hypermedia Controls, im Wesentlichen das unter dem etwas sperrigen Namen bekannte Prinzip *Hypermedia as the Engine of Application State* ([HATEOAS](/architektur/hateoas/)), welches unter der Verlinkung in einem eigenen Beitrag beschrieben wird.
+Level 3 beschreibt den Einsatz von Hypermedia Controls, im Wesentlichen das unter dem etwas sperrigen Namen bekannte Prinzip *Hypermedia as the Engine of Application State* ([HATEOAS](../hateoas/index.md)), welches unter der Verlinkung in einem eigenen Beitrag beschrieben wird.
 
 HATEOAS führt zu einer sehr losen Kopplung zwischen der Schnittstelle und seinen Konsumenten, da die API explorierbar wird und durch den Einsatz von Hypermedia selbst dokumentiert ist, es also nicht mehr erforderlich ist, in ein separates Dokument zu schauen und sich als Konsument die Links selbst zusammenzubauen.
 

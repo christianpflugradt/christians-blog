@@ -10,16 +10,16 @@ image: "./Untitled-design1.jpg"
 
 *In dieser Mini-Serie schaue ich mir die Building Blocks im Domain-driven Design (DDD) an. Diese Bausteine gehören zum Tactical Design des DDD. Abgrenzend gibt es das Strategic Design, welches sich mit den High-Level-Aspekten der Domäne als Ganzes befasst, wie der Ubiquituos Language, Bounded Contexts und Context Maps. Strategic Design ist der Hands-On-Part im DDD und die Building Blocks stellen konkrete Möglichkeiten dar, um DDD in Code zu gießen.*
 
--   [Domain-driven Design: Value Object](/architektur/domain-driven-design-value-object/)
--   [Domain-driven Design: Entity, Aggregate und Domain Service](/architektur/domain-driven-design-entity-aggregate-und-domain-service/)
+-   [Domain-driven Design: Value Object](../domain-driven-design-value-object/index.md)
+-   [Domain-driven Design: Entity, Aggregate und Domain Service](../domain-driven-design-entity-aggregate-und-domain-service/index.md)
 -   Domain-driven Design: Factory und Repository
--   [Domain-driven Design: Domain Event](/architektur/domain-driven-design-domain-event/)
+-   [Domain-driven Design: Domain Event](../domain-driven-design-domain-event/index.md)
 
 Dieser dritte Teil der Serie befasst sich mit der *Factory* und dem *Repository*.
 
 ## Factory
 
-Factories sind auch als Entwurfsmuster außerhalb von Domain-driven Design bekannt. Sie erledigen auch hier den gleichen Zweck: Objekte erzeugen. Eine Factory im Domain-driven Design bildet aber auch Fachlichkeit ab und dies ist auch der Grund, warum ich davon abrate, Entities und Aggregates über einen üblichen Konstruktor, in [Java](/programmiersprachen/java/) etwa mit dem Keyword *new*, zu erzeugen: Die Erzeugung einer neuen Entity ist eine fachliche Transaktion und sollte mit einem fachlichen Namen versehen sein.
+Factories sind auch als Entwurfsmuster außerhalb von Domain-driven Design bekannt. Sie erledigen auch hier den gleichen Zweck: Objekte erzeugen. Eine Factory im Domain-driven Design bildet aber auch Fachlichkeit ab und dies ist auch der Grund, warum ich davon abrate, Entities und Aggregates über einen üblichen Konstruktor, in [Java](../java/index.md) etwa mit dem Keyword *new*, zu erzeugen: Die Erzeugung einer neuen Entity ist eine fachliche Transaktion und sollte mit einem fachlichen Namen versehen sein.
 
 Eine Factory kann darüber hinaus dafür zuständig sein, die neue Entity bei der Instanzierung mit einer Identität zu versorgen. Wie auch im gleichnamigen Entwurfsmuster, kann eine Factory aus dem Domain-driven Design je nach Kontext und Eingabeparametern auch Instanzen unterschiedlicher Klassen erzeugen.
 

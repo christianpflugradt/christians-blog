@@ -8,7 +8,7 @@ description: "Die Twelve-Factor App ist eine Methode um Software as a Service (S
 image: "./Untitled-design1-1.jpg"
 ---
 
-Die Twelve-Factor App ist eine Methode um Software as a Service (SaaS) zu bauen. Sie eignet sich grundsätzlich auch als Richtlinie zum Entwerfen von Microservices oder Cloud-basierten Anwendungen (*cloud native*) bzw. Software, die nach dem [DevOps](/methodiken/devops/)-Ansatz entwickelt und betrieben wird.
+Die Twelve-Factor App ist eine Methode um Software as a Service (SaaS) zu bauen. Sie eignet sich grundsätzlich auch als Richtlinie zum Entwerfen von Microservices oder Cloud-basierten Anwendungen (*cloud native*) bzw. Software, die nach dem [DevOps](../devops/index.md)-Ansatz entwickelt und betrieben wird.
 
 Die Methode zielt unter anderem darauf ab, Software zu entwickeln, die schnell deploybar, skalierbar, ersetzbar, portierbar und unabhängig von der Programmiersprache integrierbar ist.
 
@@ -92,7 +92,7 @@ Als Prozess wird eine ausgeführte Instanz der App verstanden.
 ## 10\. Dev-Prod-Vergleichbarkeit
 
 -   Die Zeit zwischen Deployments sollte möglichst kurz sein
--   Code-Entwickler und Code-Deployer sollten die gleichen Leute sein ([DevOps](/methodiken/devops/))
+-   Code-Entwickler und Code-Deployer sollten die gleichen Leute sein ([DevOps](../devops/index.md))
 -   Entwicklungs- und Produktions-Umgebung sollten so ähnlich wie möglich sein
 -   Es sollten die gleichen unterstützenden Dienste in Entwicklung und Produktion verwendet werden
 

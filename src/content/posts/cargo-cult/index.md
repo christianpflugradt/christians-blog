@@ -24,7 +24,7 @@ Cargo Cult kann sich in zahlreichen Bereichen manifestieren, sei es in AI und Ma
 
 ### 1\. Scrum als Tor zu echter Agilität
 
-Viele Unternehmen setzen [Scrum](/methodiken/scrum/)-Praktiken wie tägliche Stand-up-Meetings oder Sprint-Planungen als Symbole der Agilität ein. Doch ohne die Verinnerlichung grundlegender agiler Prinzipien wie Flexibilität, kontinuierliche Verbesserung und Kundenorientierung bleibt [Scrum](/methodiken/scrum/) bloße Fassade. Wenn etwa Daily Stand-ups lediglich als Statusberichte dienen, geht das eigentliche Potenzial der Zusammenarbeit verloren. Erst mit echter Verpflichtung und einer adaptiven Denkweise wird [Scrum](/methodiken/scrum/) zu einem Motor für Innovation.
+Viele Unternehmen setzen [Scrum](../scrum/index.md)-Praktiken wie tägliche Stand-up-Meetings oder Sprint-Planungen als Symbole der Agilität ein. Doch ohne die Verinnerlichung grundlegender agiler Prinzipien wie Flexibilität, kontinuierliche Verbesserung und Kundenorientierung bleibt [Scrum](../scrum/index.md) bloße Fassade. Wenn etwa Daily Stand-ups lediglich als Statusberichte dienen, geht das eigentliche Potenzial der Zusammenarbeit verloren. Erst mit echter Verpflichtung und einer adaptiven Denkweise wird [Scrum](../scrum/index.md) zu einem Motor für Innovation.
 
 ### 2\. Microservices: Sinnvolle Modularität gestalten
 
@@ -32,7 +32,7 @@ Microservices versprechen Skalierbarkeit und Flexibilität, doch eine oberfläch
 
 ### 3\. Cloud-Migration mit echtem Wandel
 
-Viele Organisationen betrachten die Cloud als essenziellen Schritt zur Modernisierung, doch das bloße Verlegen bestehender Infrastrukturen („Lift-and-Shift“) entfaltet selten das volle Potenzial der Cloud. Beispielsweise führt die unveränderte Migration von Legacy-Anwendungen auf Cloud-basierte virtuelle Maschinen ohne Nutzung von Automatisierung oder Skalierbarkeit zu begrenztem Mehrwert. Durch den Einsatz moderner Cloud-Strategien – wie Containerisierung, [Infrastructure as Code](/methodiken/devops/) oder serverlose Architekturen – lässt sich hingegen eine nachhaltige und tiefgreifende Transformation realisieren.
+Viele Organisationen betrachten die Cloud als essenziellen Schritt zur Modernisierung, doch das bloße Verlegen bestehender Infrastrukturen („Lift-and-Shift“) entfaltet selten das volle Potenzial der Cloud. Beispielsweise führt die unveränderte Migration von Legacy-Anwendungen auf Cloud-basierte virtuelle Maschinen ohne Nutzung von Automatisierung oder Skalierbarkeit zu begrenztem Mehrwert. Durch den Einsatz moderner Cloud-Strategien – wie Containerisierung, [Infrastructure as Code](../devops/index.md) oder serverlose Architekturen – lässt sich hingegen eine nachhaltige und tiefgreifende Transformation realisieren.
 
 ## Warum oberflächliche Adaption fortbesteht
 

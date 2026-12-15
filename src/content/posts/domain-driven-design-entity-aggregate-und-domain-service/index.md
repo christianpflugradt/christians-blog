@@ -10,10 +10,10 @@ image: "./Untitled-design5.jpg"
 
 *In dieser Mini-Serie schaue ich mir die Building Blocks im Domain-driven Design (DDD) an. Diese Bausteine gehören zum Tactical Design des DDD. Abgrenzend gibt es das Strategic Design, welches sich mit den High-Level-Aspekten der Domäne als Ganzes befasst, wie der Ubiquituos Language, Bounded Contexts und Context Maps. Strategic Design ist der Hands-On-Part im DDD und die Building Blocks stellen konkrete Möglichkeiten dar, um DDD in Code zu gießen.*
 
--   [Domain-driven Design: Value Object](/architektur/domain-driven-design-value-object/)
+-   [Domain-driven Design: Value Object](../domain-driven-design-value-object/index.md)
 -   Domain-driven Design: Entity, Aggregate und Domain Service
--   [Domain-driven Design: Factory und Repository](/architektur/domain-driven-design-factory-und-repository/)
--   [Domain-driven Design: Domain Event](/architektur/domain-driven-design-domain-event/)
+-   [Domain-driven Design: Factory und Repository](../domain-driven-design-factory-und-repository/index.md)
+-   [Domain-driven Design: Domain Event](../domain-driven-design-domain-event/index.md)
 
 Dieser zweite Teil der Serie befasst sich mit *Entity*, *Aggregate* und *Domain Service*.
 
@@ -29,9 +29,9 @@ Eine Entity repräsentiert in der Domäne ein fachliches Etwas mit einer Identit
 
 Ein Beispiel, welches dies gut verdeutlicht, ist eine Person als Entity mit den Attributen Vorname und Nachname. Selbst wenn Vorname und Nachname zweier Person-Entities miteinander übereinstimmen, dann kann es sich dennoch um verschiedene Personen handelt. Auch die Ergänzung weiterer Attribute wie eines Geburtsdatums ändert nichts an dieser Tatsache. Um Person-Entities sinnvoll miteinander vergleichen zu können, bedarf es eines eindeutigen Identifizierungsmerkmals, einer ID. Für Angestellte eines Unternehmens, die in einer HR-Software verwaltet werden, kann dies beispielsweise die Personalnummer sein.
 
-Da Entities über IDs identifiziert werden, muss es eine zentrale Stelle geben, die sie verwaltet und anhand der ID die richtige Entity ermitteln kann. Diese zentrale Stelle nennt man ein [Repository](/architektur/domain-driven-design-factory-und-repository/). Zu einer ID gibt es entweder eine Entity, oder es gibt sie nicht. Damit es die Entity gibt, muss sie angelegt werden. Wenn sie wieder gelöscht wird, gibt es sie nicht mehr. Damit hat eine Entity eine Lebensspanne – im Gegensatz dazu steht das Value Object, das jederzeit spontan erzeugt werden kann.
+Da Entities über IDs identifiziert werden, muss es eine zentrale Stelle geben, die sie verwaltet und anhand der ID die richtige Entity ermitteln kann. Diese zentrale Stelle nennt man ein [Repository](../domain-driven-design-factory-und-repository/index.md). Zu einer ID gibt es entweder eine Entity, oder es gibt sie nicht. Damit es die Entity gibt, muss sie angelegt werden. Wenn sie wieder gelöscht wird, gibt es sie nicht mehr. Damit hat eine Entity eine Lebensspanne – im Gegensatz dazu steht das Value Object, das jederzeit spontan erzeugt werden kann.
 
-Entities sollten nie nach Belieben neu instanziert werden können. Stattdessen sollte eine [Factory](/architektur/domain-driven-design-factory-und-repository/) für die Erzeugung einer Entity verantwortlich sein. Bei der Erzeugung müssen mögliche fachliche Rahmenbedingungen eingehalten werden. Es ist z.B. denkbar, dass das Repository für die Vergabe der ID verantwortlich ist, oder dass es einen festen Nummernkreis gibt und ein *Domain Service* die jeweils nächste ID aus dem Nummernkreis bezieht.
+Entities sollten nie nach Belieben neu instanziert werden können. Stattdessen sollte eine [Factory](../domain-driven-design-factory-und-repository/index.md) für die Erzeugung einer Entity verantwortlich sein. Bei der Erzeugung müssen mögliche fachliche Rahmenbedingungen eingehalten werden. Es ist z.B. denkbar, dass das Repository für die Vergabe der ID verantwortlich ist, oder dass es einen festen Nummernkreis gibt und ein *Domain Service* die jeweils nächste ID aus dem Nummernkreis bezieht.
 
 Entities müssen genau wie Value Objects dafür sorgen, dass sie in sich konsistent bleiben und ihre erlaubten Invarianten bewahren. Eine Entity sollte in keinem Fall alle Felder, die ihren State ausmachen, mit Gettern und Settern nach außen verfügbar machen.
 
@@ -41,7 +41,7 @@ Ein Aggregate bündelt (*aggregiert*) mehrere Entities, die zusammen eine geschl
 
 Ein Aggregate kann z.B. eine Bestellung sein. Die Bestellung selbst hat eine variable Anzahl an Bestellpositionen und einen Kunden, der eine Rechnungs- und Lieferadresse hat. Eine Bestellposition kapselt ein Produkt, die Menge der Exemplare und für diese Position spezifische Bestellkonditionen wie einen möglichen Positionsrabatt. Diese Bestellposition hat ohne die Bestellung keine Bedeutung. Sie muss über die Bestellung gekapselt werden. Eine Änderung der Menge oder der positionsbezogenen Bestellkonditionen muss über das Aggregate vorgenommen werden. Das Aggregate stellt damit sicher, dass die Bestellung als Ganzes zu jedem Zeitpunkt in sich konsistent ist. Über das Aggregate werden auch Bestellpositionen hinzugefügt oder wieder entfernt. Es darf also auch nicht außerhalb einer Bestellung möglich sein, eine Bestellposition zu erzeugen.
 
-Entities können Bestandteile mehrerer Aggregates sein. Der als Teil der Bestellung erwähnte Kunde mit seinen Adressen gehört auch zu einem anderen Aggregate. Nehmen wir an, seine Stammdaten werden über ein Aggregate *Person* gepflegt. Wenn aus der Bestellung heraus nun Stammdaten des Kunden modifiziert werden können, so müssen die anderen Aggregates darüber in Kenntnis gesetzt werden. Dafür bietet es sich an, ein [Domain Event](/architektur/domain-driven-design-domain-event/) zu verwenden.
+Entities können Bestandteile mehrerer Aggregates sein. Der als Teil der Bestellung erwähnte Kunde mit seinen Adressen gehört auch zu einem anderen Aggregate. Nehmen wir an, seine Stammdaten werden über ein Aggregate *Person* gepflegt. Wenn aus der Bestellung heraus nun Stammdaten des Kunden modifiziert werden können, so müssen die anderen Aggregates darüber in Kenntnis gesetzt werden. Dafür bietet es sich an, ein [Domain Event](../domain-driven-design-domain-event/index.md) zu verwenden.
 
 ## Domain Service
 

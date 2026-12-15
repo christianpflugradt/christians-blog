@@ -32,7 +32,7 @@ Die multinationale Bank Standard Chartered hat sogar einen eigenen Compiler, Mu,
 
 ## Pros
 
-Haskell hat eine sehr gut durchdachte und konsequente Syntax. Sie ist kompakt und ausdrucksstark und Vorbild für viele Programmiersprachen, z.B. [JavaScript](/programmiersprachen/javascript/), [Java](/programmiersprachen/java/), [Perl](/programmiersprachen/perl/), [PHP](/programmiersprachen/php/), [Python](/programmiersprachen/python/) und *Scala*. Haskell zu lernen stellt eine Erweiterung für den eigenen Horizont dar. Ich habe mich, nachdem ich Haskell gelernt habe, in anderen Sprachen oft dabei erwischt, Probleme funktional lösen zu wollen anstatt z.B. eine `for`-Schleife mit lokalen Variablen zu verwenden.
+Haskell hat eine sehr gut durchdachte und konsequente Syntax. Sie ist kompakt und ausdrucksstark und Vorbild für viele Programmiersprachen, z.B. [JavaScript](../javascript/index.md), [Java](../java/index.md), [Perl](../perl/index.md), [PHP](../php/index.md), [Python](../python/index.md) und *Scala*. Haskell zu lernen stellt eine Erweiterung für den eigenen Horizont dar. Ich habe mich, nachdem ich Haskell gelernt habe, in anderen Sprachen oft dabei erwischt, Probleme funktional lösen zu wollen anstatt z.B. eine `for`-Schleife mit lokalen Variablen zu verwenden.
 
 Haskell bietet viele interessante Features, wie Pattern Matching, Lambda-Ausdrücke und List Comprehension. Das folgende Beispiel zeigt die Anwendung von Pattern Matching:
 
@@ -57,7 +57,7 @@ isPrime n
 
 Diese nicht-optimierte Primzahlfunktion gibt für 2 den Wert True und für alle Zahlen kleiner 2 den Wert False zurück. Die Pipe `|` repräsentiert einen *Guard*, diese werden von oben nach unten abgearbeitet. In der Zeile 5 kommt List Comprehension zur Anwendung. Der Ausdruck in eckigen Klammern liefert eine Liste von `x` zurück wobei `x` alle Zahlen zwischen 2 und dem Argument minus 1 sind, für die `mod n x == 0` gilt, durch die `n` also teilbar ist. Ist diese Liste leer, so handelt es sich um eine Primzahl und es wird `True` zurückgegeben. `otherwise` ist ein Pattern, das immer zutrifft. Es handelt sich bei der letzten Zeile also um ein *catch all*.
 
-Sowohl das Pattern Matching allgemein als auch Guards im Speziellen sind meiner Meinung nach eine sehr gute Möglichkeit, um auszudrücken, wie eine Funktion auf bestimmte Eingabewerte, gerade auf die Randfälle, reagiert. Zu einem gewissen Grad hat Haskell damit aus meiner Sicht ein integriertes [Design by Contract](/entwicklung/design-by-contract/).
+Sowohl das Pattern Matching allgemein als auch Guards im Speziellen sind meiner Meinung nach eine sehr gute Möglichkeit, um auszudrücken, wie eine Funktion auf bestimmte Eingabewerte, gerade auf die Randfälle, reagiert. Zu einem gewissen Grad hat Haskell damit aus meiner Sicht ein integriertes [Design by Contract](../design-by-contract/index.md).
 
 Eines meiner Lieblingsattribute von Haskell ist die Bedarfsauswertung (*lazy evaluation*). Haskell kann unendliche Datenfolgen darstellen, da Berechnungen immer erst bei Bedarf stattfinden. Es ist etwa völlig legitim mit `[1..]` zu arbeiten, was eine Zahlenfolge von 1 bis unendlich repräsentiert. Das folgende (nicht-optimierte) Beispiel zeigt, wie hiermit alle Fibonacci-Zahlen kleiner einer Million ausgegeben werden:
 

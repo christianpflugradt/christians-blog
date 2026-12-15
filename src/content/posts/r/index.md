@@ -10,13 +10,13 @@ image: "./Untitled-design16.jpg"
 
 R ist eine funktionale und objektorientierte Programmiersprache für statistische Berechnungen und Graphiken. R ist weitestgehend zu der ursprünglich 1976 erschienen Sprache *S* kompatibel und kann als freie Implementierung derselbigen betrachtet werden. R wurde seit 1992 von den beiden Statistikern *Ross Ihaka* und *Robert Gentleman* an der Universität Auckland in Neuseeland entwickelt.
 
-Der Name wurde als Anspielung auf die Sprache S und auf die Vornamen der beiden Erfinder gewählt. Seit 1995 steht R unter der GNU General Public License. 1997 entstand das Comprehensive R Archive Network (CRAN) als Anlehnung an das Comprehensive [Perl](/programmiersprachen/perl/) Archive Network (CPAN).
+Der Name wurde als Anspielung auf die Sprache S und auf die Vornamen der beiden Erfinder gewählt. Seit 1995 steht R unter der GNU General Public License. 1997 entstand das Comprehensive R Archive Network (CRAN) als Anlehnung an das Comprehensive [Perl](../perl/index.md) Archive Network (CPAN).
 
 ## Alleinstellungsmerkmale
 
 R ist eine Sprache mit einer ganz klaren Zielgruppe: Im Gegensatz zu fast allen auf meinem Blog vorgestellten Sprachen handelt es sich in erster Linie nicht um eine Allzweck-Programmiersprache, sondern um eine Sprache für Anwender mit datenorientierten Problemen, wie Statistiker, Mathematiker und Datenwissenschaftler.
 
-R bietet eingebaute Funktionen für Visualisierungen wie Plots, Graphen und Charts und Basisdatentypen wie Vektoren, Matrizen und Data Frames, was in vielen anderen Sprachen nur über Drittanbieterbibliotheken möglich ist, wie etwa *pandas* für [Python](/programmiersprachen/python/).
+R bietet eingebaute Funktionen für Visualisierungen wie Plots, Graphen und Charts und Basisdatentypen wie Vektoren, Matrizen und Data Frames, was in vielen anderen Sprachen nur über Drittanbieterbibliotheken möglich ist, wie etwa *pandas* für [Python](../python/index.md).
 
 R ist Open Source. Dies ist durchaus ein Alleinstellungsmerkmal, da die meisten Alternativen wie MATLAB, RapidMiner, SAS, SPSS, Tableau, TIBCO S-PLUS und Wolfram Mathematica unter proprietären Lizenzen stehen und die Nutzung kostenpflichtig ist.
 
@@ -28,13 +28,13 @@ R wird unter anderem bei Facebook, Ford, Google, John Deere, Microsoft, Mozilla,
 
 ## Pros
 
-R ist eine in seiner Domäne weitverbreitete Sprache, so dass man kaum darum herumkommt, sie zumindest rudimentär zu erlernen, auch wenn die eigene Wahl auf Alternativen wie [Python](/programmiersprachen/python/) und [Julia](/programmiersprachen/julia/) oder proprietäre Software fällt. Mit über zehntausend Bibliotheken auf CRAN bietet R ein beachtliches Ökosystem, das neben diversen mathematischen und wissenschaftlichen Paketen auch Anbindungen an bekannte Technologien wie relationale Datenbanken, Spark, Kafka und Elasticsearch bietet.
+R ist eine in seiner Domäne weitverbreitete Sprache, so dass man kaum darum herumkommt, sie zumindest rudimentär zu erlernen, auch wenn die eigene Wahl auf Alternativen wie [Python](../python/index.md) und [Julia](../julia/index.md) oder proprietäre Software fällt. Mit über zehntausend Bibliotheken auf CRAN bietet R ein beachtliches Ökosystem, das neben diversen mathematischen und wissenschaftlichen Paketen auch Anbindungen an bekannte Technologien wie relationale Datenbanken, Spark, Kafka und Elasticsearch bietet.
 
 Die eingebauten Visualisierungsmöglichkeiten und die REPL – R wird komplett interpretiert – machen den Einstieg und die Zusammenarbeit mit Kollegen sehr leicht, da keine weiteren Bibliotheken ausgewählt und installiert werden müssen, um Graphiken zu erstellen. Die eingebaute Paketverwaltung mit Anbindung an CRAN gestaltet die Installation von Bibliotheken sehr einfach.
 
 R ist Open Source und für alle bekannten Plattformen verfügbar. Die grundsätzliche Syntax ist sehr einfach, so dass sich R auch als erste Programmiersprache gut eignet.
 
-R unterstützt First-Class Functions und damit [Closures](/entwicklung/closure/). Mit Einschränkungen bzw. einem gewissen Aufwand ist der Aufruf von Code in anderen Sprachen wie [C](/programmiersprachen/c/), [C++](/programmiersprachen/cpp/) und [Fortran](/programmiersprachen/fortran/) aus R heraus möglich.
+R unterstützt First-Class Functions und damit [Closures](../closure/index.md). Mit Einschränkungen bzw. einem gewissen Aufwand ist der Aufruf von Code in anderen Sprachen wie [C](../c/index.md), [C++](../cpp/index.md) und [Fortran](../fortran/index.md) aus R heraus möglich.
 
 ## Cons
 
@@ -42,7 +42,7 @@ R unterstützt viele Konzepte nicht, die in den meisten Sprachen weitverbreitet 
 
 R hat keinerlei eingebaute Security und ist damit für bestimmte Zwecke, etwa als Webserver-Backend, kaum geeignet. Hinsichtlich Geschwindigkeit und Speicherbedarf hat R starke Defizite gegenüber den meisten Allzweck-Programmiersprachen.
 
-Man merkt R seine lange Historie und Kompatibilität mit S an. So unterstützt R beispielsweise vier Formen von Objektorientierung. Neben den Basistypen lassen sich via S3 mehrere Properties zu Objekten zusammenführen. S4 erweitert dieses Konzept, indem Properties typisiert werden und Vererbung möglich wird. In beiden Modellen sind Methoden allerdings an Funktionen geknüpft, und nicht an Objekte, was wiederum eine weitere Implementierung, die sogenannten Referenzklassen, adressieren. Bei diesem Ansatz sind Methoden nicht nur an Objekte gebunden, Properties können auch nachhaltig verändert werden, so dass diese Variante der aus Sprachen wie [Java](/programmiersprachen/java/) oder [Python](/programmiersprachen/python/) typischen Klassen am ehesten kommt.
+Man merkt R seine lange Historie und Kompatibilität mit S an. So unterstützt R beispielsweise vier Formen von Objektorientierung. Neben den Basistypen lassen sich via S3 mehrere Properties zu Objekten zusammenführen. S4 erweitert dieses Konzept, indem Properties typisiert werden und Vererbung möglich wird. In beiden Modellen sind Methoden allerdings an Funktionen geknüpft, und nicht an Objekte, was wiederum eine weitere Implementierung, die sogenannten Referenzklassen, adressieren. Bei diesem Ansatz sind Methoden nicht nur an Objekte gebunden, Properties können auch nachhaltig verändert werden, so dass diese Variante der aus Sprachen wie [Java](../java/index.md) oder [Python](../python/index.md) typischen Klassen am ehesten kommt.
 
 Als Akzessor verwendet R nicht den in vielen Sprachen üblichen Punkt `.` oder Pfeil `->`, sondern im Fall von S3 und Referenzklassen das Dollarzeichen `$` und für S4 das At-Zeichen `@`. Die allgemeine Syntax für die Deklaration von Klassen und Objekten, die nicht auf Schlüsselwörtern basiert, dürfte dabei für die meisten sehr unorthodox und wenig intuitiv wirken. Eine Klasse `author` mit den Ausprägungen `name` und `age` und einer Funktion `details` könnte in S3 so aussehen und verwendet werden:
 

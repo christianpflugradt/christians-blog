@@ -14,9 +14,9 @@ Design by Contract (DbC) ist ein Konzept aus der strukturierten bzw. prozedurale
 
 DbC formalisiert den Schnittstellenvertrag zwischen dem Aufrufer (Client) eines Stück Codes und dem Aufgerufenen (Supplier), dem besagten Stück Code. Der Vertrag gliedert sich in Vorbedingungen (*preconditions*), Nachbedingungen (*postconditions*) und Invarianten.
 
-Die Vorbedingungen beziehen sich auf die Eingabe- und die Nachbedingungen auf die Ausgabewerte, die Invarianten auf den Zustand vor- und nach Ausführung des Codes. Vorbedingungen, Nachbedingungen und Invarianten werden als boolesche Annahmen formuliert. Die Annahmen haben keine Seiteneffekte und entsprechen damit nach der [Command Query Separation](/architektur/cqrs/) von Meyers einer Query.
+Die Vorbedingungen beziehen sich auf die Eingabe- und die Nachbedingungen auf die Ausgabewerte, die Invarianten auf den Zustand vor- und nach Ausführung des Codes. Vorbedingungen, Nachbedingungen und Invarianten werden als boolesche Annahmen formuliert. Die Annahmen haben keine Seiteneffekte und entsprechen damit nach der [Command Query Separation](../cqrs/index.md) von Meyers einer Query.
 
-Die Code-Beispiele im folgenden Abschnitt sind in [C](/programmiersprachen/c/)-Style-Pseudo-Code geschrieben. Ich gehe später noch darauf ein, welche Sprachen DbC unterstützen.
+Die Code-Beispiele im folgenden Abschnitt sind in [C](../c/index.md)-Style-Pseudo-Code geschrieben. Ich gehe später noch darauf ein, welche Sprachen DbC unterstützen.
 
 ## Vorbedingungen
 
@@ -89,7 +89,7 @@ Da die Nachbedingungen 2 bis 5 in der letzten Nachbedingung implizit enthalten s
 
 ## Invarianten
 
-Bei den Invarianten kann es sich um Invarianten einer Klasse oder auch Schleife handeln. Für eine jede Methode einer Implementierung von `vector` in [C++](/programmiersprachen/cpp/) kann beispielsweise gelten, dass die reservierte `capacity` immer gleich groß oder größer der `size` sein muss. Für eine Methode gilt: Werden die Invarianten vor ihrem Aufruf erfüllt, so müssen sie auch nach dem Aufruf erfüllt werden.
+Bei den Invarianten kann es sich um Invarianten einer Klasse oder auch Schleife handeln. Für eine jede Methode einer Implementierung von `vector` in [C++](../cpp/index.md) kann beispielsweise gelten, dass die reservierte `capacity` immer gleich groß oder größer der `size` sein muss. Für eine Methode gilt: Werden die Invarianten vor ihrem Aufruf erfüllt, so müssen sie auch nach dem Aufruf erfüllt werden.
 
 Für Konstruktoren gelten leicht andere Anforderungen: Die Aufgabe eines Konstruktors ist es, ein Objekt zu initialisieren und die Einhaltung der Invarianten herzustellen. (De-)Serialisierungsframeworks wie ORMs (*Object-relational Mappers*) verstoßen übrigens in der Regel gegen dieses Prinzip, da sie einen Konstruktor ohne Parameter erfordern und beim Bau des Objektes die Invarianten nicht berücksichtigen.
 
@@ -120,11 +120,11 @@ Nach dem Schlüsselwort `require` werden die Vorbedingungen der Funktion aufgef�
 
 Tatsächlich ist der Inhalt in diesem Fall so eindeutig, dass der Inhalt entfallen kann, da er sich unmittelbar aus den Nachbedingungen ergibt. Damit wird in *Eiffel* eine deklarative Schreibweise ermöglicht und einfache Funktionen können auf den Schnittstellenvertrag reduziert werden. Ich habe dieses Beispiel übrigens vereinfacht: Der Maximalwert des Tages richtet sich natürlich nach dem Monat (und Schaltjahr) und beträgt nicht in jedem Fall 31.
 
-*Dafny* und *F\** sind weitere Sprachen, die DbC unterstützen. Viele Sprachen bieten Mittel, um DbC zum größten Teil abzubilden, darunter [Common Lisp](/programmiersprachen/common-lisp/), *Clojure*, *Racket* und *Scala*. Für viele Sprachen existieren Frameworks, die DbC zu einem gewissen Grad ermöglichen, u.a. *Boost.Contract* für [C++](/programmiersprachen/cpp/), *Code Contracts* für [C#](/programmiersprachen/c-sharp/), *Contracts for Java* und *Java Modelling Language* für [Java](/programmiersprachen/java/), *dbc-code-contracts* für [JavaScript](/programmiersprachen/javascript/), *Class::Contract* für [Perl](/programmiersprachen/perl/), *PhpDeal* für [PHP](/programmiersprachen/php/), *PyContracts* für [Python](/programmiersprachen/python/), *contracts.ruby* für [Ruby](/programmiersprachen/ruby/) und *contracts* für [Rust](/programmiersprachen/rust/).
+*Dafny* und *F\** sind weitere Sprachen, die DbC unterstützen. Viele Sprachen bieten Mittel, um DbC zum größten Teil abzubilden, darunter [Common Lisp](../common-lisp/index.md), *Clojure*, *Racket* und *Scala*. Für viele Sprachen existieren Frameworks, die DbC zu einem gewissen Grad ermöglichen, u.a. *Boost.Contract* für [C++](../cpp/index.md), *Code Contracts* für [C#](../c-sharp/index.md), *Contracts for Java* und *Java Modelling Language* für [Java](../java/index.md), *dbc-code-contracts* für [JavaScript](../javascript/index.md), *Class::Contract* für [Perl](../perl/index.md), *PhpDeal* für [PHP](../php/index.md), *PyContracts* für [Python](../python/index.md), *contracts.ruby* für [Ruby](../ruby/index.md) und *contracts* für [Rust](../rust/index.md).
 
 ## Design by Contract und Polymorphie
 
-Für DbC gilt das [Liskovsche Substitutionsprinzip](/entwicklung/liskov-substitution-principle/) (LSP). Für ein Interface oder eine Klasse können Vorbedingungen, Nachbedingungen und Invarianten festgelegt werden. Wird das Interface implementiert oder die Klasse abgeleitet, so muss der Vertrag weiter erfüllt werden.
+Für DbC gilt das [Liskovsche Substitutionsprinzip](../liskov-substitution-principle/index.md) (LSP). Für ein Interface oder eine Klasse können Vorbedingungen, Nachbedingungen und Invarianten festgelegt werden. Wird das Interface implementiert oder die Klasse abgeleitet, so muss der Vertrag weiter erfüllt werden.
 
 Gemäß dem LSP dürfen die Vorbedingungen dabei weder verschärft, noch die Nachbedingungen schwächer ausgelegt werden. Die Gegenteile sind aber jeweils erlaubt. Das bedeutet im Detail, wenn eine Funktion als einziges Argument eine Ganzzahl im Wertbereich von 0 bis 9 akzeptiert, so darf eine Ableitung den Wertebereich auf 0 bis 99 erweitern, ihn aber nicht auf 0 bis 5 reduzieren. Ebenso muss die Ableitung die für die Funktion geltenden Nachbedingungen weiterhin gewährleisten, darf aber andersrum zusätzliche Nachbedingungen definieren.
 
@@ -132,7 +132,7 @@ Diese Regeln sind in der Polymorphie begründet. Polymorphie ermöglicht es mir,
 
 ## Design by Contract und Defensive Programming
 
-Defensive Programming bezeichnet einen Ansatz, sich nicht auf die korrekte Funktionsweise einer API zu verlassen und mit allem zu rechnen. Die wohl häufigste Form von Defensive Programming ist der defensive Null-Check: Eine bestimmte Funktion sollte eigentlich nie Null zurückgeben. Da es technisch aber möglich ist, weil z.B. jede Objektreferenz in [Java](/programmiersprachen/java/) null sein kann, sichere ich den nachfolgenden Code nach Aufruf dieser Funktion mit `if (foo != null)` ab.
+Defensive Programming bezeichnet einen Ansatz, sich nicht auf die korrekte Funktionsweise einer API zu verlassen und mit allem zu rechnen. Die wohl häufigste Form von Defensive Programming ist der defensive Null-Check: Eine bestimmte Funktion sollte eigentlich nie Null zurückgeben. Da es technisch aber möglich ist, weil z.B. jede Objektreferenz in [Java](../java/index.md) null sein kann, sichere ich den nachfolgenden Code nach Aufruf dieser Funktion mit `if (foo != null)` ab.
 
 DbC ist gewissermaßen das Gegenteil dieses Ansatzes, denn ein Contract kann eindeutig spezifizieren, ob `null` ein valider Rückgabewert ist oder nicht. Dies gilt zumindest für das mit DbC abgesicherte Ökosystem, für die Kommunikation nach außen kann Defensive Programming auch in Kombination mit DbC seine Berechtigung haben.
 

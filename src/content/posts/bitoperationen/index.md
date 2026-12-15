@@ -28,7 +28,7 @@ NOT 00011001 (25)
   = 11100110 (230)
 ```
 
-In vielen Sprachen, wie etwa [Python](/programmiersprachen/python/), [Ruby](/programmiersprachen/ruby/) und [JavaScript](/programmiersprachen/javascript/), ist das Ergebnis nicht `230`, sondern `-26`. Dies liegt daran, dass die Datentypen vorzeichenbehaftet sind, also auch den negativen Zahlenbereich abdecken. In [C++](/programmiersprachen/cpp/) lässt sich das oben angegebene Beispiel wie folgt schreiben:
+In vielen Sprachen, wie etwa [Python](../python/index.md), [Ruby](../ruby/index.md) und [JavaScript](../javascript/index.md), ist das Ergebnis nicht `230`, sondern `-26`. Dies liegt daran, dass die Datentypen vorzeichenbehaftet sind, also auch den negativen Zahlenbereich abdecken. In [C++](../cpp/index.md) lässt sich das oben angegebene Beispiel wie folgt schreiben:
 
 ```cpp
 #include <iostream>
@@ -70,7 +70,7 @@ Die folgenden Beispiele zeigen eine Verschiebung um zwei Stellen nach links und 
   = 00100001 (33)
 ```
 
-Das Beispiel zur NOT-Operation in [C++](/programmiersprachen/cpp/) weiter oben ist geeignet, auch diese Verschiebungen nachzuvollziehen, indem `~x` durch `x << 2` bzw. `x >> 1` ersetzt wird. Wie auch beim NOT sind hier der Datentyp und die Vorzeichenbehaftung für das Ergebnis ausschlaggebend. Die beiden Beispiele zeigen, dass aus dem Bereich hinausgeschobene Einsen ersatzlos gestrichen und nachrückende Stellen mit Nullen aufgefüllt werden. Es handelt sich hierbei um eine logische Verschiebung (*logical shift*). Dem gegenüber gibt es arithmetische Verschiebungen (*arithmetic shift*), die das Vorzeichen bei einer Verschiebung beibehalten und zyklische Verschiebungen (*circular shift*), bei denen die Bits rotieren, also rechts verloren gegangene Bits wieder links eingefügt werden und andersrum. Zyklische Verschiebungen werden in der Kryptographie angewandt, z.B. beim AES-Verfahren (*Advanced Encryption Standard*).
+Das Beispiel zur NOT-Operation in [C++](../cpp/index.md) weiter oben ist geeignet, auch diese Verschiebungen nachzuvollziehen, indem `~x` durch `x << 2` bzw. `x >> 1` ersetzt wird. Wie auch beim NOT sind hier der Datentyp und die Vorzeichenbehaftung für das Ergebnis ausschlaggebend. Die beiden Beispiele zeigen, dass aus dem Bereich hinausgeschobene Einsen ersatzlos gestrichen und nachrückende Stellen mit Nullen aufgefüllt werden. Es handelt sich hierbei um eine logische Verschiebung (*logical shift*). Dem gegenüber gibt es arithmetische Verschiebungen (*arithmetic shift*), die das Vorzeichen bei einer Verschiebung beibehalten und zyklische Verschiebungen (*circular shift*), bei denen die Bits rotieren, also rechts verloren gegangene Bits wieder links eingefügt werden und andersrum. Zyklische Verschiebungen werden in der Kryptographie angewandt, z.B. beim AES-Verfahren (*Advanced Encryption Standard*).
 
 ## Maskierungen
 
@@ -170,7 +170,7 @@ x * 640 = (x * 29) + (x * 27) = x << 9 + x << 7
 
 In diesem Beispiel kann die *komplizierte* Multiplikation durch eine *einfache* Addition ersetzt werden.
 
-Auch Additionen lassen sich durch Bitoperationen abbilden, der Algorithmus ist aber nicht ganz so einleuchtend. Das folgende Beispiel ist in [Python](/programmiersprachen/python/) geschrieben und deklariert eine Funktion `add()`, die direkt mit den Summanden 13 und 29 aufgerufen wird:
+Auch Additionen lassen sich durch Bitoperationen abbilden, der Algorithmus ist aber nicht ganz so einleuchtend. Das folgende Beispiel ist in [Python](../python/index.md) geschrieben und deklariert eine Funktion `add()`, die direkt mit den Summanden 13 und 29 aufgerufen wird:
 
 ```python
 def add(x, y):
@@ -259,9 +259,9 @@ Die Links am Ende des Beitrags enthalten zahlreiche weitere Bit-Algorithmen.
 
 ## Fazit
 
-Bitweise Operationen spielen in der systemnahen Programmierung eine großen Rolle und können zur Performanceoptimierung verwendet werden, sei es um die Geschwindigkeit zu erhöhen oder den Speicherbedarf zu minimieren. Wichtig dabei ist zu verstehen, ob es sich wirklich um eine Optimierung handelt oder der Compiler diese Optimierung bereits ohnehin vornimmt. Fundamental ist auch ein Verständnis davon, wie die verwendeten Datentypen verwaltet werden, so dass sich Operationen mit NOT und Verschiebungen auch erwartungskonform verhalten. In [C](/programmiersprachen/c/) ist das Verhalten bei Verschiebungen z.B. teilweise compilerspezifisch oder undefiniert.
+Bitweise Operationen spielen in der systemnahen Programmierung eine großen Rolle und können zur Performanceoptimierung verwendet werden, sei es um die Geschwindigkeit zu erhöhen oder den Speicherbedarf zu minimieren. Wichtig dabei ist zu verstehen, ob es sich wirklich um eine Optimierung handelt oder der Compiler diese Optimierung bereits ohnehin vornimmt. Fundamental ist auch ein Verständnis davon, wie die verwendeten Datentypen verwaltet werden, so dass sich Operationen mit NOT und Verschiebungen auch erwartungskonform verhalten. In [C](../c/index.md) ist das Verhalten bei Verschiebungen z.B. teilweise compilerspezifisch oder undefiniert.
 
-In höheren Programmiersprachen wie [Java](/programmiersprachen/java/) wird man eher gar nicht bis sehr selten mit Bitoperationen zu tun haben. In jedem Fall gehört für mich aber ein Grundverständnis von Bitoperationen zum Portfolio eines jeden Softwareentwicklers dazu. Denn auch wenn man eigentlich nicht systemnah entwickelt, stolpert man früher oder später über eine Legacy-Software, in der Bitoperationen Anwendung finden.
+In höheren Programmiersprachen wie [Java](../java/index.md) wird man eher gar nicht bis sehr selten mit Bitoperationen zu tun haben. In jedem Fall gehört für mich aber ein Grundverständnis von Bitoperationen zum Portfolio eines jeden Softwareentwicklers dazu. Denn auch wenn man eigentlich nicht systemnah entwickelt, stolpert man früher oder später über eine Legacy-Software, in der Bitoperationen Anwendung finden.
 
 - [](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)[Bit-Algorithmen von Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)  
 [Bit-Algorithmen von Jörg Arndt](https://www.jjj.de/bitwizardry/bitwizardrypage.html)  

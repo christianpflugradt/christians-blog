@@ -14,7 +14,7 @@ Currying ist nach dem US-amerikanischen Mathematiker *Haskell Brooks Curry* bena
 
 ## Anwendung in verschiedenen Programmiersprachen
 
-Currying lässt sich in allen Programmiersprachen umsetzen, die Unterstützung für Higher-Order Functions und [Closures](/entwicklung/closure/) bieten. Eine Funktion mit drei Argumenten, die in der Form `f(a, b, c)` aufgerufen werden kann, wird nach Anwendung von Currying in der Form `g(a)(b)(c)` aufgerufen. Dabei liefert `g(a)` eine Funktion `h` zurück, `h(b)` eine Funktion `i` zurück und `i(c)` das gleiche Ergebnis wie `f(a, b, c)`. Dabei haben die inneren Funktionen Zugriff auf die äußeren Kontexte, die Funktion `i` kann also nicht nur auf `c`, sondern auch auf `a` und `b` zugreifen.
+Currying lässt sich in allen Programmiersprachen umsetzen, die Unterstützung für Higher-Order Functions und [Closures](../closure/index.md) bieten. Eine Funktion mit drei Argumenten, die in der Form `f(a, b, c)` aufgerufen werden kann, wird nach Anwendung von Currying in der Form `g(a)(b)(c)` aufgerufen. Dabei liefert `g(a)` eine Funktion `h` zurück, `h(b)` eine Funktion `i` zurück und `i(c)` das gleiche Ergebnis wie `f(a, b, c)`. Dabei haben die inneren Funktionen Zugriff auf die äußeren Kontexte, die Funktion `i` kann also nicht nur auf `c`, sondern auch auf `a` und `b` zugreifen.
 
 ```text
 d = f(a, b, c)
@@ -47,7 +47,7 @@ ghci> productOf3And4And' 5
 
 Die Funktion `productOfThree` ist eine Aneinanderreihung dreier Lambda-Funktionen. Die Funktion `productOf3And4And` ist eine Referenz auf die innerste Funktion, in der `a=3` und `b=4` bereits gesetzt sind.
 
-Die Zeilen 7 bis 12 demonstrieren, dass in [Haskell](/programmiersprachen/haskell/) tatsächlich jede Funktion ge-curried wird: Jeder Aufruf einer [Haskell](/programmiersprachen/haskell/)-Funktion mit weniger als der Anzahl der erforderlichen Argumente liefert eine Funktion zurück, die das jeweils nächste Argument erwartet. Es ist also gar nicht notwendig, explizit die Lambda-Schreibweise zu verwenden.
+Die Zeilen 7 bis 12 demonstrieren, dass in [Haskell](../haskell/index.md) tatsächlich jede Funktion ge-curried wird: Jeder Aufruf einer [Haskell](../haskell/index.md)-Funktion mit weniger als der Anzahl der erforderlichen Argumente liefert eine Funktion zurück, die das jeweils nächste Argument erwartet. Es ist also gar nicht notwendig, explizit die Lambda-Schreibweise zu verwenden.
 
 ### JavaScript
 
@@ -62,7 +62,7 @@ Die Zeilen 7 bis 12 demonstrieren, dass in [Haskell](/programmiersprachen/haskel
 60
 ```
 
-Die Arrow-Notation ermöglicht eine sehr kompakte Anwendung von Currying in [JavaScript](/programmiersprachen/javascript/).
+Die Arrow-Notation ermöglicht eine sehr kompakte Anwendung von Currying in [JavaScript](../javascript/index.md).
 
 ### Kotlin
 
@@ -75,7 +75,7 @@ res2: kotlin.Int = 60
 res4: kotlin.Int = 60
 ```
 
-Mithilfe von Lambda-Funktionen lässt sich Currying in [Kotlin](/programmiersprachen/kotlin/) als Einzeiler umsetzen.
+Mithilfe von Lambda-Funktionen lässt sich Currying in [Kotlin](../kotlin/index.md) als Einzeiler umsetzen.
 
 ### Python
 
@@ -88,7 +88,7 @@ Mithilfe von Lambda-Funktionen lässt sich Currying in [Kotlin](/programmierspra
 60
 ```
 
-Auch [Python](/programmiersprachen/python/) bietet mit Lambda-Funktionen eine kompakte Schreibweise zur Umsetzung von Currying.
+Auch [Python](../python/index.md) bietet mit Lambda-Funktionen eine kompakte Schreibweise zur Umsetzung von Currying.
 
 ### Ruby
 
@@ -102,7 +102,7 @@ irb(main):004:0> productOf3And4And.(5)
 => 60
 ```
 
-Die Implementierung in [Ruby](/programmiersprachen/ruby/) entspricht vom Prinzip den vorangegangenen Beispielen.
+Die Implementierung in [Ruby](../ruby/index.md) entspricht vom Prinzip den vorangegangenen Beispielen.
 
 ## Currying für Kontextinformationen
 
@@ -152,7 +152,7 @@ Beim Currying ist die Anzahl der Argumente von vornherein festgelegt. Die in ein
 
 Currying zeigt gewisse Parallelen zu den Entwurfsmustern *Builder* und *Decorator*, ist in dieser Funktionsweise durch die festgelegte Anzahl an Argumenten aber eingeschränkter.
 
-Seinen größten Vorteil spielt Currying da aus, wo es wie in [Haskell](/programmiersprachen/haskell/) und *F#* fester Bestandteil der Sprache ist und zu einem konziseren Stil beiträgt:
+Seinen größten Vorteil spielt Currying da aus, wo es wie in [Haskell](../haskell/index.md) und *F#* fester Bestandteil der Sprache ist und zu einem konziseren Stil beiträgt:
 
 ```haskell
 ghci> map (\x -> x * 2) [1..5] -- Lambda-Variante
@@ -182,7 +182,7 @@ Bei der Funktion `productOf3And4And` weiter oben handelt es sich tatsächlich um
 18
 ```
 
-Etwas praxisnaher, aber dafür komplizierter, der Aufruf einer [REST](/architektur/richardson-maturity-model/)-API:
+Etwas praxisnaher, aber dafür komplizierter, der Aufruf einer [REST](../richardson-maturity-model/index.md)-API:
 
 ```javascript
 > sendHttpRequest = (a, b, c, d)
@@ -209,4 +209,4 @@ sent: content-type: application/json PUT /users/1 { "name": "Christian" }
 
 ## Fazit
 
-Soll ich Currying nun überall anwenden, wo es möglich ist? Auf keinen Fall! Currying ist ein Konzept aus der funktionalen Programmierung und wenn man sich mit Sprachen wie [Haskell](/programmiersprachen/haskell/) oder *F#* befasst, wird man automatisch darüber stolpern. Mit entsprechender Erfahrung erlangt man ein Gefühl dafür, wo der Gebrauch von Currying vorteilhaft ist und kann damit beurteilen, wann der Einsatz in objektorientierten bzw. multiparadigmatischen Sprachen wie z.B. [Python](/programmiersprachen/python/) infrage kommen kann. Erst dann würde ich die Verwendung in einem nicht-funktionalen Umfeld in Erwägung ziehen und dabei immer an das *Principle of Least Surprise* denken: Ist die Anwendung von Currying in einem Projekt total unüblich und bietet nur marginale Vorteile gegenüber z.B. lokalen Variablen, dann lässt man besser die Finger davon.
+Soll ich Currying nun überall anwenden, wo es möglich ist? Auf keinen Fall! Currying ist ein Konzept aus der funktionalen Programmierung und wenn man sich mit Sprachen wie [Haskell](../haskell/index.md) oder *F#* befasst, wird man automatisch darüber stolpern. Mit entsprechender Erfahrung erlangt man ein Gefühl dafür, wo der Gebrauch von Currying vorteilhaft ist und kann damit beurteilen, wann der Einsatz in objektorientierten bzw. multiparadigmatischen Sprachen wie z.B. [Python](../python/index.md) infrage kommen kann. Erst dann würde ich die Verwendung in einem nicht-funktionalen Umfeld in Erwägung ziehen und dabei immer an das *Principle of Least Surprise* denken: Ist die Anwendung von Currying in einem Projekt total unüblich und bietet nur marginale Vorteile gegenüber z.B. lokalen Variablen, dann lässt man besser die Finger davon.

@@ -32,7 +32,7 @@ Die Empfehlungen zu unterstützenden Diensten teile ich uneingeschränkt. EIne e
 
 ## 5\. Build, release, run
 
-Mit dem Verfahren build, release, run stimme ich grundsätzlich überein, bin mir aber nicht ganz im Klaren darüber, wie das hinsichtlich der Versionierung zu verstehen ist. Mir ist die Möglichkeit einer fachlichen Versionierung wichtig, vor allem in Geschäftsanwendungen. Ich möchte wissen, welche Komponenten in welcher Version auf welcher Umgebung laufen und zu dieser Version auch möglichst die Release Notes einsehen können. Das lässt sich wunderbar mit einem Tool wie [Semantic Release](/werkzeuge/semantic-release/) realisieren. Ich befürworte es, zwischen der Version eines Build-Artefaktes und der Version eines mit der Konfiguration verpackten Artefaktes, z.B. eines Docker-Images, zu differenzieren. Das Artefakt, das die umgebungsspezifische Konfiguration enthält, darf gerne eine umgebungsspezifische Versionsbezeichnung haben, auch um unmissverständlich klarzustellen, welches Release in welcher Umgebung deployed werden darf. Das Build-Artefakt sollte aber über eine separate Versionierung verfügen, so dass ebenfalls unmissverständlich ersichtlich ist, welche Features, Fixes und allgemein Änderungen in dieser Version enthalten sind.
+Mit dem Verfahren build, release, run stimme ich grundsätzlich überein, bin mir aber nicht ganz im Klaren darüber, wie das hinsichtlich der Versionierung zu verstehen ist. Mir ist die Möglichkeit einer fachlichen Versionierung wichtig, vor allem in Geschäftsanwendungen. Ich möchte wissen, welche Komponenten in welcher Version auf welcher Umgebung laufen und zu dieser Version auch möglichst die Release Notes einsehen können. Das lässt sich wunderbar mit einem Tool wie [Semantic Release](../semantic-release/index.md) realisieren. Ich befürworte es, zwischen der Version eines Build-Artefaktes und der Version eines mit der Konfiguration verpackten Artefaktes, z.B. eines Docker-Images, zu differenzieren. Das Artefakt, das die umgebungsspezifische Konfiguration enthält, darf gerne eine umgebungsspezifische Versionsbezeichnung haben, auch um unmissverständlich klarzustellen, welches Release in welcher Umgebung deployed werden darf. Das Build-Artefakt sollte aber über eine separate Versionierung verfügen, so dass ebenfalls unmissverständlich ersichtlich ist, welche Features, Fixes und allgemein Änderungen in dieser Version enthalten sind.
 
 ## 6\. Prozesse
 
@@ -69,7 +69,7 @@ ich unterschreibe, dass die Werkzeuglücke möglichst klein gehalten werden soll
 
 Continuous Deployment ist sicherlich nicht überall ein Ziel und damit auch kein Deployment-Intervall im Rahmen von Stunden. Je nach Umgebung kann es aus meiner Sicht auch in einer Microservice-Welt oder bei einer SaaS-App legitim sein, nur alle paar Tage oder vielleicht wöchentlich zu deployen. Denn um Continuous Deployment zu erreichen, muss die Qualität zunächst einmal auf einem sehr hohen Niveau sein, damit Continuous Deployment nicht zu Continuous Disaster wird, wie ein Kollege von mir mal zu sagen pflegte.
 
-Mit der Aussage, dass Code-Autoren und Code-Deployer dieselben Personen sein sollten, gibt die Twelve-Factor App auch ganz klar [DevOps](/methodiken/devops/) als Ansatz zum Entwickeln und Betreiben der App vor. Auch dieser Ansatz wird nicht in jedem Umfeld das Ziel sein und bringt neben sicherlich zahlreichen Vorteilen auch seine eigenen Nachteile mit sich. Für eine öffentlich zugängliche App bedeutet dieser Ansatz nämlich auch, dass die Entwickler sich auf Rufbereitschaften im Feierabend, am Wochenende und an Feiertagen einlassen müssen.
+Mit der Aussage, dass Code-Autoren und Code-Deployer dieselben Personen sein sollten, gibt die Twelve-Factor App auch ganz klar [DevOps](../devops/index.md) als Ansatz zum Entwickeln und Betreiben der App vor. Auch dieser Ansatz wird nicht in jedem Umfeld das Ziel sein und bringt neben sicherlich zahlreichen Vorteilen auch seine eigenen Nachteile mit sich. Für eine öffentlich zugängliche App bedeutet dieser Ansatz nämlich auch, dass die Entwickler sich auf Rufbereitschaften im Feierabend, am Wochenende und an Feiertagen einlassen müssen.
 
 ## 11\. Logs
 
@@ -77,7 +77,7 @@ Ich teile die Meinung, dass Logs gerade in einem verteilten System am besten üb
 
 ## 12\. Admin-Prozesse
 
-Die Beispiele zur Datenbankmigration sagen mir nicht zu. Ich würde an dieser Stelle lieber mit einem Tool ansetzen, was beim Start der App einmalig läuft, den Stand des Datenbankschemas mit dem bekannten Stand der App-Version abgleicht und Schema-Änderungen in diesem Zuge in das Schema einspielt. Gute Ansätze dafür unter [Java](/programmiersprachen/java/) sind *Flyway* und *Liquibase*.
+Die Beispiele zur Datenbankmigration sagen mir nicht zu. Ich würde an dieser Stelle lieber mit einem Tool ansetzen, was beim Start der App einmalig läuft, den Stand des Datenbankschemas mit dem bekannten Stand der App-Version abgleicht und Schema-Änderungen in diesem Zuge in das Schema einspielt. Gute Ansätze dafür unter [Java](../java/index.md) sind *Flyway* und *Liquibase*.
 
 Für sonstige administrative Prozesse wäre mir vor allem wichtig, dass sie nach Möglichkeit idempotent sind, damit sie auch gefahrlos mehrfach ausgeführt werden können. Manuelle Eingriffe birgen immer die Gefahr eines menschlichen Fehlers und sollten daher so robust wie möglich ausgelegt sein.
 

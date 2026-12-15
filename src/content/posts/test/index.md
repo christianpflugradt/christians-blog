@@ -15,4 +15,4 @@ Die Google Fonts waren nicht die einzige Baustelle, die ich in meinem vorzeitige
 
 hCaptcha wird von diversen kommerziellen Webangeboten im deutschsprachigen Raum verwendet. Ob der Einsatz aber in jedem Fall DSGVO-konform ist, konnte ich nicht herausfinden. Hinweise dazu und zu rechtssicheren Alternativen nehme ich gerne unter `datenschutz <at> pflugradts <punkt> de` entgegen.
 
-Zu guter Letzt habe ich die Cookie-Richtlinie überarbeitet und aus der [Datenschutzerklärung](/datenschutz/) rausgelöst. Da ich ausschließlich für die Bereitstellung des Angebots notwendige Cookies speichere, entfällt ab sofort der Cookie-Banner. Juhuu!
+Zu guter Letzt habe ich die Cookie-Richtlinie überarbeitet und aus der [Datenschutzerklärung](../../pages/datenschutz/index.md) rausgelöst. Da ich ausschließlich für die Bereitstellung des Angebots notwendige Cookies speichere, entfällt ab sofort der Cookie-Banner. Juhuu!

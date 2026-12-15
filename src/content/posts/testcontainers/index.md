@@ -12,7 +12,7 @@ Testcontainers ist eine mit JUnit integrierbare Bibliothek für Integrationstest
 
 ## Docker-Technologie
 
-Testcontainers setzt Docker-Container ein und erlaubt die Verwendung beliebiger Images. Entsprechend ist für die Ausführung von Tests mit Testcontainers eine Docker-Umgebung erforderlich. Je nach Umgebung erfordert das weitere Einstellungen. Auf der Webseite von Testcontainers wird beschrieben, was zu tun ist, damit Testcontainers-Tests in einer Pipeline wie z.B. der *GitLab CI* ausgeführt werden können. Anstelle eines *Dockerfiles* wird ein Container nach dem Builder-Pattern direkt im [Java](/programmiersprachen/java/)-Code spezifiziert.
+Testcontainers setzt Docker-Container ein und erlaubt die Verwendung beliebiger Images. Entsprechend ist für die Ausführung von Tests mit Testcontainers eine Docker-Umgebung erforderlich. Je nach Umgebung erfordert das weitere Einstellungen. Auf der Webseite von Testcontainers wird beschrieben, was zu tun ist, damit Testcontainers-Tests in einer Pipeline wie z.B. der *GitLab CI* ausgeführt werden können. Anstelle eines *Dockerfiles* wird ein Container nach dem Builder-Pattern direkt im [Java](../java/index.md)-Code spezifiziert.
 
 ## Generische Container
 

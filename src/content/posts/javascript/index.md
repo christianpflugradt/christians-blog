@@ -10,7 +10,7 @@ image: "./Untitled-design2.jpg"
 
 JavaScript ist eine interpretierte, dynamisch typisierte und ereignisorientierte Programmiersprache. JavaScript ermöglicht objektorientierte, funktionale und aspektorientierte Programmierung. Der erste Prototyp der Sprache wurde im Mai 1995, damals noch unter dem Namen Mocha, innerhalb von zehn Tagen von *Brendan Eich* entwickelt.
 
-Brendan Eich wurde in den frühen Tagen des World Wide Web von *Netscape* beauftragt, eine Sprache zu entwickeln, die dynamisches Verhalten für die bis dato ausschließlich statischen Webseiten ermöglichen sollte. Im September 1995 wurde JavaScript – noch unter dem Namen LiveScript – erstmalig im *Netscape Navigator* ausgeliefert. Vermeintlich aus Marketinggründen, wegen der wachsenden Popularität der Sprache [Java](/programmiersprachen/java/), wurde LiveScript zu JavaScript umbenannt. Bis auf die [C](/programmiersprachen/c/)-ähnliche Syntax hat JavaScript mit [Java](/programmiersprachen/java/) allerdings wenig gemeinsam. Vom Funktionsumfang her orientierte sich die Sprache eher an *Scheme* und setze auf die [Prototyp-basierte Objektorientierung](/entwicklung/prototypenbasierte-programmierung/) von *Self*.
+Brendan Eich wurde in den frühen Tagen des World Wide Web von *Netscape* beauftragt, eine Sprache zu entwickeln, die dynamisches Verhalten für die bis dato ausschließlich statischen Webseiten ermöglichen sollte. Im September 1995 wurde JavaScript – noch unter dem Namen LiveScript – erstmalig im *Netscape Navigator* ausgeliefert. Vermeintlich aus Marketinggründen, wegen der wachsenden Popularität der Sprache [Java](../java/index.md), wurde LiveScript zu JavaScript umbenannt. Bis auf die [C](../c/index.md)-ähnliche Syntax hat JavaScript mit [Java](../java/index.md) allerdings wenig gemeinsam. Vom Funktionsumfang her orientierte sich die Sprache eher an *Scheme* und setze auf die [Prototyp-basierte Objektorientierung](../prototypenbasierte-programmierung/index.md) von *Self*.
 
 Seit Juni 1997 wird JavaScript von der Ecma International (*European Computer Manufacturers Association*) als ECMAScript standardisiert, um die Interoperabilität von JavaScript in Webseiten zwischen verschiedenen Webbrowsern sicherzustellen.
 
@@ -32,15 +32,15 @@ NativeScript und ReactNative sind zwei bekannte Frameworks für die Entwicklung 
 
 ## Pros
 
-JavaScript ist eine sehr vielseitig einsetzbare Sprache, wie der Abschnitt *Einsatzbereiche* belegt. Für JavaScript allgmein sprechen die hohe Verbreitung und das riesige Ökosystem. Außerdem ist JavaScript quasi auf jedem Endgerät vorhanden, auf dem ein Webbrowser installiert ist. Einige Sprachen bieteten Unterstützung für Interoperabilität mit JavaScript. So gibt es in [Java](/programmiersprachen/java/) mit *Rhino*, *Nashorn* und zuletzt *GraalVM* mittlerweile den dritten Ansatz um JavaScript-Code aus [Java](/programmiersprachen/java/) heraus ausführbar zu machen. JavaScript ist leichtgewichtig und *non-blocking* und kann damit eine gute Wahl für einen Microservice sein, oder allgemein für einen Service, bei dem eine hohe Parallelität und die Interaktion mit Ressourcen im Vordergrund stehen.
+JavaScript ist eine sehr vielseitig einsetzbare Sprache, wie der Abschnitt *Einsatzbereiche* belegt. Für JavaScript allgmein sprechen die hohe Verbreitung und das riesige Ökosystem. Außerdem ist JavaScript quasi auf jedem Endgerät vorhanden, auf dem ein Webbrowser installiert ist. Einige Sprachen bieteten Unterstützung für Interoperabilität mit JavaScript. So gibt es in [Java](../java/index.md) mit *Rhino*, *Nashorn* und zuletzt *GraalVM* mittlerweile den dritten Ansatz um JavaScript-Code aus [Java](../java/index.md) heraus ausführbar zu machen. JavaScript ist leichtgewichtig und *non-blocking* und kann damit eine gute Wahl für einen Microservice sein, oder allgemein für einen Service, bei dem eine hohe Parallelität und die Interaktion mit Ressourcen im Vordergrund stehen.
 
-Die Sprache bietet eine native JSON-Integration. Jedes Objekt kann als JSON dargestellt werden und umgekehrt. JavaScript ist sehr flexibel und bietet viele interessante Sprachfeatures, wie First-Class Functions und [Closures](/entwicklung/closure/), Pfeilfunktionen, die Spread-Syntax, Generatoren, Module und Klassen inklusive statischer Felder und Funktionen.
+Die Sprache bietet eine native JSON-Integration. Jedes Objekt kann als JSON dargestellt werden und umgekehrt. JavaScript ist sehr flexibel und bietet viele interessante Sprachfeatures, wie First-Class Functions und [Closures](../closure/index.md), Pfeilfunktionen, die Spread-Syntax, Generatoren, Module und Klassen inklusive statischer Felder und Funktionen.
 
 Als clientseitige Skriptsprache in Webbrowsern kann JavaScript ohne Netzwerklatenz ausgeführt werden und entlastet den Server.
 
 ## Cons
 
-JavaScript ist aufgrund seiner Ereignisorientierung eher weniger geeignet für klassische prozedurale Programme, in denen Interaktionen mit Ressourcen wie Datenbanken in einer fest vorgegebenen Reihenfolge zu erfolgen haben. In so einem Szenario findet man sich leicht in der *Callback Hell* wieder. Viele verschachtelte Callbacks wirken sich dabei negativ auf die Lesbarkeit des Codes aus. Die [Prototyp-basierte Objektorientierung](/entwicklung/prototypenbasierte-programmierung/) ist für Entwickler, die aus anderen objektorientierten Sprachen wie [Java](/programmiersprachen/java/) oder [C++](/programmiersprachen/cpp/) kommen, erstmal ungewöhnlich.
+JavaScript ist aufgrund seiner Ereignisorientierung eher weniger geeignet für klassische prozedurale Programme, in denen Interaktionen mit Ressourcen wie Datenbanken in einer fest vorgegebenen Reihenfolge zu erfolgen haben. In so einem Szenario findet man sich leicht in der *Callback Hell* wieder. Viele verschachtelte Callbacks wirken sich dabei negativ auf die Lesbarkeit des Codes aus. Die [Prototyp-basierte Objektorientierung](../prototypenbasierte-programmierung/index.md) ist für Entwickler, die aus anderen objektorientierten Sprachen wie [Java](../java/index.md) oder [C++](../cpp/index.md) kommen, erstmal ungewöhnlich.
 
 Für CPU-lastige Aufgaben ist JavaScript eher weniger geeignet. Außerdem ist JavaScript single-threaded. Es muss aber angemerkt werden, dass Node.js mittlerweile experimentelle Unterstützung für Multithreading bietet. Alle Zahlen in JavaScript werden als 64bit-Fließkommazahlen betrachtet. Dabei ist JavaScript anfällig für Fließkommazahlenarithmetik-Fehler:
 
@@ -49,7 +49,7 @@ console.log((0.1 + 0.2) === 0.3); // false
 console.log((1 + 2) === 3); // true
 ```
 
-[Bitweise Operationen](/entwicklung/bitoperationen/) werden in JavaScript hingegen mit 32bit-Binärzahlen durchgeführt, was zu unnötigem Hin- und Herkonvertieren führt. JavaScript hat eine Vielzahl von Eigenarten, an die man sich gewöhnen muss, z.B.:
+[Bitweise Operationen](../bitoperationen/index.md) werden in JavaScript hingegen mit 32bit-Binärzahlen durchgeführt, was zu unnötigem Hin- und Herkonvertieren führt. JavaScript hat eine Vielzahl von Eigenarten, an die man sich gewöhnen muss, z.B.:
 
 ```javascript
 console.log("10" - "1"); // 9

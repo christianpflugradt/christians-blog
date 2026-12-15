@@ -14,7 +14,7 @@ Seinen Namen hat C als Nachfolger der Programmiersprache *B* erhalten, welche wi
 
 ## Alleinstellungsmerkmale
 
-C gilt als Mutter moderner Programmiersprachen, auch wenn diese Aussage nicht ganz richtig ist. Viele moderne Sprachen sind in C geschrieben oder haben sich an ihrer Syntax orientiert, darunter [C++](/programmiersprachen/cpp/), [C#](/programmiersprachen/c-sharp/), [Objective-C](/programmiersprachen/objective-c/), [Java](/programmiersprachen/java/), [JavaScript](/programmiersprachen/javascript/), [Perl](/programmiersprachen/perl/) und [PHP](/programmiersprachen/php/).
+C gilt als Mutter moderner Programmiersprachen, auch wenn diese Aussage nicht ganz richtig ist. Viele moderne Sprachen sind in C geschrieben oder haben sich an ihrer Syntax orientiert, darunter [C++](../cpp/index.md), [C#](../c-sharp/index.md), [Objective-C](../objective-c/index.md), [Java](../java/index.md), [JavaScript](../javascript/index.md), [Perl](../perl/index.md) und [PHP](../php/index.md).
 
 C ist die erste Wahl für Hardware-nahe Low-Level-Programmierung und kann hinsichtlich Performance und ressourcenschonender Entwicklung nur noch von Assembler übertroffen werden.
 
@@ -26,9 +26,9 @@ Viele Treiber und Datenbanken sind in C programmiert. C ist die dominierende Spr
 
 ## Pros
 
-C ist sehr schnell und ressourcenschonend. In vielen Bereichen, in denen mit C programmiert wird, gibt es keine realistischen Alternativen, weil die Sprache z.B. durch die Hardware vorgegeben wird oder ein so starker Fokus auf Performance liegt, dass man um den Einsatz von C nicht herumkommt. Der Microcontroller *Arduino* beispielsweise unterstützt neben C und [C++](/programmiersprachen/cpp/) gar keine anderen Sprachen.
+C ist sehr schnell und ressourcenschonend. In vielen Bereichen, in denen mit C programmiert wird, gibt es keine realistischen Alternativen, weil die Sprache z.B. durch die Hardware vorgegeben wird oder ein so starker Fokus auf Performance liegt, dass man um den Einsatz von C nicht herumkommt. Der Microcontroller *Arduino* beispielsweise unterstützt neben C und [C++](../cpp/index.md) gar keine anderen Sprachen.
 
-C ist eine Sprache, die durchaus auch für Einsteiger interessant ist, da viele Sprachen auf ihr aufbauen und der Einstieg in Sprachen wie [C++](/programmiersprachen/cpp/) und [Java](/programmiersprachen/java/) wesentlich einfacher fällt, wenn man bereits C erlernt hat. Darüber hinaus ist C eine sehr überschaubare Sprache mit wenigen Schlüsselwörtern und Konzepten.
+C ist eine Sprache, die durchaus auch für Einsteiger interessant ist, da viele Sprachen auf ihr aufbauen und der Einstieg in Sprachen wie [C++](../cpp/index.md) und [Java](../java/index.md) wesentlich einfacher fällt, wenn man bereits C erlernt hat. Darüber hinaus ist C eine sehr überschaubare Sprache mit wenigen Schlüsselwörtern und Konzepten.
 
 Ein Vorteil in der Erlernung von C ist auch, dass viele Programmierschnittstellen in C bereitgestellt werden, z.B. die Windows API, ehemals Winapi / Win32 API. Viele Sprachen bieten die Möglichkeit, nativen C-Code auszuführen. Damit lassen sich performancekritische Algorithmen in C-Code auslagern, was selbstverständlich nur machbar ist, wenn man die Sprache C beherrscht.
 

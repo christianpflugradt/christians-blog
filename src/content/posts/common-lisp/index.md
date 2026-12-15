@@ -10,7 +10,7 @@ image: "./Untitled-design15.jpg"
 
 Common Lisp ist eine in erster Linie funktionale Programmiersprache, die aspektorientierte und mit CLOS, dem *Common Lisp Object System*, auch objektorientierte Programmierung ermöglicht.
 
-Lisp, „LISt Processing“, ist eine 1958 erstmals erschienene Familie von Programmiersprachen und nach [Fortran](/programmiersprachen/fortran/) die zweitälteste höhere Programmiersprache. Neben Common Lisp sind *Racket*, *Scheme* und *Clojure* weitere bekannte Vertreter dieser Sprachfamilie. Lisp wurde ursprünglich vom US-amerikanischen Informatiker und Forscher *John McCarthy* entworfen, zunächst als mathematische Notation verwendet und war dabei stark vom *Lambda-Kalkül* geprägt. Später hat sich Lisp zu einer beliebten Sprache für künstliche Intelligenz entwickelt.
+Lisp, „LISt Processing“, ist eine 1958 erstmals erschienene Familie von Programmiersprachen und nach [Fortran](../fortran/index.md) die zweitälteste höhere Programmiersprache. Neben Common Lisp sind *Racket*, *Scheme* und *Clojure* weitere bekannte Vertreter dieser Sprachfamilie. Lisp wurde ursprünglich vom US-amerikanischen Informatiker und Forscher *John McCarthy* entworfen, zunächst als mathematische Notation verwendet und war dabei stark vom *Lambda-Kalkül* geprägt. Später hat sich Lisp zu einer beliebten Sprache für künstliche Intelligenz entwickelt.
 
 1966 ist im Rahmen von *Project MAC* (Mathematics and Computation) beim MIT (Massachusetts Institute of Technology) der Dialekt *Maclisp* entstanden. Auf Basis von Maclisp folgten weitere zueinander allerdings inkompatible Lisp-Dialekte, woraufhin ab 1981 an einer gemeinsamen Spezifikation eines Nachfolgers gearbeitet wurde. Dieser Nachfolger war das 1984 veröffentlichte Common Lisp, welches später ANSI-standardisiert wurde und sich seit der Spezifikation ANSI/X3.226-1994 aus dem Jahr 1994 nicht mehr weiter verändert hat.
 
@@ -36,9 +36,9 @@ Daneben gibt es zahlreiche in Common Lisp geschriebene Endanwenderprogramme. Am 
 
 ## Pros
 
-Common Lisp ist eine sehr schnelle Sprache und kann annähernd die Geschwindigkeit von [C](/programmiersprachen/c/) erreichen. Was sehr beeindruckend ist, wenn man bedenkt, dass Common Lisp dynamisch typisiert ist und über eine automatische Speicherbereinigung verfügt.
+Common Lisp ist eine sehr schnelle Sprache und kann annähernd die Geschwindigkeit von [C](../c/index.md) erreichen. Was sehr beeindruckend ist, wenn man bedenkt, dass Common Lisp dynamisch typisiert ist und über eine automatische Speicherbereinigung verfügt.
 
-Die Syntax von Common Lisp, die im Wesentlichen aus S-Expressions besteht, ist sehr rudimentär, leicht zu erlernen und gleichzeitig extrem mächtig. Macros ermöglichen Metaprogrammierung. Der Einstieg darin ist sehr einfach. Aus meiner Sicht signifikant einfacher, als beispielsweise der Einstieg in die Annotation Processing API zur Metaprogrammierung in [Java](/programmiersprachen/java/).
+Die Syntax von Common Lisp, die im Wesentlichen aus S-Expressions besteht, ist sehr rudimentär, leicht zu erlernen und gleichzeitig extrem mächtig. Macros ermöglichen Metaprogrammierung. Der Einstieg darin ist sehr einfach. Aus meiner Sicht signifikant einfacher, als beispielsweise der Einstieg in die Annotation Processing API zur Metaprogrammierung in [Java](../java/index.md).
 
 Common Lisp ermöglicht eine sehr flexible Parametrisierung, dazu gehören Optional Arguments, Variable Arguments, Named Arguments und Default Arguments.
 
@@ -46,15 +46,15 @@ Das Common Lisp Object System ermöglicht objektorientierte Programmierung inklu
 
 Ein kleiner aber feiner Bonus ist die Verwendung des Bindestrichs zur Trennung von Wörtern innerhalb von Bezeichnern anstelle von Unterstrichen oder Großkleinschreibung. Zwar wird dieser Stil von der Sprache nicht forciert, jedoch überhaupt erst ermöglicht, denn in vielen Sprachen ist der Bindestrich kein gültiges Zeichen in Bezeichnern. Der Vorteil vom sogenannten *Kebab Case* gegenüber *Camel Case* und *Snake Case* liegt in der Lesbarkeit und darin, dass nicht die Shift-Taste bzw. zwei Tasten zur gleichen Zeit gedrückt werden müssen, wie es für Großbuchstaben und Unterstriche in allen gängen Tastaturlayouts notwendig ist.
 
-Ich persönlich empfinde die Syntax von Common Lisp im Allgemeinen als sehr angenehm und produktiv. Statt von links nach rechts wie in [C](/programmiersprachen/c/) und ähnlichen Sprachen, denke ich beim Schreiben von Lisp-Code mehr von innen nach außen, statt in Schleifen mit vielen lokalen Variablen mehr in Rekursion. Ich finde es beim Schreiben komplexer Ausdrücke einfacher, mich auf die aktuelle S-Expression zu konzentrieren, als in anderen Sprachen auf „eine Zeile Code“. Statt in Methodensignaturen, Typen, Rückgabewerten, Listen, Typisierung etc. zu denken und dabei eine Vielzahl an Schlüsselwörtern und Sonderzeichen mit syntaktischer Bedeutung im Kopf zu haben, beschränke ich mich auf die Einfachheit von S-Expressions und wenigen syntaktischen Ergänzungen wie Zeichenketten und Symbolen.
+Ich persönlich empfinde die Syntax von Common Lisp im Allgemeinen als sehr angenehm und produktiv. Statt von links nach rechts wie in [C](../c/index.md) und ähnlichen Sprachen, denke ich beim Schreiben von Lisp-Code mehr von innen nach außen, statt in Schleifen mit vielen lokalen Variablen mehr in Rekursion. Ich finde es beim Schreiben komplexer Ausdrücke einfacher, mich auf die aktuelle S-Expression zu konzentrieren, als in anderen Sprachen auf „eine Zeile Code“. Statt in Methodensignaturen, Typen, Rückgabewerten, Listen, Typisierung etc. zu denken und dabei eine Vielzahl an Schlüsselwörtern und Sonderzeichen mit syntaktischer Bedeutung im Kopf zu haben, beschränke ich mich auf die Einfachheit von S-Expressions und wenigen syntaktischen Ergänzungen wie Zeichenketten und Symbolen.
 
-Vergleicht man die Syntax der Sprache etwa mit [Java](/programmiersprachen/java/), so ist es bemerkenswert, wie sich fast alles nur mit runden Klammern, Leerzeichen, Anführungszeichen, Et-Zeichen, Doppelpunkten und Bezeichnern ausdrücken lässt, während man in [Java](/programmiersprachen/java/) mit runden, eckigen, spitzen und geschweiften Klammern, Punkten, Doppelpunkten Semikolons, At-Zeichen, diversen Operatoren und einer zweistelligen Anzahl an Schlüsselwörtern jongliert.
+Vergleicht man die Syntax der Sprache etwa mit [Java](../java/index.md), so ist es bemerkenswert, wie sich fast alles nur mit runden Klammern, Leerzeichen, Anführungszeichen, Et-Zeichen, Doppelpunkten und Bezeichnern ausdrücken lässt, während man in [Java](../java/index.md) mit runden, eckigen, spitzen und geschweiften Klammern, Punkten, Doppelpunkten Semikolons, At-Zeichen, diversen Operatoren und einer zweistelligen Anzahl an Schlüsselwörtern jongliert.
 
 ## Cons
 
 Die großen Nachteile von Common Lisp sind die geringe Verbreitung und damit einhergehend das kleine Ökosystem. Beispielsweise gibt es keine Funktion `replaceAll` in der Standardbibliothek von Common Lisp, mit der man in einem String alle Treffer für einen Substring durch einen anderen ersetzen kann.
 
-Weiterhin sei erwähnt, dass die Syntax von (Common) Lisp sicherlich Geschmackssache ist und sich nicht alle Entwickler damit anfreunden werden. Ich würde allerdings auch behaupten, dass dies in vielen Fällen der langjährigen Gewöhnung an andere Sprachen geschuldet ist und (Common) Lisp objektiv nicht schlechter lesbar ist, als z.B. [Go](/programmiersprachen/go/) oder [Python](/programmiersprachen/python/).
+Weiterhin sei erwähnt, dass die Syntax von (Common) Lisp sicherlich Geschmackssache ist und sich nicht alle Entwickler damit anfreunden werden. Ich würde allerdings auch behaupten, dass dies in vielen Fällen der langjährigen Gewöhnung an andere Sprachen geschuldet ist und (Common) Lisp objektiv nicht schlechter lesbar ist, als z.B. [Go](../go/index.md) oder [Python](../python/index.md).
 
 ## Datenblatt
 

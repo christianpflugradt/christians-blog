@@ -1,0 +1,33 @@
+# Programmiersprachen
+
+Eine Programmiersprache erlaubt die Umsetzung von Datenstrukturen und Algorithmen im Rahmen ihrer Syntax. Pascal, JavaScript und TypeScript sind Programmiersprachen - Delphi, Angular und React nicht.
+
+[Alle Artikel](../posts/README.md)
+
+- 2025-03-09 · [Ada](../posts/ada/index.md)
+- 2024-11-10 · [Scala](../posts/scala/index.md)
+- 2024-07-28 · [FreeBASIC](../posts/freebasic/index.md)
+- 2024-04-14 · [TypeScript](../posts/typescript/index.md)
+- 2023-12-31 · [R](../posts/r/index.md)
+- 2023-10-08 · [Objective-C](../posts/objective-c/index.md)
+- 2023-07-16 · [Dart](../posts/dart/index.md)
+- 2023-04-23 · [Haskell](../posts/haskell/index.md)
+- 2023-01-29 · [Julia](../posts/julia/index.md)
+- 2022-11-20 · [Scheme](../posts/scheme/index.md)
+- 2022-09-18 · [C#](../posts/c-sharp/index.md)
+- 2022-07-17 · [Rust](../posts/rust/index.md)
+- 2022-05-15 · [Fortran](../posts/fortran/index.md)
+- 2022-03-13 · [Kotlin](../posts/kotlin/index.md)
+- 2022-01-09 · [Common Lisp](../posts/common-lisp/index.md)
+- 2021-11-21 · [C++](../posts/cpp/index.md)
+- 2021-10-10 · [Pascal](../posts/pascal/index.md)
+- 2021-08-29 · [PHP](../posts/php/index.md)
+- 2021-07-18 · [Groovy](../posts/groovy/index.md)
+- 2021-06-06 · [Perl](../posts/perl/index.md)
+- 2021-04-25 · [JavaScript](../posts/javascript/index.md)
+- 2021-03-14 · [Go](../posts/go/index.md)
+- 2021-01-31 · [Lua](../posts/lua/index.md)
+- 2020-12-20 · [Ruby](../posts/ruby/index.md)
+- 2020-11-08 · [C](../posts/c/index.md)
+- 2020-09-27 · [Java](../posts/java/index.md)
+- 2020-08-16 · [Python](../posts/python/index.md)

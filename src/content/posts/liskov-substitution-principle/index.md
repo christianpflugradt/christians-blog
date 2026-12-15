@@ -10,11 +10,11 @@ image: "./Untitled-design4.jpg"
 
 *Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag.*
 
--   [**S**ingle Responsibility Principle](/entwicklung/single-responsibility-principle/)
--   [**O**pen-Closed Principle](/entwicklung/open-closed-principle/)
+-   [**S**ingle Responsibility Principle](../single-responsibility-principle/index.md)
+-   [**O**pen-Closed Principle](../open-closed-principle/index.md)
 -   **L**iskov-Substitution Principle
--   [**I**nterface Segregation Principle](/entwicklung/interface-segregation-principle/)
--   [**D**ependency Inversion Principle](/entwicklung/dependency-inversion-principle/)
+-   [**I**nterface Segregation Principle](../interface-segregation-principle/index.md)
+-   [**D**ependency Inversion Principle](../dependency-inversion-principle/index.md)
 
 Das Liskov-Substition Principle (LSP) ist ein Prinzip aus der objektorientierten Programmierung, das ursprünglich von Barbara Liskov im Jahr 1987 auf einer Konferenz beschrieben wurde. Es bildet zusammen mit vier anderen Prinzipien das Akronym SOLID und steht für dessen dritten Buchstaben. Es hat folgende Aussage:
 
@@ -111,7 +111,7 @@ Das LSP definiert folgende Regeln für Ableitungen
 
 ## Keine kovarianten Eingabeparameter
 
-Eine Verletzung dieser Regel wird bereits von der Semantik der Sprache [Java](/programmiersprachen/java/) verhindert. Kovarianz bedeutet „in Richtung der Vererbung“. Ein Methodenparameter einer Ableitung darf daher weiter gefasst sein, als in der vererbenden Klasse, nicht jedoch enger. Nehmen wir an, wir haben drei Klassen in einer Vererbungshierarchie, die Autos repräsentieren und eine Klasse Stellfläche, der ein Auto zugewiesen werden kann.
+Eine Verletzung dieser Regel wird bereits von der Semantik der Sprache [Java](../java/index.md) verhindert. Kovarianz bedeutet „in Richtung der Vererbung“. Ein Methodenparameter einer Ableitung darf daher weiter gefasst sein, als in der vererbenden Klasse, nicht jedoch enger. Nehmen wir an, wir haben drei Klassen in einer Vererbungshierarchie, die Autos repräsentieren und eine Klasse Stellfläche, der ein Auto zugewiesen werden kann.
 
 ```java
 class Fahrzeug {}

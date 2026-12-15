@@ -10,7 +10,7 @@ image: "./Untitled-design.jpg"
 
 Feature Flags, auch unter anderen Bezeichnungen wie etwa *Feature Toggles* bekannt, sind Software-Schalter, die Code aktivieren oder deaktivieren.
 
-Ich habe Feature Flags in der Kategorie [Architektur](/category/architektur/) untergebracht, da ein Entschluss zur Verwendung von Feature Flags sich durch die gesamte Architektur ziehen und eine bedeutsame Entscheidung in der Entwicklung einer Software darstellen kann. Gleichzeitig ist der Einsatz aber eng an [Methodiken](/category/methodiken/) wie *Trunk Based Development* und die Durchführung von Experimenten gekoppelt, so dass ich ihn auch hätte in dieser Kategorie veröffentlichen können. Über einfache Entwurfsmuster gehen Feature Flags meiner Meinung nach hinaus, weil die Intention hier viel mehr im Vordergrund steht als die programmatische Umsetzung.
+Ich habe Feature Flags in der Kategorie [Architektur](../../categories/architektur.md) untergebracht, da ein Entschluss zur Verwendung von Feature Flags sich durch die gesamte Architektur ziehen und eine bedeutsame Entscheidung in der Entwicklung einer Software darstellen kann. Gleichzeitig ist der Einsatz aber eng an [Methodiken](../../categories/methodiken.md) wie *Trunk Based Development* und die Durchführung von Experimenten gekoppelt, so dass ich ihn auch hätte in dieser Kategorie veröffentlichen können. Über einfache Entwurfsmuster gehen Feature Flags meiner Meinung nach hinaus, weil die Intention hier viel mehr im Vordergrund steht als die programmatische Umsetzung.
 
 ## Intention
 
@@ -34,7 +34,7 @@ if (featureIsEnabled) {
 }
 ```
 
-Features können als Teil der Konfiguration aktiviert oder deaktiviert werden. Die Konfiguration kann sich in einer lokalen Textdatei, einem externen Konfigurationsdienst, einer Datenbanktabelle oder sonstwo befinden. Anstelle einer einfachen Fallunterscheidung im Code können auch Entwurfsmuster wie [Dependency Injection](/entwicklung/dependency-injection/) verwendet werden.
+Features können als Teil der Konfiguration aktiviert oder deaktiviert werden. Die Konfiguration kann sich in einer lokalen Textdatei, einem externen Konfigurationsdienst, einer Datenbanktabelle oder sonstwo befinden. Anstelle einer einfachen Fallunterscheidung im Code können auch Entwurfsmuster wie [Dependency Injection](../dependency-injection/index.md) verwendet werden.
 
 Im Falle von *Release Toggles* kann die Konfiguration ein fester Bestandteil des Artefaktes sein. In anderen Fällen möchte man die Konfiguration zur Laufzeit ändern können, oder andere Kriterien heranziehen, wie den Benutzer, seine Rollen, oder technische Merkmale wie gezielt gesetzte HTTP-Header.
 
@@ -64,7 +64,7 @@ Wer von Feature Flags intensiv Gebrauch macht, sollte Maßnahmen ergreifen, um d
 
 ## Fazit
 
-Ich finde Feature Flags in ihren Funktionen als Release Toggles und Experiment Toggles interessant. Beim Einsatz sollte man sich der zukünftigen Komplexität bewusst sein und Feature Flags sparsam und über möglichst kurze Zeiträume einsetzen. Ich ziehe Feature Flags gegenüber langlebigen Branches vor, an erster Stelle steht für mich aber der Versuch, eine große Änderung in viele kleine runterzubrechen, die unabhängig voneinander deployed werden können. Wird zum Beispiel eine [Entität](/architektur/domain-driven-design-entity-aggregate-und-domain-service/) um weitere Pflichtfelder ergänzt, so muss sich dies nicht von Anfang an durch das ganze System ziehen. Im ersten Schritt können die neuen Felder einen Default-Wert erhalten, der sich nicht ändern lässt. Im nächsten Schritt kann dieser Wert änderbar gemacht werden. Erst im letzten Schritt, wenn die neuen Felder im Backend vollends unterstützt werden, kann das Feld in der UI eingebaut und die Default-Funktionalität zurückgebaut werden. Viele große Änderungen lassen sich so runterbrechen, ohne dass von langlebigen Branches oder Feature Flags Gebrauch gemacht werden muss.
+Ich finde Feature Flags in ihren Funktionen als Release Toggles und Experiment Toggles interessant. Beim Einsatz sollte man sich der zukünftigen Komplexität bewusst sein und Feature Flags sparsam und über möglichst kurze Zeiträume einsetzen. Ich ziehe Feature Flags gegenüber langlebigen Branches vor, an erster Stelle steht für mich aber der Versuch, eine große Änderung in viele kleine runterzubrechen, die unabhängig voneinander deployed werden können. Wird zum Beispiel eine [Entität](../domain-driven-design-entity-aggregate-und-domain-service/index.md) um weitere Pflichtfelder ergänzt, so muss sich dies nicht von Anfang an durch das ganze System ziehen. Im ersten Schritt können die neuen Felder einen Default-Wert erhalten, der sich nicht ändern lässt. Im nächsten Schritt kann dieser Wert änderbar gemacht werden. Erst im letzten Schritt, wenn die neuen Felder im Backend vollends unterstützt werden, kann das Feld in der UI eingebaut und die Default-Funktionalität zurückgebaut werden. Viele große Änderungen lassen sich so runterbrechen, ohne dass von langlebigen Branches oder Feature Flags Gebrauch gemacht werden muss.
 
 Für Experimente finde ich Feature Flags grundsätzlich sinnvoll und sehe auch nicht viele gute Alternativen. Viele Teams, die Experimente einsetzen, werden dabei Feature Flags verwenden, wenn vielleicht in einigen Fällen auch unwissentlich.
 

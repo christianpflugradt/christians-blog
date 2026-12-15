@@ -10,7 +10,7 @@ image: "./Untitled-design28.jpg"
 
 Mockito ist eine Java-Bibliothek um Objekte zu *mocken* und für mich ein unverzichtbares Werkzeug beim Schreiben von Tests. Ein Mock ist eine Attrappe eines Objektes. Mockito erzeugt ein solches durch Ableitung. Eine Unit mit komplexen Abhängigkeiten lässt sich wunderbar isoliert testen, indem die Abhängigkeiten durch Mocks ersetzt werden.
 
-Da ich zu Mockito viel zu schreiben habe, habe ich mich entschieden, den Artikel in zwei Teilen zu veröffentlichen. Der erste Teil kann über [diesen Link](/werkzeuge/mockito-teil-1/) erreicht werden. In diesem zweiten Teil gehe ich auf weitere Features von Mockito ein:
+Da ich zu Mockito viel zu schreiben habe, habe ich mich entschieden, den Artikel in zwei Teilen zu veröffentlichen. Der erste Teil kann über [diesen Link](../mockito-teil-1/index.md) erreicht werden. In diesem zweiten Teil gehe ich auf weitere Features von Mockito ein:
 
 -   BDDMockito
 -   JUnit5-MockitoExtension
@@ -66,7 +66,7 @@ Leider bietet BDD-Mockito kein Gegenstück zu `lenient()`, so dass man diese Ein
 
 ## JUnit5-MockitoExtension
 
-Mockito kann in die Felder einer Klasse über Reflection Mock-Instanzen injizieren. Das ist besonders praktisch, wenn man eine Klasse testen möchte, deren Felder über [Dependency Injection](/entwicklung/dependency-injection/) gesetzt werden, es funktioniert aber auch für alle anderen Klassen. Um dies zu bewerkstelligen, deklariert man die zu mockenden Abhängigkeiten und die zu testende Instanz in einer Testklasse und weist JUnit per Annotation an, diese mit der JUnit-Mockito-Extension ausführen zu lassen:
+Mockito kann in die Felder einer Klasse über Reflection Mock-Instanzen injizieren. Das ist besonders praktisch, wenn man eine Klasse testen möchte, deren Felder über [Dependency Injection](../dependency-injection/index.md) gesetzt werden, es funktioniert aber auch für alle anderen Klassen. Um dies zu bewerkstelligen, deklariert man die zu mockenden Abhängigkeiten und die zu testende Instanz in einer Testklasse und weist JUnit per Annotation an, diese mit der JUnit-Mockito-Extension ausführen zu lassen:
 
 ```java
 @ExtendWith(MockitoExtension.class)

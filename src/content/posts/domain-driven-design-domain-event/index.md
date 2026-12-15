@@ -10,9 +10,9 @@ image: "./Untitled-design.jpg"
 
 *In dieser Mini-Serie schaue ich mir die Building Blocks im Domain-driven Design (DDD) an. Diese Bausteine gehören zum Tactical Design des DDD. Abgrenzend gibt es das Strategic Design, welches sich mit den High-Level-Aspekten der Domäne als Ganzes befasst, wie der Ubiquituos Language, Bounded Contexts und Context Maps. Tactical Design ist der Hands-On-Part im DDD und die Building Blocks stellen konkrete Möglichkeiten dar, um DDD in Code zu gießen.*
 
--   [Domain-driven Design: Value Object](/architektur/domain-driven-design-value-object/)
--   [Domain-driven Design: Entity, Aggregate und Domain Service](/architektur/domain-driven-design-entity-aggregate-und-domain-service/)
--   [Domain-driven Design: Factory und Repository](/architektur/domain-driven-design-factory-und-repository/)
+-   [Domain-driven Design: Value Object](../domain-driven-design-value-object/index.md)
+-   [Domain-driven Design: Entity, Aggregate und Domain Service](../domain-driven-design-entity-aggregate-und-domain-service/index.md)
+-   [Domain-driven Design: Factory und Repository](../domain-driven-design-factory-und-repository/index.md)
 -   Domain-driven Design: Domain Event
 
 Dieser letzte Teil der Serie befasst sich mit dem *Domain Event*.
@@ -39,13 +39,13 @@ Entscheidend beim inhaltlichen Entwurf eines Domain Events ist, dass es die pote
 
 Domain Events beziehen sich auf ein Aggregate und werden aus diesem heraus erzeugt. Die Publizierung der Events kann nach dem Entwurfsmuster *Observer* stattfinden. Interessierte Services registrieren sich an dem Aggregate und werden über neue Events benachrichtigt.
 
-Jeder Interessent bekommt dabei alle Events und kann unabhängig von den anderen Interessenten darauf reagieren. Domain Events sind damit ideal um Änderungen am fachlichen *Application State* über [Bounded Contexts](/architektur/domain-driven-design-bounded-context/) hinweg bekannt zu machen. In einer Microservice-Landschaft könnte zum Beispiel ein dedizierter Service alle Events in eine *Message Queue* schreiben, die von allen interessierten Services abonniert wird. In einem Monolithen kann ein Service aus einem anderen Modul direkt das Aggregate abbonieren, wobei die Kopplung sich auf den Inhalt des Domain Events beschränkt und damit minimal bleibt.
+Jeder Interessent bekommt dabei alle Events und kann unabhängig von den anderen Interessenten darauf reagieren. Domain Events sind damit ideal um Änderungen am fachlichen *Application State* über [Bounded Contexts](../domain-driven-design-bounded-context/index.md) hinweg bekannt zu machen. In einer Microservice-Landschaft könnte zum Beispiel ein dedizierter Service alle Events in eine *Message Queue* schreiben, die von allen interessierten Services abonniert wird. In einem Monolithen kann ein Service aus einem anderen Modul direkt das Aggregate abbonieren, wobei die Kopplung sich auf den Inhalt des Domain Events beschränkt und damit minimal bleibt.
 
 Je nach Komplexität und Technologie kann es sinnvoll sein, dass sich Interessenten nicht direkt am Aggregate registrieren, sondern ein dedizierter Service alle Aggregates kennt und den Interessenten diese Funktionalität gebündelt zur Verfügung stellt.
 
 ## Domain Events mit Spring Boot abbilden
 
-Für [Java](/programmiersprachen/java/)– und [Kotlin](/programmiersprachen/kotlin/)-Entwickler bietet Spring Boot eine eigene Implementierung von Domain Events. Das Aggregate speichert dafür alle Domain Events in einer Collection, die mit `@DomainEvents` annotiert ist. Eine mit `@AfterDomainEventPublication` annotierte Methode räumt die Collection nach der Verarbeitung auf, damit jedes Event nur einmal verarbeitet wird.
+Für [Java](../java/index.md)– und [Kotlin](../kotlin/index.md)-Entwickler bietet Spring Boot eine eigene Implementierung von Domain Events. Das Aggregate speichert dafür alle Domain Events in einer Collection, die mit `@DomainEvents` annotiert ist. Eine mit `@AfterDomainEventPublication` annotierte Methode räumt die Collection nach der Verarbeitung auf, damit jedes Event nur einmal verarbeitet wird.
 
 Interessierte Services implementieren eine Methode, die das DomainEvent entgegenimmt. Die Annotation `@EventListener` an der Methode sorgt dafür, dass für jedes im Aggregate erzeugte Event diese Methode aufgerufen wird.
 

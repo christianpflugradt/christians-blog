@@ -10,11 +10,11 @@ image: "./Untitled-design21.jpg"
 
 *Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag.*
 
--   [**S**ingle Responsibility Principle](/entwicklung/single-responsibility-principle/)
--   [**O**pen-Closed Principle](/entwicklung/open-closed-principle/)
--   [**L**iskov-Substitution Principle](/entwicklung/liskov-substitution-principle/)
+-   [**S**ingle Responsibility Principle](../single-responsibility-principle/index.md)
+-   [**O**pen-Closed Principle](../open-closed-principle/index.md)
+-   [**L**iskov-Substitution Principle](../liskov-substitution-principle/index.md)
 -   **I**nterface Segregation Principle
--   [**D**ependency Inversion Principle](/entwicklung/dependency-inversion-principle/)
+-   [**D**ependency Inversion Principle](../dependency-inversion-principle/index.md)
 
 Das Interface Segregation Principle (ISP) ist ein Entwurfsprinzip von Robert C. Martin. Es bildet zusammen mit vier anderen Prinzipien das Akronym SOLID und steht für dessen vierten Buchstaben. Es hat folgende Aussage:
 
@@ -24,9 +24,9 @@ Das Interface Segregation Principle (ISP) ist ein Entwurfsprinzip von Robert C. 
 
 ## Beziehung zu anderen SOLID-Prinzipien
 
-Das ISP ist eng mit dem [Single Responsibility Principle](/entwicklung/single-responsibility-principle/) (SRP) verwandt. Auf die gleiche Weise wie das SRP für Klassen gilt, gilt das ISP für Interfaces. Das SRP besagt, dass eine Klasse nur einen Grund haben sollte, sich zu ändern. Anders ausgedrückt sollte eine Klasse genau eine Verantwortlichkeit haben. Damit das SRP für eine Klasse, die ein Interface implementiert, eingehalten werden kann, muss das Interface auch das ISP einhalten.
+Das ISP ist eng mit dem [Single Responsibility Principle](../single-responsibility-principle/index.md) (SRP) verwandt. Auf die gleiche Weise wie das SRP für Klassen gilt, gilt das ISP für Interfaces. Das SRP besagt, dass eine Klasse nur einen Grund haben sollte, sich zu ändern. Anders ausgedrückt sollte eine Klasse genau eine Verantwortlichkeit haben. Damit das SRP für eine Klasse, die ein Interface implementiert, eingehalten werden kann, muss das Interface auch das ISP einhalten.
 
-Das ISP hat auch im entfernteren Sinne eine Beziehung zum [Liskov Substitution Principle](/entwicklung/liskov-substitution-principle/) (LSP). Das LSP besagt unter anderem, dass die Nachbedingungen und Invarianten nach dem Aufruf einer Methode beibehalten werden müssen. Ist ein Interface sehr groß und verstößt gegen das ISP, erhöht sich auch die Wahrscheinlichkeit, dass diese beiden Aspekte des LSP verletzt werden.
+Das ISP hat auch im entfernteren Sinne eine Beziehung zum [Liskov Substitution Principle](../liskov-substitution-principle/index.md) (LSP). Das LSP besagt unter anderem, dass die Nachbedingungen und Invarianten nach dem Aufruf einer Methode beibehalten werden müssen. Ist ein Interface sehr groß und verstößt gegen das ISP, erhöht sich auch die Wahrscheinlichkeit, dass diese beiden Aspekte des LSP verletzt werden.
 
 ## Kohäsion
 

@@ -72,7 +72,7 @@ Beim Pairing sollte man darauf achten, nicht von Kollegen gestört zu werden und
 
 Seit Corona hat sich Remote-Arbeit immer stärker etabliert. Tut man dies im Pairing, spricht man dabei von *Distributed Pair Programming* oder *Remote Pair Programming*. Damit stellen sich andere Herausforderungen. Braucht man nun nicht mehr einen großen gut aufgeräumten Schreibtisch mit für beide Partner gut einsehbarem oder dupliziertem Bild und doppelter Peripherie, so sind nun eine gute Kamera, ein gutes Mikrofon und eine hohe Internetbandbreite entscheidend. Da die Körpersprache in den Hintergrund tritt, ist es essenziell, dass sich beide Partner gegenseitig sehr gut verstehen. Gleichzeitig sollte das Bild klar und scharf sein und keine spürbare Latenz vorliegen. Zur Zusammenarbeit teilt der Driver seinen Bildschirm. Beim Rollenwechsel übernimmt dann entweder der Partner die Bildschirmfreigabe, oder der vorherige Driver gibt die Maus- und Tastatursteuerung für seinen Partner frei, was einer sehr geringen Latenz bedarf. Alternativ können Kollaborationswerkzeuge wie das Plugin *Code With Me* von *IntelliJ IDEA* verwendet werden.
 
-Die verwendeten Werkzeuge sollten für beide passen. Ist der eine Partner ausschließlich mit [Vim](/werkzeuge/vim/) unterwegs, während der andere Partner auf Visual Studio Code besteht, kann sich die Zusammenarbeit als schwierig erweisen. Auch sehr spezielle Konfigurationen oder Plugins können der Kollaboration im Wege stehen.
+Die verwendeten Werkzeuge sollten für beide passen. Ist der eine Partner ausschließlich mit [Vim](../vim/index.md) unterwegs, während der andere Partner auf Visual Studio Code besteht, kann sich die Zusammenarbeit als schwierig erweisen. Auch sehr spezielle Konfigurationen oder Plugins können der Kollaboration im Wege stehen.
 
 ## Austausch
 
@@ -84,7 +84,7 @@ Bevor es mit dem Pair Programming losgeht, sollten einige Rahmenbedingungen gege
 
 ### Voraussetzung
 
-Damit man sich nicht in Diskussionen verliert, die mit der Erreichung der Aufgabe nur wenig zu tun haben, sollte das Team im Voraus einen einheitlichen Programmierstil gefunden haben. Dazu zählt die Einigung auf Code-Konventionen bzw. einen Style-Guide, der optimalerweise durch einen Linter forciert wird. Werkzeuge wie [Arch Unit](/werkzeuge/archunit/), Frameworks wie die [Twelve-Factor App](/methodiken/twelve-factor-app/) oder ausformulierte Qualitätsszenarien, auf die man sich bei seinen Entscheidungen berufen kann, können ebenfalls unterstützen, einen guten Rahmen zu schaffen.
+Damit man sich nicht in Diskussionen verliert, die mit der Erreichung der Aufgabe nur wenig zu tun haben, sollte das Team im Voraus einen einheitlichen Programmierstil gefunden haben. Dazu zählt die Einigung auf Code-Konventionen bzw. einen Style-Guide, der optimalerweise durch einen Linter forciert wird. Werkzeuge wie [Arch Unit](../archunit/index.md), Frameworks wie die [Twelve-Factor App](../twelve-factor-app/index.md) oder ausformulierte Qualitätsszenarien, auf die man sich bei seinen Entscheidungen berufen kann, können ebenfalls unterstützen, einen guten Rahmen zu schaffen.
 
 Grundsatzdiskussionen, wie funktionale vs. objektorientierte Programmierung, statische vs. dynamische Typisierung usw. haben im Pairing nichts verloren und sollten außerhalb geklärt werden.
 

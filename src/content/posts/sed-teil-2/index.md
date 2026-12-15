@@ -8,7 +8,7 @@ description: "Im ersten Teil habe ich anhand vieler Beispiele die absoluten Basi
 image: "./Untitled-design17.jpg"
 ---
 
-Im [ersten Teil](/werkzeuge/sed-teil-1/) habe ich anhand vieler Beispiele die absoluten Basics von Sed gezeigt. In diesem zweiten Teil möchte ich ein bisschen tiefer einsteigen, einen kurzen Blick auf die genaue Funktionsweise von Sed werfen und eine Einführung in die zur Verfügung stehenden Puffer, die gleichzeitige Betrachtung mehrerer Zeilen und Kontrollflussmöglichkeiten geben.
+Im [ersten Teil](../sed-teil-1/index.md) habe ich anhand vieler Beispiele die absoluten Basics von Sed gezeigt. In diesem zweiten Teil möchte ich ein bisschen tiefer einsteigen, einen kurzen Blick auf die genaue Funktionsweise von Sed werfen und eine Einführung in die zur Verfügung stehenden Puffer, die gleichzeitige Betrachtung mehrerer Zeilen und Kontrollflussmöglichkeiten geben.
 
 ## Execution Cycle von Sed
 
@@ -147,7 +147,7 @@ Der Aufruf unterscheidet sich vom vorherigen darin, dass die ersten beiden Zeile
 
 ## Kontrollflusselemente
 
-Diesen letzten Part reiße ich nur kurz an, da ich ihn schwer zu durchdringen finde und es mir echt schwer fällt, Anwendungsbeispiele zu benennen, wo ich dafür eher Sed als [Awk](/werkzeuge/awk/), eine Kombination verschiedener GNU-Programme oder eine höhere Programmiersprache verwenden würde.
+Diesen letzten Part reiße ich nur kurz an, da ich ihn schwer zu durchdringen finde und es mir echt schwer fällt, Anwendungsbeispiele zu benennen, wo ich dafür eher Sed als [Awk](../awk/index.md), eine Kombination verschiedener GNU-Programme oder eine höhere Programmiersprache verwenden würde.
 
 Sed kann Schleifen via Labels und drei verschiedener Commands abbilden:
 
@@ -173,7 +173,7 @@ sed -e '/1995/ a (die erste Sprache in der Liste, die 1995 erschien)' -e ':foo n
 
 ## Fazit
 
-Man merkt Sed sein hohes Alter von stolzen fast 50 Jahren an. Sed ist älter als [Awk](/werkzeuge/awk/) und die meisten höheren Programmiersprachen. Die Syntax ist nicht einsteigerfreundlich und ohne tiefes Verständnis der Grammatik kann man schnell die falschen Schlüsse ziehen. Die meisten Informationen aus diesem zweiten Teil meines Beitrags fallen wohl eher unter *nett zu wissen* als *das muss ich mal ausprobieren*. Bei allem was über einfache Filter und Ersetzungen hinaus geht, würde ich mir dreimal überlegen ob ich dafür Sed einsetze, vor allem wenn ich es im Team verwende und andere den Code mit verantworten und weiterentwickeln. Meist gibt es angemessenere Alternativen.
+Man merkt Sed sein hohes Alter von stolzen fast 50 Jahren an. Sed ist älter als [Awk](../awk/index.md) und die meisten höheren Programmiersprachen. Die Syntax ist nicht einsteigerfreundlich und ohne tiefes Verständnis der Grammatik kann man schnell die falschen Schlüsse ziehen. Die meisten Informationen aus diesem zweiten Teil meines Beitrags fallen wohl eher unter *nett zu wissen* als *das muss ich mal ausprobieren*. Bei allem was über einfache Filter und Ersetzungen hinaus geht, würde ich mir dreimal überlegen ob ich dafür Sed einsetze, vor allem wenn ich es im Team verwende und andere den Code mit verantworten und weiterentwickeln. Meist gibt es angemessenere Alternativen.
 
 Damit endet meine Einführung in Sed. Wer sein oder ihr Wissen weiter vertiefen möchte, dem empfehle ich die unten verlinkten Ressourcen.
 

@@ -13,10 +13,10 @@ Die tägliche Arbeit als Software-Entwickler ist vielfältig. Digitalisierung be
 
 Ich beginne diesen Blog mit einem festen Veröffentlichungsrhythmus von zwei Wochen, rotierend über vier Rubriken:
 
--   [Werkzeuge](/category/werkzeuge/)
--   [Architektur](/category/architektur/)
+-   [Werkzeuge](../../categories/werkzeuge.md)
+-   [Architektur](../../categories/architektur.md)
 -   Entwurfsmuster
--   [Methodiken](/category/methodiken/)
+-   [Methodiken](../../categories/methodiken.md)
 
 Diese Kategorisierung soll es mir ermöglichen, alle spannenden Themen gut unterzubringen. Die Rubriken sind weit gefasst, was die Beschreibungen hoffentlich gut widerspiegeln. Entwurfsmuster und Architektur decken dabei das technische Softwaredesign von ganz klein bis ganz groß ab. Unter Werkzeuge fallen konkrete Bibliotheken und Software, wobei der Schwerpunkt hier auf Java liegen wird. Die Rubrik Methodiken setzt sich schließlich mit den Bereichen der Selbstorganisation und Zusammenarbeit im Team auseinander, umfasst aber auch methodische Ansätze zur Entwicklung wie Test-driven Development.
 

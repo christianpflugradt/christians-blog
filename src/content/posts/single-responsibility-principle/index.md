@@ -11,10 +11,10 @@ image: "./Untitled-design17.jpg"
 *Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag.*
 
 -   **S**ingle Responsibility Principle
--   [**O**pen-Closed Principle](/entwicklung/open-closed-principle/)
--   [**L**iskov-Substitution Principle](/entwicklung/liskov-substitution-principle/)
--   [**I**nterface Segregation Principle](/entwicklung/interface-segregation-principle/)
--   [**D**ependency Inversion Principle](/entwicklung/dependency-inversion-principle/)
+-   [**O**pen-Closed Principle](../open-closed-principle/index.md)
+-   [**L**iskov-Substitution Principle](../liskov-substitution-principle/index.md)
+-   [**I**nterface Segregation Principle](../interface-segregation-principle/index.md)
+-   [**D**ependency Inversion Principle](../dependency-inversion-principle/index.md)
 
 Das Single Responsibility Principle (SRP) ist ein Entwurfsprinzip von Robert C. Martin. Es bildet zusammen mit vier anderen Prinzipien das Akronym SOLID und steht für dessen ersten Buchstaben. Es hat folgende Aussage:
 

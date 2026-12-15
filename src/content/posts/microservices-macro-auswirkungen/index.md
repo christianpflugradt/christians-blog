@@ -22,7 +22,7 @@ Microservices stehen nicht am äußersten Ende des Spektrums: Der Begriff „Nan
 
 Größere Einheiten werden teils einfach als „Services“ bezeichnet; andere sprechen von „Macroservices“, wenn sie bewusst größere Dienste gestalten. Der Monolith hingegen – ein großes Softwaresystem, gebaut und betrieben als eine einzige Einheit – ist oft der Ursprung, von dem Organisationen zu Microservices aufbrechen.
 
-Eine Microservices-Architektur impliziert immer ein verteiltes System, bei dem die einzelnen Dienste über das Netzwerk kommunizieren – sei es durch direkte Aufrufe, Abonnieren von HTTP-Feeds oder über Messaging-Dienste wie [Apache Kafka](/architektur/apache-kafka/), RabbitMQ oder AWS SNS/SQS.
+Eine Microservices-Architektur impliziert immer ein verteiltes System, bei dem die einzelnen Dienste über das Netzwerk kommunizieren – sei es durch direkte Aufrufe, Abonnieren von HTTP-Feeds oder über Messaging-Dienste wie [Apache Kafka](../apache-kafka/index.md), RabbitMQ oder AWS SNS/SQS.
 
 ## Hauptvorteil von Microservices
 
@@ -59,19 +59,19 @@ Microservices sind keine Technologie, die man einfach einmal ausprobiert. Ihre E
 
 Architektur wird oft als „jene Dinge, die schwer zu ändern sind“ beschrieben – Microservices gehören genau dazu: Die Entscheidung für Microservices betrifft nicht nur die Softwarearchitektur, sondern formt die gesamte Organisation – in Struktur, Kommunikation und Verantwortung.
 
-Wer den Entschluss fasst, Microservices einzuführen, sollte eine sorgfältige Aufteilung der Dienste sowie eine klare Definition der Verantwortlichkeiten vornehmen. Die zugrunde liegende Architektur sollte hinreichend flexibel gestaltet sein, um sich an veränderliche Anforderungen und Marktbedingungen anpassen zu können. Hilfreich kann hierbei der Ansatz des Domain-Driven Design sein – weniger im Quelltext, sondern vielmehr auf der Ebene der [Bounded Contexts](/architektur/domain-driven-design-bounded-context/). Als ergänzende, kollaborative Modellierungstechniken bieten sich [EventStorming](/methodiken/eventstorming/) und Domain Storytelling an.
+Wer den Entschluss fasst, Microservices einzuführen, sollte eine sorgfältige Aufteilung der Dienste sowie eine klare Definition der Verantwortlichkeiten vornehmen. Die zugrunde liegende Architektur sollte hinreichend flexibel gestaltet sein, um sich an veränderliche Anforderungen und Marktbedingungen anpassen zu können. Hilfreich kann hierbei der Ansatz des Domain-Driven Design sein – weniger im Quelltext, sondern vielmehr auf der Ebene der [Bounded Contexts](../domain-driven-design-bounded-context/index.md). Als ergänzende, kollaborative Modellierungstechniken bieten sich [EventStorming](../eventstorming/index.md) und Domain Storytelling an.
 
-Ist ein solcher Wandel bereits im Gange, so darf die Resilienz niemals vernachlässigt werden. Konzepte wie Circuit Breaker sollten zum Grundverständnis gehören. Eine starre Trennung zwischen Entwicklung und Betrieb erweist sich in Microservices-Architekturen oftmals als hinderlich. Empfehlenswert ist daher eine [DevOps](/methodiken/devops/)-Kultur, in der Fehler offen thematisiert und als Lernquellen genutzt werden.
+Ist ein solcher Wandel bereits im Gange, so darf die Resilienz niemals vernachlässigt werden. Konzepte wie Circuit Breaker sollten zum Grundverständnis gehören. Eine starre Trennung zwischen Entwicklung und Betrieb erweist sich in Microservices-Architekturen oftmals als hinderlich. Empfehlenswert ist daher eine [DevOps](../devops/index.md)-Kultur, in der Fehler offen thematisiert und als Lernquellen genutzt werden.
 
-Vorsorge für Disaster Recovery sowie die Durchführung von [Post-Mortems](/methodiken/incident-post-mortem-analyse/) sind essenziell. Auch das Studium öffentlich zugänglicher Zwischenfallberichte anderer Organisationen kann wertvolle Erkenntnisse liefern.
+Vorsorge für Disaster Recovery sowie die Durchführung von [Post-Mortems](../incident-post-mortem-analyse/index.md) sind essenziell. Auch das Studium öffentlich zugänglicher Zwischenfallberichte anderer Organisationen kann wertvolle Erkenntnisse liefern.
 
-Conways Gesetz verdient besondere Beachtung: Die Kommunikationsstrukturen innerhalb der Teams prägen maßgeblich die Systemarchitektur. Hinsichtlich technischer Aspekte wie Zustandslosigkeit und separater Builds lohnt sich eine Auseinandersetzung mit dem [Twelve-Factor-App](/methodiken/twelve-factor-app/)-Modell. Auch wenn es nicht unumstritten ist, bietet es einen guten Einstiegspunkt.
+Conways Gesetz verdient besondere Beachtung: Die Kommunikationsstrukturen innerhalb der Teams prägen maßgeblich die Systemarchitektur. Hinsichtlich technischer Aspekte wie Zustandslosigkeit und separater Builds lohnt sich eine Auseinandersetzung mit dem [Twelve-Factor-App](../twelve-factor-app/index.md)-Modell. Auch wenn es nicht unumstritten ist, bietet es einen guten Einstiegspunkt.
 
 ## Fazit
 
 Microservices sind zweifellos ein mächtiges Mittel, um komplexe Systeme flexibler, skalierbarer und teamübergreifend besser wartbar zu gestalten. Doch die Einführung einer solchen Architektur ist kein leichtfertiger Schritt. Sie verlagert viele Probleme, die zuvor intern gelöst wurden, in den Bereich verteilter Systeme und verlangt nach neuen Fähigkeiten und Denkweisen.
 
-Dieser Artikel hat aufgezeigt, welche architektonischen und organisatorischen Überlegungen notwendig sind, um Microservices erfolgreich einzusetzen. Von der sorgfältigen Aufteilung der Dienste über den Aufbau von Resilienz und [DevOps](/methodiken/devops/)-Kultur bis hin zum Umgang mit den unvermeidbaren Herausforderungen der verteilten Kommunikation – all dies erfordert mehr als bloße Best Practices: Es verlangt Verständnis, Erfahrung und stetiges Lernen. Die wahre Stärke einer Microservices-Architektur zeigt sich nicht allein in der initialen Einführung, sondern in der fortlaufenden Fähigkeit, sie zu hinterfragen, zu pflegen und weiterzuentwickeln.
+Dieser Artikel hat aufgezeigt, welche architektonischen und organisatorischen Überlegungen notwendig sind, um Microservices erfolgreich einzusetzen. Von der sorgfältigen Aufteilung der Dienste über den Aufbau von Resilienz und [DevOps](../devops/index.md)-Kultur bis hin zum Umgang mit den unvermeidbaren Herausforderungen der verteilten Kommunikation – all dies erfordert mehr als bloße Best Practices: Es verlangt Verständnis, Erfahrung und stetiges Lernen. Die wahre Stärke einer Microservices-Architektur zeigt sich nicht allein in der initialen Einführung, sondern in der fortlaufenden Fähigkeit, sie zu hinterfragen, zu pflegen und weiterzuentwickeln.
 
 Wer sich dieser Reise mit offenen Augen stellt und bereit ist, die versteckten Kosten und Risiken bewusst abzuwägen, kann Microservices zu einem mächtigen Werkzeug im eigenen Unternehmen formen.
 

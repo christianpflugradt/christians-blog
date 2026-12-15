@@ -33,7 +33,7 @@ Die Intention war genau andersrum: `expected: <1> but was <2>`. In etwas komplex
 
 ## Fluent Interface
 
-AssertJ bietet ein sogenanntes Fluent Interface, wie es z.B. auch das Builder Pattern und die [Java](/programmiersprachen/java/) Streaming API tun. Dadurch lassen sich beliebig viele Assertions auf die gleiche Referenz aneinanderketten. Somit lassen sich Assertions platzsparender schreiben – und weniger Boilerplate Code bedeutet auch bessere Lesbarkeit.
+AssertJ bietet ein sogenanntes Fluent Interface, wie es z.B. auch das Builder Pattern und die [Java](../java/index.md) Streaming API tun. Dadurch lassen sich beliebig viele Assertions auf die gleiche Referenz aneinanderketten. Somit lassen sich Assertions platzsparender schreiben – und weniger Boilerplate Code bedeutet auch bessere Lesbarkeit.
 
 ```java
 String expected = "true";

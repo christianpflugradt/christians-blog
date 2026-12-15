@@ -8,9 +8,9 @@ description: "Mockito ist eine Java-Bibliothek um Objekte zu mocken und für mic
 image: "./Untitled-design27.jpg"
 ---
 
-Mockito ist eine [Java](/programmiersprachen/java/)-Bibliothek um Objekte zu *mocken* und für mich ein unverzichtbares Werkzeug beim Schreiben von Tests. Ein Mock ist eine Attrappe eines Objektes. Mockito erzeugt ein solches durch Ableitung. Eine Unit mit komplexen Abhängigkeiten lässt sich wunderbar isoliert testen, indem die Abhängigkeiten durch Mocks ersetzt werden.
+Mockito ist eine [Java](../java/index.md)-Bibliothek um Objekte zu *mocken* und für mich ein unverzichtbares Werkzeug beim Schreiben von Tests. Ein Mock ist eine Attrappe eines Objektes. Mockito erzeugt ein solches durch Ableitung. Eine Unit mit komplexen Abhängigkeiten lässt sich wunderbar isoliert testen, indem die Abhängigkeiten durch Mocks ersetzt werden.
 
-Da ich zu Mockito viel zu schreiben habe, habe ich mich entschieden, den Artikel in zwei Teilen zu veröffentlichen. Der zweite Teil kann über [diesen Link](/werkzeuge/mockito-teil-2/) erreicht werden. In diesem ersten Teil gehe ich auf die Basics von Mockito ein:
+Da ich zu Mockito viel zu schreiben habe, habe ich mich entschieden, den Artikel in zwei Teilen zu veröffentlichen. Der zweite Teil kann über [diesen Link](../mockito-teil-2/index.md) erreicht werden. In diesem ersten Teil gehe ich auf die Basics von Mockito ein:
 
 -   Wie man ein Objekt mockt
 -   Wie man Verhalten mockt
@@ -101,6 +101,6 @@ v`erify()` ist eine Assertion und unterscheidet sich damit von der Intention her
 
 ## Einschränkungen
 
-Die Grenzen von Mockito bestehen in den Grenzen der Vererbung in [Java](/programmiersprachen/java/). Da Mockito seine Mocking-Funktionalität durch Ableitungen realisiert, können als `final` deklarierte Klassen und Methoden nicht gemockt werden. Auch das Mocken von statischen Methoden ist nicht möglich, da diese nicht der Vererbung unterliegen. Abhilfe schaffen Tools wie *PowerMock*, die den Bytecode manipulieren um solche Klassen und Methoden zu mocken, oder man versucht auf statische Methoden und Methoden/Klassen mit dem Modifier `final` zu verzichten. Statische Methoden aus dem JDK lassen sich über einen Wrapper mocken, der die statischen Aufrufe in Instanzmethoden kapselt. Für finale Methoden/Klassen kann man ebenfalls auf eine Wrapper-Klasse zurückgreifen, die alle Aufrufe dann an die finale Klasse delegiert, und dann nur die Wrapper-Klasse testen. Schön ist das nicht, aber finale Methoden/Klassen sind ja zum Glück die Ausnahme.
+Die Grenzen von Mockito bestehen in den Grenzen der Vererbung in [Java](../java/index.md). Da Mockito seine Mocking-Funktionalität durch Ableitungen realisiert, können als `final` deklarierte Klassen und Methoden nicht gemockt werden. Auch das Mocken von statischen Methoden ist nicht möglich, da diese nicht der Vererbung unterliegen. Abhilfe schaffen Tools wie *PowerMock*, die den Bytecode manipulieren um solche Klassen und Methoden zu mocken, oder man versucht auf statische Methoden und Methoden/Klassen mit dem Modifier `final` zu verzichten. Statische Methoden aus dem JDK lassen sich über einen Wrapper mocken, der die statischen Aufrufe in Instanzmethoden kapselt. Für finale Methoden/Klassen kann man ebenfalls auf eine Wrapper-Klasse zurückgreifen, die alle Aufrufe dann an die finale Klasse delegiert, und dann nur die Wrapper-Klasse testen. Schön ist das nicht, aber finale Methoden/Klassen sind ja zum Glück die Ausnahme.
 
 - [Offizielle Webseite von Mockito](https://site.mockito.org/)

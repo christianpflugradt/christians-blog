@@ -16,9 +16,9 @@ Seit dem Jahr 2000 wird an Perl 6 gearbeitet, welches 2015 sein erstes offiziell
 
 ## Alleinstellungsmerkmale
 
-Larry Wall entwickelte die Sprache Perl in seiner Funktion als Administrator und Programmierer bei dem Unternehmen *Unisys*, wo er unter anderem für die Erstellung von Reports zuständig und mit den Möglichkeiten, die die vorhandenen Tools boten, nicht zufrieden war. Dementsprechend enthält Perl Einflüsse aus [C](/programmiersprachen/c/), *Shell Script* und Werkzeugen wie [Awk](/werkzeuge/awk/), [Sed](/werkzeuge/sed-teil-1/), *Grep* und *Sort*.
+Larry Wall entwickelte die Sprache Perl in seiner Funktion als Administrator und Programmierer bei dem Unternehmen *Unisys*, wo er unter anderem für die Erstellung von Reports zuständig und mit den Möglichkeiten, die die vorhandenen Tools boten, nicht zufrieden war. Dementsprechend enthält Perl Einflüsse aus [C](../c/index.md), *Shell Script* und Werkzeugen wie [Awk](../awk/index.md), [Sed](../sed-teil-1/index.md), *Grep* und *Sort*.
 
-Perl war anfangs primär für Textverarbeitung konzipiert und hat native Unterstützung für reguläre Ausdrücke. Perl bietet viele unterschiedliche Möglichkeiten, das Gleiche zu erreichen und steht damit in starkem Kontrast zu der Sprache [Python](/programmiersprachen/python/), wo es für ein Ziel meist den bevorzugten *Pythonic Way* gibt. Perl ist aber nicht nur vielseitig, sondern erlaubt es auch, Anweisungen sehr kompakt (und schwer lesbar) zu formulieren.
+Perl war anfangs primär für Textverarbeitung konzipiert und hat native Unterstützung für reguläre Ausdrücke. Perl bietet viele unterschiedliche Möglichkeiten, das Gleiche zu erreichen und steht damit in starkem Kontrast zu der Sprache [Python](../python/index.md), wo es für ein Ziel meist den bevorzugten *Pythonic Way* gibt. Perl ist aber nicht nur vielseitig, sondern erlaubt es auch, Anweisungen sehr kompakt (und schwer lesbar) zu formulieren.
 
 Charakteristische Zitate zur Sprache Perl sind *There is more than one way to do it* und *Perl makes easy jobs easy and hard jobs possible*.
 
@@ -26,7 +26,7 @@ Charakteristische Zitate zur Sprache Perl sind *There is more than one way to do
 
 Perl ist allgemein als *Glue Language* bekannt, also eine Sprache, die bevorzugt verwendet wird, verschiedene Programme miteinander zu verbinden. Die Sprache ist auf vielen unixoiden Betriebssystemen bereits installiert. Sie wird gerne für CGI-Skripte (*Common Gateway Interface*) verwendet und ist auch als *duct tape of the internet* bekannt. Im *Comprehensive Perl Archive Network* (CPAN) befinden sich knapp 200.000 Perl-Module. Perl ist auch in der Finanzbranche und der Bioinformatik verbreitet.
 
-Perl ist eine gute Wahl für Aufgaben, bei denen *Shell Script* und Systemwerkzeuge wie [Awk](/werkzeuge/awk/) und [Sed](/werkzeuge/sed-teil-1/) nicht ausreichend sind, eine Umsetzung in [C](/programmiersprachen/c/) jedoch zu weit gehen würde.
+Perl ist eine gute Wahl für Aufgaben, bei denen *Shell Script* und Systemwerkzeuge wie [Awk](../awk/index.md) und [Sed](../sed-teil-1/index.md) nicht ausreichend sind, eine Umsetzung in [C](../c/index.md) jedoch zu weit gehen würde.
 
 Amavis, Bugzilla, cPanel, Movable Type, Request Tracker (RT), SpamAssassin und Webmin sind in Perl geschrieben. Unter anderem setzen Booking.com, DuckDuckGo, IMDb, LiveJournal und Slashdot Perl intensiv in ihren Backends ein.
 
@@ -42,11 +42,11 @@ if (-e "test.sh") { print "file exists\n"; }
 
 Perl setzt keine Grenze für die Größe von Datenstrukturen und die Rekursionstiefe. Native Unterstützung für Arrays und Hashes (Assoziative Arrays) ist vorhanden. Perl ist in verschiedene Programme einbettbar, so kann über das Modul *mod\_perl* ein Perl-Interpreter in den Webserver *Apache Tomcat* eingebettet werden. Für die relationale Datenbank *PostgreSQL* gibt es die Erweiterung *PL/Perl*, um PostgreSQL-Funktionen in Perl zu schreiben.
 
-Die ersten Schritte in der Sprache fallen leicht, insbesonderes wenn man mit den gängigen Werkzeugen der Unix-Welt bereits vertraut ist. Perl ist einfach erweiterbar. Wie auch [Python](/programmiersprachen/python/) und [Ruby](/programmiersprachen/ruby/) unterstützt Perl *Monkeypatching*.
+Die ersten Schritte in der Sprache fallen leicht, insbesonderes wenn man mit den gängigen Werkzeugen der Unix-Welt bereits vertraut ist. Perl ist einfach erweiterbar. Wie auch [Python](../python/index.md) und [Ruby](../ruby/index.md) unterstützt Perl *Monkeypatching*.
 
 ## Cons
 
-Perl hat einige Eigenheiten, die Entwicklern, die von moderneren Sprachen wie [Python](/programmiersprachen/python/) und [Ruby](/programmiersprachen/ruby/) kommen, den Einstieg erschweren. Beispielsweise übernimmt Perl die Besonderheit von *Shell Script*, numerische Werte anders miteinander zu vergleichen wie Zeichenketten:
+Perl hat einige Eigenheiten, die Entwicklern, die von moderneren Sprachen wie [Python](../python/index.md) und [Ruby](../ruby/index.md) kommen, den Einstieg erschweren. Beispielsweise übernimmt Perl die Besonderheit von *Shell Script*, numerische Werte anders miteinander zu vergleichen wie Zeichenketten:
 
 ```perl
 $a="foo";

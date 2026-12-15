@@ -12,7 +12,7 @@ Go ist eine kompilierbare, statisch typisierte und prozedurale Programmiersprach
 
 ## Alleinstellungsmerkmale
 
-Nach eigener Aussage der Entwickler ist Go aus Unzufriedenheit mit den bei *Google* verwendeten Sprachen wie [Java](/programmiersprachen/java/), [C](/programmiersprachen/c/) und [C++](/programmiersprachen/cpp/) entworfen worden. Nicht nur erschienen diese zu komplex, sie adressierten die aktuellen Herausforderungen wie Parallelisierung, Skalierbarkeit und praktikable Speicherverwaltung bei gleichzeitig hoher Geschwindigkeit nicht angemessen genug.
+Nach eigener Aussage der Entwickler ist Go aus Unzufriedenheit mit den bei *Google* verwendeten Sprachen wie [Java](../java/index.md), [C](../c/index.md) und [C++](../cpp/index.md) entworfen worden. Nicht nur erschienen diese zu komplex, sie adressierten die aktuellen Herausforderungen wie Parallelisierung, Skalierbarkeit und praktikable Speicherverwaltung bei gleichzeitig hoher Geschwindigkeit nicht angemessen genug.
 
 Go geht diese Probleme an, indem es auf viele Abstraktionsmöglichkeiten verzichtet, Nebenläufigkeiten tief in der Sprache verankert und eine automatische Speicherbereinigung bietet.
 
@@ -22,7 +22,7 @@ Go ist primär für die Entwicklung systemnaher serverseitiger Software konzipie
 
 ## Pros
 
-Go ist aufgrund der gut lesbaren, minimalistischen Syntax leicht zu erlernen. Da Go im Gegensatz zu Sprachen wie [Ruby](/programmiersprachen/ruby/) bewusst auf Flexibilität verzichtet, ist Go-Code oft auch leicht zu lesen. Neben diesen Eigenschaften tragen auch der eigene Garbage Collector, die statische Typisierung und das Fehlen von Generics dazu bei, dass das Fehlerrisiko in Go geringer ist als in Sprachen wie z.B. [C](/programmiersprachen/c/), [Java](/programmiersprachen/java/) oder [Python](/programmiersprachen/python/).
+Go ist aufgrund der gut lesbaren, minimalistischen Syntax leicht zu erlernen. Da Go im Gegensatz zu Sprachen wie [Ruby](../ruby/index.md) bewusst auf Flexibilität verzichtet, ist Go-Code oft auch leicht zu lesen. Neben diesen Eigenschaften tragen auch der eigene Garbage Collector, die statische Typisierung und das Fehlen von Generics dazu bei, dass das Fehlerrisiko in Go geringer ist als in Sprachen wie z.B. [C](../c/index.md), [Java](../java/index.md) oder [Python](../python/index.md).
 
 Go bietet eine solide Standardbibliothek an und verspricht mit dem *Go 1 compatibility promise* in zukünftigen Versionen möglichst abwärtskompatibel zu bleiben. Mit Google im Rücken und der Popularität bei Google selbst und im Cloud-Umfeld kann man davon ausgehen, dass Go langfristig bestehen bleibt und weiter entwickelt wird.
 
@@ -58,11 +58,11 @@ func main() {
 }
 ```
 
-Ein weiterer interessanter Mechanismus ist das Schlüsselwort `defer`. Es wird einem Befehl vorangestellt und sorgt dafür, dass dieser Befehl ganz am Ende der Funktion aufgerufen wird. Es entspricht damit in etwa dem `finally`-Block in Sprachen wie [Java](/programmiersprachen/java/), [C#](/programmiersprachen/c-sharp/) und [Python](/programmiersprachen/python/), unterscheidet sich aber in der Art und Weise, wie es aufgerufen wird. Eine Go-Funktion kann eine beliebige Anzahl an `defer`-Statements haben, die auf einen Stack gelegt und nach Ablauf des restlichen Codes in umgekehrter Reihenfolge abgearbeitet werden. Versetzt man also drei Print-Statements 1, 2 und 3 mit dem `defer`-Statement, so werden diese am Ende der Funktion in der Reihenfolge 3, 2, 1 ausgegeben. `defer` wird üblicherweise für Aufräumarbeiten wie dem Schließen von Ressourcen verwendet.
+Ein weiterer interessanter Mechanismus ist das Schlüsselwort `defer`. Es wird einem Befehl vorangestellt und sorgt dafür, dass dieser Befehl ganz am Ende der Funktion aufgerufen wird. Es entspricht damit in etwa dem `finally`-Block in Sprachen wie [Java](../java/index.md), [C#](../c-sharp/index.md) und [Python](../python/index.md), unterscheidet sich aber in der Art und Weise, wie es aufgerufen wird. Eine Go-Funktion kann eine beliebige Anzahl an `defer`-Statements haben, die auf einen Stack gelegt und nach Ablauf des restlichen Codes in umgekehrter Reihenfolge abgearbeitet werden. Versetzt man also drei Print-Statements 1, 2 und 3 mit dem `defer`-Statement, so werden diese am Ende der Funktion in der Reihenfolge 3, 2, 1 ausgegeben. `defer` wird üblicherweise für Aufräumarbeiten wie dem Schließen von Ressourcen verwendet.
 
 ## Cons
 
-Go ist eine verhältnismäßig junge Sprache und hat noch kein so großes Ökosystem an Drittanbieterbibliotheken erschaffen, wie andere Sprachen, die in den 1990er Jahren entstanden sind. Damit ist auch die Zukunft der Sprache ungewisser als für andere Sprachen wie [Java](/programmiersprachen/java/) oder [Python](/programmiersprachen/python/). Zwar verspricht Google möglichst abwärtskompatibel zu bleiben, ob das so bleibt und wie die Verbreitung von Go in zehn Jahren aussieht, vermag aber noch niemand abzuschätzen.
+Go ist eine verhältnismäßig junge Sprache und hat noch kein so großes Ökosystem an Drittanbieterbibliotheken erschaffen, wie andere Sprachen, die in den 1990er Jahren entstanden sind. Damit ist auch die Zukunft der Sprache ungewisser als für andere Sprachen wie [Java](../java/index.md) oder [Python](../python/index.md). Zwar verspricht Google möglichst abwärtskompatibel zu bleiben, ob das so bleibt und wie die Verbreitung von Go in zehn Jahren aussieht, vermag aber noch niemand abzuschätzen.
 
 Go hat eine Reihe bewusst geschaffener Eigenschaften, für die sich ein Entwickler entweder begeistern oder ihnen gegenüber komplett abweisend aufstellen kann. Meine persönliche Meinung ist daher im höchsten Maße subjektiv und in jedem Fall lohnt es sich genau hinzuschauen, was man mit der Sprache machen möchte, um zu entscheiden, ob sie für diese Zwecke geeignet ist oder eher nicht.
 

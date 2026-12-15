@@ -159,7 +159,7 @@ dig pflugradts.de MX
 
 **TXT-Records prüfen**
 
-Hiermit lassen sich zum Beispiel SPF- und DKIM-Einträge oder [ACME-Challenges](/werkzeuge/lets-encrypt/) abfragen.
+Hiermit lassen sich zum Beispiel SPF- und DKIM-Einträge oder [ACME-Challenges](../lets-encrypt/index.md) abfragen.
 
 ```bash
 dig pflugradts.de TXT

@@ -12,7 +12,7 @@ Fortran ist eine kompilierte, statisch typisierte, prozedurale Programmiersprach
 
 ## Alleinstellungsmerkmale
 
-Fortran könnte man als die Mutter aller modernen Programmiersprachen bezeichnen. Es gilt als Vorläufer der ALGOL-Sprachfamilie, aus welcher wiederum Sprachen wie [C](/programmiersprachen/c/), *Smalltalk*, [Ada](/programmiersprachen/ada/), [Pascal](/programmiersprachen/pascal/) und *COBOL* hervorgingen. Im Gegensatz zu den ALGOL-Sprachen ist Fortran aber auch heute noch im Einsatz. Fortran ist eine der wichtigsten Sprachen für numerische Simulationen und häufig die erste Wahl auf Supercomputern.
+Fortran könnte man als die Mutter aller modernen Programmiersprachen bezeichnen. Es gilt als Vorläufer der ALGOL-Sprachfamilie, aus welcher wiederum Sprachen wie [C](../c/index.md), *Smalltalk*, [Ada](../ada/index.md), [Pascal](../pascal/index.md) und *COBOL* hervorgingen. Im Gegensatz zu den ALGOL-Sprachen ist Fortran aber auch heute noch im Einsatz. Fortran ist eine der wichtigsten Sprachen für numerische Simulationen und häufig die erste Wahl auf Supercomputern.
 
 ## Einsatzbereiche
 
@@ -22,7 +22,7 @@ Fortran wird intensiv im wissenschaftlichen Bereich eingesetzt, etwa zur Klimamo
 
 Fortran ist eine der schnellsten Sprachen für aufwändige numerische Berechnungen. Die Sprache ist im Vergleich mit anderen systemnahen Sprachen leicht zu lernen und bietet native Unterstützung für diverse mathematische Operationen. Fortran unterstützt komplexe Zahlen und Matrizen und ermöglicht einen einfachen Umgang mit mehrdimensionalen Arrays. Die meisten Fortran-Compiler beherrschen automatische Vektorisierung, zur Erklärung ist ein Dokument zum Fortran Intel Compiler am Ende des Beitrags verlinkt. Moderne Fortran-Compiler unterstützen auch parallele Verarbeitung.
 
-Fortran bietet bereits viele mathematische Operationen von Haus aus an – siehe dazu die Verlinkung der eingebauten Funktionen im GFortran-Compiler am Ende des Beitrags – das über die Jahrzehnte gewachsene Ökosystem an Bibliotheken für den wissenschaftlichen Bereich ist aber nochmal ungleich größer. Fortran ist mit [C](/programmiersprachen/c/)-Code interoperabel, so dass es viele Bindings für bereits in [C](/programmiersprachen/c/) geschrieben Bibliotheken gibt, etwa für SQLite3.
+Fortran bietet bereits viele mathematische Operationen von Haus aus an – siehe dazu die Verlinkung der eingebauten Funktionen im GFortran-Compiler am Ende des Beitrags – das über die Jahrzehnte gewachsene Ökosystem an Bibliotheken für den wissenschaftlichen Bereich ist aber nochmal ungleich größer. Fortran ist mit [C](../c/index.md)-Code interoperabel, so dass es viele Bindings für bereits in [C](../c/index.md) geschrieben Bibliotheken gibt, etwa für SQLite3.
 
 Fortran bietet keine automatische Speicherbereinigung, versucht dem Entwickler aber viel Arbeit abzunehmen. Beispielsweise werden lokal in Prozeduren deklarierte und manuelle allokierte Strukuren beim Verlassen der Prozedur automatisch deallokiert.
 
@@ -30,7 +30,7 @@ Fortran bietet keine automatische Speicherbereinigung, versucht dem Entwickler a
 
 Fortran ist eine sehr geschwätzige Sprache. In meinem Programm virtuallet, auf das ich auch am Ende des Beitrages verweise, liegt Fortran in meinem nicht-repräsentativen Vergleich mit 14 anderen Sprachen bei der Anzahl der Zeilen und Zeichen jeweils auf dem letzten Platz.
 
-Wie auch in [Pascal](/programmiersprachen/pascal/) wird in Fortran zwischen Deklaration und Ausführung unterteilt, so dass alle Variablen innerhalb einer Prozedur oberhalb des eigentlichen Codes deklariert werden müssen. Fortran unterscheidet ebenfalls zwischen Funktionen, die immer einen Rückgabewert haben, und Subroutinen, die keinen Rückgabewert haben. Einer Subroutine wird beim Aufruf das Schlüsselwort `call` vorangestellt, während eine Funktion nur im Kontext einer Zuweisung verwendet werden kann:
+Wie auch in [Pascal](../pascal/index.md) wird in Fortran zwischen Deklaration und Ausführung unterteilt, so dass alle Variablen innerhalb einer Prozedur oberhalb des eigentlichen Codes deklariert werden müssen. Fortran unterscheidet ebenfalls zwischen Funktionen, die immer einen Rückgabewert haben, und Subroutinen, die keinen Rückgabewert haben. Einer Subroutine wird beim Aufruf das Schlüsselwort `call` vorangestellt, während eine Funktion nur im Kontext einer Zuweisung verwendet werden kann:
 
 ```text
 ! Dies ist ein Kommentar.
@@ -62,7 +62,7 @@ Fortran verwendet als *Member Access Operator* nicht den in vielen Sprachen übl
 
 > In FORTRAN god is REAL, unless declared INTEGER.
 
-Die Verwendung moderner dynamischer Datenstrukturen wie Listen unbekannter Größe stellt in Fortran eine Herausforderung dar. Während z.B. ein [Java](/programmiersprachen/java/)-Entwickler einfach auf eine Implementierung von `java.util.List` zurückgreift und sich um die Speicherverwaltung gar keine Gedanken machen muss, sich ein [C++](/programmiersprachen/cpp/)-Entwickler für einen Vector zwar auf eine Größe festlegen muss, diese aber mit einem Aufruf von `resize()` jederzeit ändern kann, so muss ein Fortran-Entwickler für diesen Anwendungsfall mit zwei Arrays arbeiten und die Inhalte hin- und herschieben, damit das eine Array deallokiert und mit einer neuen Größe reallokiert werden kann. Der folgende Codeausschnitt zeigt, wie ich dies gehandhabt habe:
+Die Verwendung moderner dynamischer Datenstrukturen wie Listen unbekannter Größe stellt in Fortran eine Herausforderung dar. Während z.B. ein [Java](../java/index.md)-Entwickler einfach auf eine Implementierung von `java.util.List` zurückgreift und sich um die Speicherverwaltung gar keine Gedanken machen muss, sich ein [C++](../cpp/index.md)-Entwickler für einen Vector zwar auf eine Größe festlegen muss, diese aber mit einem Aufruf von `resize()` jederzeit ändern kann, so muss ein Fortran-Entwickler für diesen Anwendungsfall mit zwei Arrays arbeiten und die Inhalte hin- und herschieben, damit das eine Array deallokiert und mit einer neuen Größe reallokiert werden kann. Der folgende Codeausschnitt zeigt, wie ich dies gehandhabt habe:
 
 ```text
 ! Ausschnitt der Deklaration

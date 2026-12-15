@@ -16,7 +16,7 @@ Das Besondere an Let’s Encrypt und warum ich dieses als Werkzeug in meinem Blo
 
 Zertifikate von Let’s Encrypt sind 90 Tage gültig und können über die Clientsoftware *Certbot* vollautomatisiert erneuert werden.
 
-Seit 2018 unterstützt Let’s Encrypt Wildcard-Zertifikate. Ein Wildcard-Zertifikat für den Eintrag `*.pflugradts.de` gilt z.B. nicht nur für die Hauptseite [https://pflugradts.de](https://pflugradts.de), sondern auch für sämtliche Subdomänen wie [https://christians-blog.pflugradts.de](/).
+Seit 2018 unterstützt Let’s Encrypt Wildcard-Zertifikate. Ein Wildcard-Zertifikat für den Eintrag `*.pflugradts.de` gilt z.B. nicht nur für die Hauptseite [https://pflugradts.de](https://pflugradts.de), sondern auch für sämtliche Subdomänen wie [https://christians-blog.pflugradts.de](../README.md).
 
 Let’s Encrypt bietet keine Organization-Validation- oder Extended-Validation-Zertifikate. Große Organisationen werden also eher auf eine kostenpflichtige Alternative setzen.
 
@@ -32,9 +32,9 @@ ACME ist in RFC 8555 spezifiziert.
 
 Der Zertifikatsaustellungsprozess basiert auf einer Client- und einer Serverkompontente. Beide sind Open Source, auf GitHub gehostet und am Ende des Beitrags verlinkt.
 
-Der Server trägt den Namen Boulder und ist in [Go](/programmiersprachen/go/) geschrieben. Boulder ist eine Implementierung einer ACME-basierten CA und ist daher nicht strikt mit Let’s Encrypt verknüpft, sondern kann von beliebigen Zertifizierungsstellen eingesetzt werden, die Zertifikate über ACME ausstellen möchten.
+Der Server trägt den Namen Boulder und ist in [Go](../go/index.md) geschrieben. Boulder ist eine Implementierung einer ACME-basierten CA und ist daher nicht strikt mit Let’s Encrypt verknüpft, sondern kann von beliebigen Zertifizierungsstellen eingesetzt werden, die Zertifikate über ACME ausstellen möchten.
 
-Der Client trägt den Namen Certbot und ist in den gängigen Repositories wie z.B. dem von Ubuntu enthalten. Der Certbot ist ein in [Python](/programmiersprachen/python/) geschriebenes Kommandozeilenwerkzeug, mit dem sich Zertifikate anfordern lassen. Über einen einzigen Aufruf kann er sämtliche lokal vorhandene Zertifikate aktualisieren. Für das Challenge-Response-Verfahren über HTTP kann der Certbot sowohl einen vorhandenen Apache oder Nginx verwenden, oder einen eigenen Webserver temporär hochfahren, wenn Port 80 nicht belegt ist. Der Client spricht standardmäßig mit Let’s Encrypt, kann per Parameter aber auch andere ACME-Server ansteuern.
+Der Client trägt den Namen Certbot und ist in den gängigen Repositories wie z.B. dem von Ubuntu enthalten. Der Certbot ist ein in [Python](../python/index.md) geschriebenes Kommandozeilenwerkzeug, mit dem sich Zertifikate anfordern lassen. Über einen einzigen Aufruf kann er sämtliche lokal vorhandene Zertifikate aktualisieren. Für das Challenge-Response-Verfahren über HTTP kann der Certbot sowohl einen vorhandenen Apache oder Nginx verwenden, oder einen eigenen Webserver temporär hochfahren, wenn Port 80 nicht belegt ist. Der Client spricht standardmäßig mit Let’s Encrypt, kann per Parameter aber auch andere ACME-Server ansteuern.
 
 ## Ein neues Zertifikat mit dem Certbot einrichten
 
@@ -131,7 +131,7 @@ Ich persönlich habe bei mir einen Cronjob hinterlegt, der die Zertifikate einma
 
 ## Ein Wildcard-Zertifikat anlegen
 
-Der Certbot bietet mit dem Parameter `--manual-auth-hook` die Möglichkeit zur Erweiterung. Da für Wildcard-Zertifikate eine DNS-Challenge fällig ist und dabei ein DNS-Eintrag eingerichtet werden muss, lässt sich dieser Vorgang mit dem Certbot allein nicht vollständig automatisieren. Für mich als Kunden von Strato bietet sich dafür der Strato-Certbot an, der auf GitHub verfügbar und am Ende des Beitrags verlinkt ist. Der Strato-Certbot ist ein einfaches [Python](/programmiersprachen/python/)-Skript, das über den oben genannten Parameter in den Authentifizierungsprozess eingebunden werden kann und über die Strato-API den erforderlichen DNS-Eintrag anlegt. Für jeden Domänen-Provider, der eine Programmierschnittstelle für die Domänenverwaltung anbietet, lässt sich der Vorgang damit komplett automatisieren.
+Der Certbot bietet mit dem Parameter `--manual-auth-hook` die Möglichkeit zur Erweiterung. Da für Wildcard-Zertifikate eine DNS-Challenge fällig ist und dabei ein DNS-Eintrag eingerichtet werden muss, lässt sich dieser Vorgang mit dem Certbot allein nicht vollständig automatisieren. Für mich als Kunden von Strato bietet sich dafür der Strato-Certbot an, der auf GitHub verfügbar und am Ende des Beitrags verlinkt ist. Der Strato-Certbot ist ein einfaches [Python](../python/index.md)-Skript, das über den oben genannten Parameter in den Authentifizierungsprozess eingebunden werden kann und über die Strato-API den erforderlichen DNS-Eintrag anlegt. Für jeden Domänen-Provider, der eine Programmierschnittstelle für die Domänenverwaltung anbietet, lässt sich der Vorgang damit komplett automatisieren.
 
 ## Staging-Umgebung zum Experimentieren
 

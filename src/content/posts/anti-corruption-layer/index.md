@@ -12,13 +12,13 @@ Der Anti-Corruption Layer (ACL) ist ein Muster (*Pattern*) aus dem *Strategic De
 
 ## Ursprung
 
-Im Domain-driven Design ist der ACL eine Schicht zwischen zwei oder mehr [Bounded Contexts](/architektur/domain-driven-design-bounded-context/), also Domänen, und ermöglicht die Kommunikation zwischen diesen. Verschiedene [Bounded Contexts](/architektur/domain-driven-design-bounded-context/) können von verschiedenen Teams oder Gewerken verantwortet werden. Das führt dazu, dass ein Team oftmals ein unvollständiges Verständnis davon und wenig Kontrolle darüber hat, was in einem anderen [Bounded Context](/architektur/domain-driven-design-bounded-context/) passiert. Ein ACL trennt also verschiedene Domänen voneinander.
+Im Domain-driven Design ist der ACL eine Schicht zwischen zwei oder mehr [Bounded Contexts](../domain-driven-design-bounded-context/index.md), also Domänen, und ermöglicht die Kommunikation zwischen diesen. Verschiedene [Bounded Contexts](../domain-driven-design-bounded-context/index.md) können von verschiedenen Teams oder Gewerken verantwortet werden. Das führt dazu, dass ein Team oftmals ein unvollständiges Verständnis davon und wenig Kontrolle darüber hat, was in einem anderen [Bounded Context](../domain-driven-design-bounded-context/index.md) passiert. Ein ACL trennt also verschiedene Domänen voneinander.
 
-Der ACL soll verhindern, dass die Einführung fremder Konzepte aus einem anderen [Bounded Context](/architektur/domain-driven-design-bounded-context/) die eigene Domäne „verschmutzt“. Er wendet damit Schaden ab und ist eine Stütze der Modularisierung.
+Der ACL soll verhindern, dass die Einführung fremder Konzepte aus einem anderen [Bounded Context](../domain-driven-design-bounded-context/index.md) die eigene Domäne „verschmutzt“. Er wendet damit Schaden ab und ist eine Stütze der Modularisierung.
 
 EIn ACL ist fachlich begründet und geht daher über ein einfaches Entwurfsmuster hinaus. Programmier-Entwurfsmuster können auf rein technischer Ebene mit einer überschaubaren Anzahl an Code-Zeilen veranschaulicht werden. Die Sinnhaftigkeit eines ACL beurteilen zu können, bedeutet die fachliche Expertise zu besitzen und einen Blick auf das große Ganze zu haben. Daher ist es auch schwer, ein gutes Beispiel für einen ACL als Code herunterzuschreiben.
 
-Als der Begriff geprägt worden war, wurde ein ACL als eine Komposition verschiedener Entwurfsmuster beschrieben. Ein ACL ist eine Kombination aus Fassaden, Adaptern, Kommunikations- und Transportmechanismen. An anderer Stelle wird erwähnt, dass ein ACL üblicherweise als eine Menge an Services, manchmal aber auch als [Entity](/architektur/domain-driven-design-entity-aggregate-und-domain-service/) implementiert wird.
+Als der Begriff geprägt worden war, wurde ein ACL als eine Komposition verschiedener Entwurfsmuster beschrieben. Ein ACL ist eine Kombination aus Fassaden, Adaptern, Kommunikations- und Transportmechanismen. An anderer Stelle wird erwähnt, dass ein ACL üblicherweise als eine Menge an Services, manchmal aber auch als [Entity](../domain-driven-design-entity-aggregate-und-domain-service/index.md) implementiert wird.
 
 ## Verwendung über DDD hinaus
 

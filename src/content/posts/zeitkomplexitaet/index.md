@@ -146,7 +146,7 @@ def guess_num():
     return guess, steps
 ```
 
-Die Funktion `guess_num()` errät in diesem Beispiel die Zahl `actual_num` und erhält dafür über die Funktion `compare(num)` Hinweise, ob die geratene Zahl kleiner, größer oder gleich der gesuchten ist. Im definierten Bereich von 0 bis 1000 kann die Anzahl der Schritte stark variieren. Legt man den Code oben in einer Datei `guess.py` ab, so kann man mit der [Python](/programmiersprachen/python/)-REPL `actual_num` verändern und beobachten, wie sich dies auf die Anzahl der Iterationen auswirkt:
+Die Funktion `guess_num()` errät in diesem Beispiel die Zahl `actual_num` und erhält dafür über die Funktion `compare(num)` Hinweise, ob die geratene Zahl kleiner, größer oder gleich der gesuchten ist. Im definierten Bereich von 0 bis 1000 kann die Anzahl der Schritte stark variieren. Legt man den Code oben in einer Datei `guess.py` ab, so kann man mit der [Python](../python/index.md)-REPL `actual_num` verändern und beobachten, wie sich dies auf die Anzahl der Iterationen auswirkt:
 
 ```python
 $ python -i guess.py
@@ -251,7 +251,7 @@ a = a - b
 
 Mein GitHub-Projekt **time-complexity-of-sorting-algorithms** demonstriert das Zeitverhalten verschiedener Sortieralgorithmen für zufällige numerische Daten. Das Projekt lässt sich leicht anpassen und lädt zum Experimentieren ein. Per Voreinstellung werden alle Algorithmen auf ein unsortiertes Array mit 32 Zufallszahlen angewandt. Bis zu einem definierten Schwellwert von in der Voreinstellung 100 Millisekunden verdoppelt sich diese Zahl und das tatsächliche Laufzeitwachstum wird protokolliert. Daneben gibt es auch die Möglichkeit, die Performance der Algorithmen gegen statische Daten direkt mit einander zu vergleichen.
 
-Im Projekt befinden sich Implementierungen hier erwähnter Algorithmen wie *Bubble Sort*, *Heap Sort*, *Merge Sort* und *Strand Sort* in [Python](/programmiersprachen/python/).
+Im Projekt befinden sich Implementierungen hier erwähnter Algorithmen wie *Bubble Sort*, *Heap Sort*, *Merge Sort* und *Strand Sort* in [Python](../python/index.md).
 
 Ich beabsichtige, in Zukunft weitere Algorithmen sowie Eingabedaten hinzuzufügen (z.B. teilweise vorsortierte Daten). Der Code ist jedoch so überschaubar, dass er von jedem mit rudimentären Programmierkenntnissen ohne großen Aufwand erweiterbar sein sollte.
 

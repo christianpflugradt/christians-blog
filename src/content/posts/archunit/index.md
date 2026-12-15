@@ -8,7 +8,7 @@ description: "ArchUnit ist eine Bibliothek für Java-Anwendungen, die Tests der 
 image: "./Untitled-design14.jpg"
 ---
 
-ArchUnit ist eine Bibliothek für [Java](/programmiersprachen/java/)-Anwendungen, die Tests der Java-Anwendungsarchitektur ermöglicht. ArchUnit realisiert dies durch Bytecode-Analyse. ArchUnit-Assertions werden über eine Fluent API geschrieben.
+ArchUnit ist eine Bibliothek für [Java](../java/index.md)-Anwendungen, die Tests der Java-Anwendungsarchitektur ermöglicht. ArchUnit realisiert dies durch Bytecode-Analyse. ArchUnit-Assertions werden über eine Fluent API geschrieben.
 
 ## Beziehungen zwischen Klassen
 
@@ -51,7 +51,7 @@ Darauf aufsetzend lassen sich dann die erlaubten Beziehungen zwischen den Packag
     .whereLayer("Database").mayOnlyBeAccessedByLayers("Service")
 ```
 
-Daneben gibt es den Ansatz der `onionArchitecture`, auch bekannt als [hexagonale Architektur](/architektur/hexagonale-architektur/) oder als Entwurfsmuster *Ports and Adapters*. Der Gedanke hierbei ist es, dass eine Anwendung im Kern eine fachliche Domäne hat. Diese ist von einer Applikationsschicht umschlossen. An diese Schicht wiederum docken verschiedene Ports (eingehende Schnittstelle) und Adapters (ausgehende Schnittstelle) an. OnionArchitecture verwendet intern eine LayeredArchitecture. Anstelle einer Vielzahl an Layern werden hier Domain Models, Domain Services, Application Services und Adapters deklariert. Die erlaubten Beziehungen zwischen den verschiedenen Layern werden bereits durch den hexagonalen Ansatz vorgegeben und müssen hier nicht explizit spezifiert werden. Es wird z.B. implizit verifiziert, dass ein Adapter A nicht auf einen anderen Adapter B zugreift.
+Daneben gibt es den Ansatz der `onionArchitecture`, auch bekannt als [hexagonale Architektur](../hexagonale-architektur/index.md) oder als Entwurfsmuster *Ports and Adapters*. Der Gedanke hierbei ist es, dass eine Anwendung im Kern eine fachliche Domäne hat. Diese ist von einer Applikationsschicht umschlossen. An diese Schicht wiederum docken verschiedene Ports (eingehende Schnittstelle) und Adapters (ausgehende Schnittstelle) an. OnionArchitecture verwendet intern eine LayeredArchitecture. Anstelle einer Vielzahl an Layern werden hier Domain Models, Domain Services, Application Services und Adapters deklariert. Die erlaubten Beziehungen zwischen den verschiedenen Layern werden bereits durch den hexagonalen Ansatz vorgegeben und müssen hier nicht explizit spezifiert werden. Es wird z.B. implizit verifiziert, dass ein Adapter A nicht auf einen anderen Adapter B zugreift.
 
 ```java
 onionArchitecture()
@@ -76,7 +76,7 @@ Um ein eigenes Predicate oder eine Condition zu schreiben, wird eine generisch t
 -   ArchUnit kann verifizieren, dass bestimmte Methoden wie `parallelStream` aus der Java Streaming API in bestimmten Packages oder grundsätzlich nicht verwendet werden dürfen.
 -   ArchUnit kann verifizieren, dass alle REST-Endpunkte durch bestimmte Annotationen abgesichert sind, damit kein unauthorisierter Zugriff erfolgen kann.
 -   ArchUnit kann verifizieren, dass eine Mandantentrennung in einem Multimandantensystem bei jedem Datenbankzugriff eingehalten wird.
--   ArchUnit kann verifizieren, dass alle Klassen innerhalb einer Domäne eindeutig als z.B. [AggregateRoot, Domain Entity](/architektur/domain-driven-design-entity-aggregate-und-domain-service/), [Domain Event](/architektur/domain-driven-design-domain-event/), [Value Object](/architektur/domain-driven-design-value-object/) oder [Repository](/architektur/domain-driven-design-factory-und-repository/) deklariert sind.
+-   ArchUnit kann verifizieren, dass alle Klassen innerhalb einer Domäne eindeutig als z.B. [AggregateRoot, Domain Entity](../domain-driven-design-entity-aggregate-und-domain-service/index.md), [Domain Event](../domain-driven-design-domain-event/index.md), [Value Object](../domain-driven-design-value-object/index.md) oder [Repository](../domain-driven-design-factory-und-repository/index.md) deklariert sind.
 -   ArchUnit kann verifizieren, dass alle Klassen in einem bestimmten Package einen dazugehörigen UnitTest haben, oder es etwa zu allen Repositories einen entsprechenden IntegrationTest gibt.
 
 - [Webseite von ArchUnit](https://www.archunit.org/)

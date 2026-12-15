@@ -11,9 +11,9 @@ image: "./Untitled-design9.jpg"
 *In dieser Mini-Serie schaue ich mir die Building Blocks im Domain-driven Design (DDD) an. Diese Bausteine gehören zum Tactical Design des DDD. Abgrenzend gibt es das Strategic Design, welches sich mit den High-Level-Aspekten der Domäne als Ganzes befasst, wie der Ubiquituos Language, Bounded Contexts und Context Maps. Strategic Design ist der Hands-On-Part im DDD und die Building Blocks stellen konkrete Möglichkeiten dar, um DDD in Code zu gießen.*
 
 -   Domain-driven Design: Value Object
--   [Domain-driven Design: Entity, Aggregate und Domain Service](/architektur/domain-driven-design-entity-aggregate-und-domain-service/)
--   [Domain-driven Design: Factory und Repository](/architektur/domain-driven-design-factory-und-repository/)
--   [Domain-driven Design: Domain Event](/architektur/domain-driven-design-domain-event/)
+-   [Domain-driven Design: Entity, Aggregate und Domain Service](../domain-driven-design-entity-aggregate-und-domain-service/index.md)
+-   [Domain-driven Design: Factory und Repository](../domain-driven-design-factory-und-repository/index.md)
+-   [Domain-driven Design: Domain Event](../domain-driven-design-domain-event/index.md)
 
 Dieser erste Teil der Serie befasst sich mit dem *Value Object*.
 
@@ -25,13 +25,13 @@ Ein Value Object sollte in der Regel unveränderlich (*immutable*) sein. Das bri
 
 ## Weitere Vorteile der Unveränderlichkeit
 
-Durch die Unveränderlichkeit sind Value Objects thread-safe und können z.B. bedenkenlos in [Java](/programmiersprachen/java/) in parallellen Streams verwendet werden. Darüber hinaus können sie in auf unveränderliche Objekte zugeschnittenen Design Patterns wie dem *Flyweight Pattern* verwendet werden. Da ein Value Object keine Identität hat, hat es auch keine Lebensspanne und kann jederzeit neu erstellt werden.
+Durch die Unveränderlichkeit sind Value Objects thread-safe und können z.B. bedenkenlos in [Java](../java/index.md) in parallellen Streams verwendet werden. Darüber hinaus können sie in auf unveränderliche Objekte zugeschnittenen Design Patterns wie dem *Flyweight Pattern* verwendet werden. Da ein Value Object keine Identität hat, hat es auch keine Lebensspanne und kann jederzeit neu erstellt werden.
 
 ## Umsetzung der Unveränderlichkeit
 
-Unveränderlichkeit kann in [Java](/programmiersprachen/java/) zum größten Teil durch den Modifier *final* für alle Felder des Value Objects gewährleistet werden. Das reicht allerdings nicht aus, wenn das jeweilige Feld selbst wiederum veränderlich (*mutable*) ist. Bei einer Liste kann z.B. im Getter `Collections.unmodifiableList()` verwendet werden, um sich gegen schreibenden Zugriff von außen zu schützen. Ein Array oder ein Date kann im Getter geklont werden (`clone()`-Methode).
+Unveränderlichkeit kann in [Java](../java/index.md) zum größten Teil durch den Modifier *final* für alle Felder des Value Objects gewährleistet werden. Das reicht allerdings nicht aus, wenn das jeweilige Feld selbst wiederum veränderlich (*mutable*) ist. Bei einer Liste kann z.B. im Getter `Collections.unmodifiableList()` verwendet werden, um sich gegen schreibenden Zugriff von außen zu schützen. Ein Array oder ein Date kann im Getter geklont werden (`clone()`-Methode).
 
-Rechenoperationen sollten immer ein neues Objekt zurückgeben. Das bietet auch gleichzeitig den Vorteil eines *Fluent Interfaces*, so dass beliebig viele Operationen aneinandergereiht werden können. Ein gutes Beispiel dafür ist die [Java](/programmiersprachen/java/)-Klasse `BigDecimal`:
+Rechenoperationen sollten immer ein neues Objekt zurückgeben. Das bietet auch gleichzeitig den Vorteil eines *Fluent Interfaces*, so dass beliebig viele Operationen aneinandergereiht werden können. Ein gutes Beispiel dafür ist die [Java](../java/index.md)-Klasse `BigDecimal`:
 
 ```java
 BigDecimal result = BigDecimal.TEN
@@ -46,7 +46,7 @@ Da ein Value Object sich über seinen *State* differenziert, ist es in Java eine
 
 ## Selbstvalidierung
 
-Sofern keine gewichtigen Gründe dagegensprechen, sollte ein Value Object immer valide sein. Indem das Value Object sich bei der Erstellung selbst validiert, kann gewährleistet werden, dass die Validierung an keiner Stelle umgangen werden kann. Da es grundsätzlich keine gute Praxis ist, Geschäftslogik im Konstruktor unterzubringen und diesen mit einer Exception zu verlassen, bietet es sich bei einem [Java](/programmiersprachen/java/)-basierten Value Object an, statische Factory-Methoden zu verwenden:
+Sofern keine gewichtigen Gründe dagegensprechen, sollte ein Value Object immer valide sein. Indem das Value Object sich bei der Erstellung selbst validiert, kann gewährleistet werden, dass die Validierung an keiner Stelle umgangen werden kann. Da es grundsätzlich keine gute Praxis ist, Geschäftslogik im Konstruktor unterzubringen und diesen mit einer Exception zu verlassen, bietet es sich bei einem [Java](../java/index.md)-basierten Value Object an, statische Factory-Methoden zu verwenden:
 
 ```java
 EmailAddress.of("noreply@pflugradts.de");
@@ -54,7 +54,7 @@ EmailAddress.of("noreply@pflugradts.de");
 
 Die statische Methode `of()` übernimmt hierbei die Validierung des Strings *noreply@pflugradts.de* und kann eine `IllegalArgumentException` werfen, wenn es sich nicht um eine gültige Adresse handelt, bevor eine Instanz von Email über einen privaten Konstruktor erzeugt und zurückgegeben wird.
 
-Die Validierung sollte sich auf die Möglichkeiten des Value Objects selbst beschränken. Eine Email-Adresse kann etwa über einen regulären Ausdruck validiert werden. Es sollten keine Abhängigkeiten zu anderen Klassen oder Ressourcen vorhanden sein, um etwa zu prüfen, ob die Email-Adresse bereits von einem anderen Kunden verwendet wird. Eine solche Validierung läge eher in der Zuständigkeit eines [Domain Services](/architektur/domain-driven-design-entity-aggregate-und-domain-service/).
+Die Validierung sollte sich auf die Möglichkeiten des Value Objects selbst beschränken. Eine Email-Adresse kann etwa über einen regulären Ausdruck validiert werden. Es sollten keine Abhängigkeiten zu anderen Klassen oder Ressourcen vorhanden sein, um etwa zu prüfen, ob die Email-Adresse bereits von einem anderen Kunden verwendet wird. Eine solche Validierung läge eher in der Zuständigkeit eines [Domain Services](../domain-driven-design-entity-aggregate-und-domain-service/index.md).
 
 Weitere Beispiele für Selbstvalidierung von Value Objects sind:
 

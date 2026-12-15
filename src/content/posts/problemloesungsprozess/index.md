@@ -32,7 +32,7 @@ Was muss geschehen, damit das Problem nicht mehr existiert? Hier geht es darum, 
 
 ## Dritter Schritt: Lösungsideen generieren
 
-Nachdem die Wurzel des Problems bekannt ist, man sich darüber einig ist, was genau das Problem ist und welcher SOLL-Zustand erreicht werden soll, kann man anfangen Lösungsideen zu generieren. Hierbei können etablierte Methodiken zur Ideengenerierung wie das Brainstorming oder das [Brainwriting](/methodiken/brainwriting/) angewandt werden.
+Nachdem die Wurzel des Problems bekannt ist, man sich darüber einig ist, was genau das Problem ist und welcher SOLL-Zustand erreicht werden soll, kann man anfangen Lösungsideen zu generieren. Hierbei können etablierte Methodiken zur Ideengenerierung wie das Brainstorming oder das [Brainwriting](../brainwriting/index.md) angewandt werden.
 
 ## Vierter Schritt: Lösungsvorschlag erarbeiten
 

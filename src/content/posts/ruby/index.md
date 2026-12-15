@@ -8,11 +8,11 @@ description: "Ruby ist eine plattformunabhängige, interpretierte, dynamisch typ
 image: "./Untitled-design24.jpg"
 ---
 
-Ruby ist eine plattformunabhängige, interpretierte, dynamisch typisierte, inhärent objektorientierte Programmiersprache, die auch prozedural, funktional und aspektorientiert eingesetzt werden kann. Ruby ist Anfang der 1990er Jahre vom Japaner *Yukihiro „Matz“ Matsumoto* entwickelt worden. Der Name Ruby ist eine Anspielung auf die Sprache [Perl](/programmiersprachen/perl/).
+Ruby ist eine plattformunabhängige, interpretierte, dynamisch typisierte, inhärent objektorientierte Programmiersprache, die auch prozedural, funktional und aspektorientiert eingesetzt werden kann. Ruby ist Anfang der 1990er Jahre vom Japaner *Yukihiro „Matz“ Matsumoto* entwickelt worden. Der Name Ruby ist eine Anspielung auf die Sprache [Perl](../perl/index.md).
 
 ## Alleinstellungsmerkmale
 
-Mit Ruby wollte Matsumoto eine Sprache schaffen, die eine gute Balance aus imperativer und funktionaler Programmierung schafft und dabei die besten Features seiner Lieblingssprachen [Perl](/programmiersprachen/perl/), *Smalltalk*, *Eiffel*, [Ada](/programmiersprachen/ada/) und [Lisp](/programmiersprachen/common-lisp/) mit einfließen lässt. Ein zentrales Ziel von Ruby laut Matsumoto ist es dem Programmierer Freude zu bereiten.
+Mit Ruby wollte Matsumoto eine Sprache schaffen, die eine gute Balance aus imperativer und funktionaler Programmierung schafft und dabei die besten Features seiner Lieblingssprachen [Perl](../perl/index.md), *Smalltalk*, *Eiffel*, [Ada](../ada/index.md) und [Lisp](../common-lisp/index.md) mit einfließen lässt. Ein zentrales Ziel von Ruby laut Matsumoto ist es dem Programmierer Freude zu bereiten.
 
 > For me, the purpose of life is, at least partly, to have joy. Programmers often feel joy when they can concentrate on the creative side of programming, so Ruby is designed to make programmers happy.
 >
@@ -112,7 +112,7 @@ Ruby kann durch Monkeypatching und Metaprogrammierung, sowie den vielfältigen M
 
 Unveränderlichkeit (*Immutability*) ist eine wichtige Eigenschaft, wenn es darum geht Code robuster und vor allem threadsicher zu gestalten. Ruby bietet hier zwar mehrere Möglichkeiten, z.B. die Methode freeze, nach deren Aufruf eine Variable nicht mehr geändert werden kann, jedoch ist dies umständlicher als in anderen Sprachen, die eine Variable oftmals durch die Ergänzung eines Schlüsselworts als Konstante markieren können.
 
-Auch wenn Ruby-Entwickler meinem persönlichen Eindruck nach sehr für die Sprache schwärmen, hat Ruby in letzter Zeit an Popularität verloren, was aus meiner Sicht vor allem an der starken Konkurrenz liegt. Sprachen wie [Python](/programmiersprachen/python/), [PHP](/programmiersprachen/php/) und [Perl](/programmiersprachen/perl/), mit denen Ruby gerne verglichen wird, sind nämlich ebenso breit vertreten. Da hat es eine Sprache wie [Java](/programmiersprachen/java/) leichter, die sich durch ihre Eigenschaften besser von anderen Sprachen differnzieren kann.
+Auch wenn Ruby-Entwickler meinem persönlichen Eindruck nach sehr für die Sprache schwärmen, hat Ruby in letzter Zeit an Popularität verloren, was aus meiner Sicht vor allem an der starken Konkurrenz liegt. Sprachen wie [Python](../python/index.md), [PHP](../php/index.md) und [Perl](../perl/index.md), mit denen Ruby gerne verglichen wird, sind nämlich ebenso breit vertreten. Da hat es eine Sprache wie [Java](../java/index.md) leichter, die sich durch ihre Eigenschaften besser von anderen Sprachen differnzieren kann.
 
 ## Datenblatt
 

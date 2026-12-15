@@ -10,11 +10,11 @@ image: "./Untitled-design8.jpg"
 
 *Die SOLID-Prinzipien zielen darauf ab, objektorientierte Software langfristig wartbarer zu machen. In meinem Blog widme ich jedem der fünf Prinzipien einen eigenen Beitrag.*
 
--   [**S**ingle Responsibility Principle](/entwicklung/single-responsibility-principle/)
+-   [**S**ingle Responsibility Principle](../single-responsibility-principle/index.md)
 -   **O**pen-Closed Principle
--   [**L**iskov-Substitution Principle](/entwicklung/liskov-substitution-principle/)
--   [**I**nterface Segregation Principle](/entwicklung/interface-segregation-principle/)
--   [**D**ependency Inversion Principle](/entwicklung/dependency-inversion-principle/)
+-   [**L**iskov-Substitution Principle](../liskov-substitution-principle/index.md)
+-   [**I**nterface Segregation Principle](../interface-segregation-principle/index.md)
+-   [**D**ependency Inversion Principle](../dependency-inversion-principle/index.md)
 
 Das Open-Closed Principle (OCP) ist ein Entwurfsprinzip, das ursprünglich von Bertrand Meyer eingeführt und später von Robert C. Martin wieder aufgegriffen und verfeinert wurde. Es bildet zusammen mit vier anderen Prinzipien das Akronym SOLID und steht für dessen zweiten Buchstaben. Es hat folgende Aussage:
 
@@ -50,7 +50,7 @@ Ich könnte mir vorstellen, für verschiedene Fahrzeugtypen unterschiedliche Imp
 
 ## Beispiele für das OCP aus der Java-Welt
 
-Vieles aus der [Java](/programmiersprachen/java/)-Welt befolgt das OCP: Die Methoden der Klasse `Object` wie `toString()`, `equals()` und `hashcode()` gehören dazu genauso wie die Interfaces `Comparable`, `Iterable`, `Runnable` oder `AutoCloseable`. Alle sind in ihrer Verwendung oder Bedeutung fest definiert und erhalten durch Ableitung oder Implementierung die gewünschte Funktionalität in der jeweiligen Klasse.
+Vieles aus der [Java](../java/index.md)-Welt befolgt das OCP: Die Methoden der Klasse `Object` wie `toString()`, `equals()` und `hashcode()` gehören dazu genauso wie die Interfaces `Comparable`, `Iterable`, `Runnable` oder `AutoCloseable`. Alle sind in ihrer Verwendung oder Bedeutung fest definiert und erhalten durch Ableitung oder Implementierung die gewünschte Funktionalität in der jeweiligen Klasse.
 
 ## OCP in Design Patterns
 

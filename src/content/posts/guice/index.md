@@ -8,7 +8,7 @@ description: "Google Guice ist ein leichtgewichtiges Framework für Dependency I
 image: "./Untitled-design2.jpg"
 ---
 
-Google Guice ist ein leichtgewichtiges Framework für [Dependency Injection](/entwicklung/dependency-injection/) (DI) in [Java](/programmiersprachen/java/) und damit eine gute Wahl für ein Java-Programm, das ohne ein Framework wie Spring oder eine Java-EE-Implementierung entwickelt wird.
+Google Guice ist ein leichtgewichtiges Framework für [Dependency Injection](../dependency-injection/index.md) (DI) in [Java](../java/index.md) und damit eine gute Wahl für ein Java-Programm, das ohne ein Framework wie Spring oder eine Java-EE-Implementierung entwickelt wird.
 
 ## Begrifflichkeiten und Zusammenhänge
 
@@ -95,7 +95,7 @@ class Module extends AbstractModule {
 }
 ```
 
-Ersetzt man das `Module` durch diese Variante, schlägt der Test fehl, da sich hinter allen drei Feldern nun die gleiche Variante verbirgt. Um den Test zu korrigieren, ersetzt man den [AssertJ](/werkzeuge/assertj/)-Aufruf `isNotSameAs()` durch `isSameAs()`.
+Ersetzt man das `Module` durch diese Variante, schlägt der Test fehl, da sich hinter allen drei Feldern nun die gleiche Variante verbirgt. Um den Test zu korrigieren, ersetzt man den [AssertJ](../assertj/index.md)-Aufruf `isNotSameAs()` durch `isSameAs()`.
 
 Für Webapplikationen gibt es neben dem Default Scope, der in jedes Feld eine neue Instanz einschleust, und dem Singleton-Scope auch die Scopes *Session* und *Request*. Neben der Deklaration im Binding ist es auch möglich, den Scope an die Implementierung zu hängen, d.h. die Klasse `Clazz` mit `@Singleton` respektive `@SessionScoped` oder `@RequestScoped` zu annotieren.
 
@@ -207,7 +207,7 @@ Die Annotation ist nicht erforderlich, aber eine gute Idee, da ein `Float` etwas
 
 ## Bindung an einen parametrisierten Konstruktor
 
-Die Bindung an Instanzen lässt sich auch nutzen, um Guice einen parametrisierten Konstruktor zur Instanzierung zuzuweisen. Die Annotation `@Value` stammt von [Lombok](/werkzeuge/lombok/). Sie erzeugt automatisch Getter und einen Konstruktor für die deklarierten Felder und wurde hier der Übersichtlichkeit halber verwendet.
+Die Bindung an Instanzen lässt sich auch nutzen, um Guice einen parametrisierten Konstruktor zur Instanzierung zuzuweisen. Die Annotation `@Value` stammt von [Lombok](../lombok/index.md). Sie erzeugt automatisch Getter und einen Konstruktor für die deklarierten Felder und wurde hier der Übersichtlichkeit halber verwendet.
 
 ```java
 interface Interface {}

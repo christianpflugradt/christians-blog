@@ -23,7 +23,7 @@ Das Muster folgt dem Motto „Ein Client, der Services benutzen möchte, sollte 
 
 Interfaces sind ein optionaler Teilnehmer in dem oben beschriebenen Geflecht und häufig die bessere Wahl. Übertragen auf das Echte-Welt-Beispiel möchte der junge Mensch nach seiner Führerscheinprüfung alle PKW fahren können, nicht nur ein bestimmtes Modell.
 
-DI fördert die Einhaltung zweier SOLID-Kriterien. Durch die Auslagerung der Verantwortung aus dem Client, konkrete Kenntnisse über die Instanzierung von Abhängigkeiten zu haben, kann dieser eher dem [Single Responsibility Principle](/entwicklung/single-responsibility-principle/) (SRP) genügen. Die Abstraktion durch Interfaces entspricht dem [Dependency Inversion Principle](/entwicklung/dependency-inversion-principle/) (DIP). Der Client besitzt keine Kenntnisse über die internen Funktionsweisen der Implementierungen, von denen er abhängt, sondern interagiert mit diesen nur über das festgelegte Interface. Dementsprechend wird das DIP verletzt, wenn der Client Abhängigkeiten als konkrete Implementierungen eingebunden hat. Einer Umsetzung von DI steht dies nicht im Weg.
+DI fördert die Einhaltung zweier SOLID-Kriterien. Durch die Auslagerung der Verantwortung aus dem Client, konkrete Kenntnisse über die Instanzierung von Abhängigkeiten zu haben, kann dieser eher dem [Single Responsibility Principle](../single-responsibility-principle/index.md) (SRP) genügen. Die Abstraktion durch Interfaces entspricht dem [Dependency Inversion Principle](../dependency-inversion-principle/index.md) (DIP). Der Client besitzt keine Kenntnisse über die internen Funktionsweisen der Implementierungen, von denen er abhängt, sondern interagiert mit diesen nur über das festgelegte Interface. Dementsprechend wird das DIP verletzt, wenn der Client Abhängigkeiten als konkrete Implementierungen eingebunden hat. Einer Umsetzung von DI steht dies nicht im Weg.
 
 ## Arten von Dependency Injection
 
@@ -37,7 +37,7 @@ Bei DI handelt es sich um eine Form von *Parameter Passing*, wobei in allen drei
 
 ## Umsetzung von Dependency Injection
 
-Das folgende Beispiel zeigt, wie Dependency Injection in [Java](/programmiersprachen/java/) ohne Einsatz eines Frameworks umgesetzt werden kann. Um den Einsatz von Reflection auf ein Minimum zu begrenzen, habe ich den Ansatz der Interface Injection gewählt.
+Das folgende Beispiel zeigt, wie Dependency Injection in [Java](../java/index.md) ohne Einsatz eines Frameworks umgesetzt werden kann. Um den Einsatz von Reflection auf ein Minimum zu begrenzen, habe ich den Ansatz der Interface Injection gewählt.
 
 ```java
 interface Dep1 { void doSmth(); }
@@ -176,9 +176,9 @@ Das Beispiel oben hat viele Schwächen:
 -   Constructor und Setter Injection werden nicht unterstützt
 -   Jede neue Abhängigkeit erfordert ein weiteres Interface, Code im Injector und die Eintragung in eine oder mehrere Konfigurationen
 
-Grundsätzlich ist es besser, ein bestehendes DI-Framework zu verwenden, als eines selbst zu schreiben. Wer in Java kein großes Framework wie eine JEE-Implementierung oder *Spring* einsetzen möchte, kann [Guice](/werkzeuge/guice/) für DI verwenden. Für [Python](/programmiersprachen/python/) gibt es *PyContainer*, für [Ruby](/programmiersprachen/ruby/) *Copland* und für [Perl](/programmiersprachen/perl/) *Bread::Board*. Das [JavaScript](/programmiersprachen/javascript/)-Framework *Angular* setzt DI ein, ebenso wie das [PHP](/programmiersprachen/php/)-Framework *Symfony*.
+Grundsätzlich ist es besser, ein bestehendes DI-Framework zu verwenden, als eines selbst zu schreiben. Wer in Java kein großes Framework wie eine JEE-Implementierung oder *Spring* einsetzen möchte, kann [Guice](../guice/index.md) für DI verwenden. Für [Python](../python/index.md) gibt es *PyContainer*, für [Ruby](../ruby/index.md) *Copland* und für [Perl](../perl/index.md) *Bread::Board*. Das [JavaScript](../javascript/index.md)-Framework *Angular* setzt DI ein, ebenso wie das [PHP](../php/index.md)-Framework *Symfony*.
 
-In [Java](/programmiersprachen/java/) empfinde ich einen deklarativen Ansatz über Annotationen als wesentlich angenehmer, als die Umsetzung über „herkömmlichen Code“ oder XML-Konfiguration, was meist deutlich textlastiger ist. In einem Spring-Projekt hatte ich kürzlich für eine komplexe Datenstruktur einen Cache eingeführt, der prototypisch in mehreren Varianten mit *Guava*, *Redis* und *Apache Ignite* implementiert war. Durch die DI-Unterstützung von Spring konnte ich von einer Variante auf eine andere umstellen, indem ich nur die Deklaration *@Primary* von der vorherig verwendeten Implementierung entfernt und bei der neu ausgewählten Implementierung eingetragen habe.
+In [Java](../java/index.md) empfinde ich einen deklarativen Ansatz über Annotationen als wesentlich angenehmer, als die Umsetzung über „herkömmlichen Code“ oder XML-Konfiguration, was meist deutlich textlastiger ist. In einem Spring-Projekt hatte ich kürzlich für eine komplexe Datenstruktur einen Cache eingeführt, der prototypisch in mehreren Varianten mit *Guava*, *Redis* und *Apache Ignite* implementiert war. Durch die DI-Unterstützung von Spring konnte ich von einer Variante auf eine andere umstellen, indem ich nur die Deklaration *@Primary* von der vorherig verwendeten Implementierung entfernt und bei der neu ausgewählten Implementierung eingetragen habe.
 
 ## Vorteile von Dependency Injection
 

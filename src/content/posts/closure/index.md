@@ -14,7 +14,7 @@ Das Konzept der Closure ist in den 1960ern im Rahmen des *Lambda-Kalküls* entwi
 
 ## Eine nähere Betrachtung
 
-Das folgende Beispiel ist in [JavaScript](/programmiersprachen/javascript/) geschrieben, da diese Sprache von Closures intensiv Gebrauch macht und diese vollständig unterstützt.
+Das folgende Beispiel ist in [JavaScript](../javascript/index.md) geschrieben, da diese Sprache von Closures intensiv Gebrauch macht und diese vollständig unterstützt.
 
 ```javascript
 let zahl = (function() {
@@ -42,21 +42,21 @@ Das alleine macht `zahl` aber noch nicht zu einer Closure. Schaut man sich die z
 
 ## Lexikalische vs. dynamische Bindung
 
-Sprechen wir von Closure, dann meinen wir genau genommen lexikalische Closure. Der Begriff bezieht sich auf den Sichtbarkeitsbereich der Variablen, die als *State* über die Closure gebunden werden können. Die meisten bekannten Programiersprachen unterstützen ausschließlich lexikalisch gebundene Variablen. Sehr wenige Sprachen verwenden nur dynamisch gebundene Variablen und einige wenige überlassen dem Entwickler bei der Deklaration die Wahl, ob die Variable lexikalisch oder dynamisch gebunden werden soll. Ein bekannter Vertreter der letzten Variante ist die Sprache [Perl](/programmiersprachen/perl/).
+Sprechen wir von Closure, dann meinen wir genau genommen lexikalische Closure. Der Begriff bezieht sich auf den Sichtbarkeitsbereich der Variablen, die als *State* über die Closure gebunden werden können. Die meisten bekannten Programiersprachen unterstützen ausschließlich lexikalisch gebundene Variablen. Sehr wenige Sprachen verwenden nur dynamisch gebundene Variablen und einige wenige überlassen dem Entwickler bei der Deklaration die Wahl, ob die Variable lexikalisch oder dynamisch gebunden werden soll. Ein bekannter Vertreter der letzten Variante ist die Sprache [Perl](../perl/index.md).
 
-Lexikalische Bindung bedeutet Bindung an den Quellcode. Dynamische Bindung bedeutet Bindung an die Ausführungsschicht zur Laufzeit. Die für Closures relevante lexikalische Bindung unterstützt je nach Sprache ganz verschiedene Sichtbarkeitsbereiche. So gibt es in [Java](/programmiersprachen/java/) mehrere Varianten von lokalen Variablen: Eine lokale Variable kann innerhalb einer Methode gelten, sie kann aber auch nur innerhalb eines Blockes gültig sein, so dass in einem nachfolgenden Block in derselben Methode eine zweite Variable mit dem gleichen Namen deklariert werden kann. Diese beiden Variablen teilen sich dann den Namen, haben aber ansonsten keinen Bezug zueinander. In anderen Sprachen gibt es globale Variablen, die überall verfügbar sind und Variablen, die nur innerhalb eines Moduls global sind.
+Lexikalische Bindung bedeutet Bindung an den Quellcode. Dynamische Bindung bedeutet Bindung an die Ausführungsschicht zur Laufzeit. Die für Closures relevante lexikalische Bindung unterstützt je nach Sprache ganz verschiedene Sichtbarkeitsbereiche. So gibt es in [Java](../java/index.md) mehrere Varianten von lokalen Variablen: Eine lokale Variable kann innerhalb einer Methode gelten, sie kann aber auch nur innerhalb eines Blockes gültig sein, so dass in einem nachfolgenden Block in derselben Methode eine zweite Variable mit dem gleichen Namen deklariert werden kann. Diese beiden Variablen teilen sich dann den Namen, haben aber ansonsten keinen Bezug zueinander. In anderen Sprachen gibt es globale Variablen, die überall verfügbar sind und Variablen, die nur innerhalb eines Moduls global sind.
 
 ## Closure vs. Objekt
 
 Closures kommen ursprünglich aus der funktionalen Programmierung. Kurioserweise ist die Vermeidung von Seiteneffekten und (*mutable*) *State* ein zentrales Element funktionaler Programmierung, während Closures sich ja gerade über ihren *State* definieren.
 
-Davon ab kann man sagen, dass in einer objektorientieren Programmiersprache alles, was als Closure formuliert werden kann, auch ohne Closure abgebildet werden kann. Wie das eingangs gezeigte [JavaScript](/programmiersprachen/javascript/)-Beispiel demonstriert, kann eine Komposition von Closures allerdings auch ganze Objekte abbilden.
+Davon ab kann man sagen, dass in einer objektorientieren Programmiersprache alles, was als Closure formuliert werden kann, auch ohne Closure abgebildet werden kann. Wie das eingangs gezeigte [JavaScript](../javascript/index.md)-Beispiel demonstriert, kann eine Komposition von Closures allerdings auch ganze Objekte abbilden.
 
 ## Vorteile einer Closure
 
 Grundsätzlich ermöglichen Closures eine Kapselung, die in einigen Sprachen auf anderem Wege nur schwer erreicht werden kann. Möchte man z.B. in JavaScript eine Information global verwalten können, so gelingt dies nur per Definition einer globalen Variable. Die Validität einer Operation an dieser globalen Variable kann in dem Fall aber nicht sichergestellt werden, da diese Variable von überall auf einen beliebigen Wert gesetzt werden kann. Über eine Closure ist es hingegen möglich, den Wert nur über definierte zulässige Operationen zu manipulieren. Das JavaScript-Beispiel oben könnte mit Leichtigkeit dahingehend erweitert werden, dass zu jedem Zeitpunkt gewährleistet ist, dass der Wert der Zahl immer zwischen 0 und 100 verbleibt.
 
-Je stärker Objektorientierung in einer Sprache vorhanden ist, desto geringer wiegt der Kapselungsvorteil einer Closure. Sprachen wie [Java](/programmiersprachen/java/) erlauben es für Felder und Methoden die Sichtbarkeit in mehreren Stufen festzulegen und damit die gleiche Kapselung zu erreichen wie mit einer Closure. In [Python](/programmiersprachen/python/) hingegen, einer multiparadigmatischen Sprache mit umfangreicher Unterstützung für Objektorientierung, gibt es keine wirklich privaten Felder und Methoden, so dass mit Closures eine effektivere Kapselung erreicht werden kann.
+Je stärker Objektorientierung in einer Sprache vorhanden ist, desto geringer wiegt der Kapselungsvorteil einer Closure. Sprachen wie [Java](../java/index.md) erlauben es für Felder und Methoden die Sichtbarkeit in mehreren Stufen festzulegen und damit die gleiche Kapselung zu erreichen wie mit einer Closure. In [Python](../python/index.md) hingegen, einer multiparadigmatischen Sprache mit umfangreicher Unterstützung für Objektorientierung, gibt es keine wirklich privaten Felder und Methoden, so dass mit Closures eine effektivere Kapselung erreicht werden kann.
 
 Je nach Sprache und Stil kann es auch einfach eleganter sein, eine Funktionalität als Closure abzubilden anstatt den State einer Klasse zu erweitern oder eine neue Klasse zu definieren. Zufallsfunktionen beispielsweise verlangen oftmals einen Startwert (*Seed*), der sich wunderbar in einer Closure kapseln lässt.
 
@@ -80,7 +80,7 @@ Ermöglicht eine Sprache es, Funktionen als Parameter an andere Funktionen zu ü
 
 ## Closures in verschiedenen Programmiersprachen
 
-Viele Sprachen unterstützen Closures. Die nachfolgenden Beispiele zeigen, wie Closures in [JavaScript](/programmiersprachen/javascript/), [Python](/programmiersprachen/python/), [Go](/programmiersprachen/go/), [Ruby](/programmiersprachen/ruby/) und [Java](/programmiersprachen/java/) umgesetzt werden können. Ziel der Implementierungen ist es, zehn Zahlen der Fibonacci-Folge wie folgt auszugeben:
+Viele Sprachen unterstützen Closures. Die nachfolgenden Beispiele zeigen, wie Closures in [JavaScript](../javascript/index.md), [Python](../python/index.md), [Go](../go/index.md), [Ruby](../ruby/index.md) und [Java](../java/index.md) umgesetzt werden können. Ziel der Implementierungen ist es, zehn Zahlen der Fibonacci-Folge wie folgt auszugeben:
 
 ```text
 fib 1
@@ -99,7 +99,7 @@ Dies soll alleine durch den zehnmaligen Aufruf einer Closure erreicht werden.
 
 ### JavaScript
 
-Closures sind elementarer Bestandteil der Sprache [JavaScript](/programmiersprachen/javascript/). Da Funktionen in [JavaScript](/programmiersprachen/javascript/) immer Zugriff auf den übergeordneten Sichtbarkeitsbereich haben, kann man strenggenommen sogar sagen, dass jede Funktion in [JavaScript](/programmiersprachen/javascript/) eine Closure ist.
+Closures sind elementarer Bestandteil der Sprache [JavaScript](../javascript/index.md). Da Funktionen in [JavaScript](../javascript/index.md) immer Zugriff auf den übergeordneten Sichtbarkeitsbereich haben, kann man strenggenommen sogar sagen, dass jede Funktion in [JavaScript](../javascript/index.md) eine Closure ist.
 
 ```javascript
 fib = fibonacci();
@@ -120,7 +120,7 @@ function fibonacci() {
 
 ### Python
 
-[Python](/programmiersprachen/python/) bietet seit Python 3 mit dem Keyword `nonlocal` Unterstützung für Closures. Ohne dieses Schlüsselwort würden im nachfolgenden Beispiel die Variablen `prv` und `nxt` innerhalb Funktion `nextfib` als lokale Variablen dieser Funktion gelten.
+[Python](../python/index.md) bietet seit Python 3 mit dem Keyword `nonlocal` Unterstützung für Closures. Ohne dieses Schlüsselwort würden im nachfolgenden Beispiel die Variablen `prv` und `nxt` innerhalb Funktion `nextfib` als lokale Variablen dieser Funktion gelten.
 
 ```python
 def fibonacci():
@@ -141,7 +141,7 @@ for i in range(0, 10):
 
 ### Go
 
-[Go](/programmiersprachen/go/) unterstützt von Anfang an *higher-order functions* und auch Closures.
+[Go](../go/index.md) unterstützt von Anfang an *higher-order functions* und auch Closures.
 
 ```cpp
 package main
@@ -168,7 +168,7 @@ func main() {
 
 ### Ruby
 
-In [Ruby](/programmiersprachen/ruby/) lassen sich Closures z.B. mit Lambdas umsetzen.
+In [Ruby](../ruby/index.md) lassen sich Closures z.B. mit Lambdas umsetzen.
 
 ```ruby
 def fibonacci
@@ -187,7 +187,7 @@ fib = fibonacci
 
 ### Java
 
-Mit der Einführung von Lambdas in Java 8 lassen sich auch Closures in [Java](/programmiersprachen/java/) abbilden. Die Umsetzung ist ein wenig umständlicher, da in Lambda-Ausdrücken verwendete Variablen *effectively final* sein müssen und daher am besten mit einer *local inner class* gearbeitet wird.
+Mit der Einführung von Lambdas in Java 8 lassen sich auch Closures in [Java](../java/index.md) abbilden. Die Umsetzung ist ein wenig umständlicher, da in Lambda-Ausdrücken verwendete Variablen *effectively final* sein müssen und daher am besten mit einer *local inner class* gearbeitet wird.
 
 ```java
 public class Closure {

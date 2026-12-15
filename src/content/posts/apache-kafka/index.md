@@ -10,7 +10,7 @@ image: "./Untitled-design.jpg"
 
 Apache Kafka ist ein verteiltes System zur Verarbeitung von Datenströmen, das auf hohen Datendurchsatz, geringe Latenzen und Echtzeitverarbeitung optimiert ist. Dafür setzt es auf ein TCP-basiertes binäres und auf Effizienz optimiertes Protokoll, das Nachrichten gruppiert, um den Datenoverhead zu minimieren.
 
-Apache Kafka wurde ursprünglich bei LinkedIn entwickelt und 2011 an die Apache Software Foundation übergeben und quelloffen gemacht. Es ist in [Java](/programmiersprachen/java/) und *Scala* geschrieben und nach dem bekannten Autor Franz Kafka benannt.
+Apache Kafka wurde ursprünglich bei LinkedIn entwickelt und 2011 an die Apache Software Foundation übergeben und quelloffen gemacht. Es ist in [Java](../java/index.md) und *Scala* geschrieben und nach dem bekannten Autor Franz Kafka benannt.
 
 > I thought that since Kafka was a system optimized for writing using a writer’s name would make sense. I had taken a lot of lit classes in college and liked Franz Kafka. Plus the name sounded cool for an open source project.
 >
@@ -22,7 +22,7 @@ Kafka ist in ein *Publish-Subscribe Messaging System*. Nachrichten, die mit ande
 
 ### Nachrichten
 
-Eine Nachricht kann einem primitiven Wert wie einem String in [Java](/programmiersprachen/java/) entsprechen, oder ein serialisiertes Objekt beinhalten. Üblicherweise werden [Java](/programmiersprachen/java/)-Objekte als JSON-Strukturen in Kafka-Nachrichten abgebildet.
+Eine Nachricht kann einem primitiven Wert wie einem String in [Java](../java/index.md) entsprechen, oder ein serialisiertes Objekt beinhalten. Üblicherweise werden [Java](../java/index.md)-Objekte als JSON-Strukturen in Kafka-Nachrichten abgebildet.
 
 Eine Nachricht besteht aus einem Key und einem Value. Der eigentliche Inhalt der Nachricht steht im Value, während der Key verwendet werden kann, um eine Nachricht eindeutig zu identifizieren.
 
@@ -76,7 +76,7 @@ Neben der Zeit als Kriterium kann auch eine maximale Größe für ein Topic fest
 
 ## Log Compaction
 
-In einem Szenario, in dem über Kafka Stammdatenänderungen in Form von vollständigen Datensätzen publiziert werden, sind vorherige Stände der gleichen [Entität](/architektur/domain-driven-design-entity-aggregate-und-domain-service/) in der Regel uninteressant, da das neueste Update alle relevanten Informationen beinhaltet. In diesem Fall kann Log Compaction für ein Topic aktiviert werden. Diese Einstellung sorgt dafür, dass ältere Versionen eines Datensatzes automatisch aufgeräumt werden. Damit dies funktioniert, muss ein Datensatz eindeutig über den Nachrichten-Key identifizierbar sein. Neue Informationen werden über den gleichen Key (innerhalb des Topics) publiziert, womit vorherige Nachrichten mit demselben Key zur Löschung freigegeben werden.
+In einem Szenario, in dem über Kafka Stammdatenänderungen in Form von vollständigen Datensätzen publiziert werden, sind vorherige Stände der gleichen [Entität](../domain-driven-design-entity-aggregate-und-domain-service/index.md) in der Regel uninteressant, da das neueste Update alle relevanten Informationen beinhaltet. In diesem Fall kann Log Compaction für ein Topic aktiviert werden. Diese Einstellung sorgt dafür, dass ältere Versionen eines Datensatzes automatisch aufgeräumt werden. Damit dies funktioniert, muss ein Datensatz eindeutig über den Nachrichten-Key identifizierbar sein. Neue Informationen werden über den gleichen Key (innerhalb des Topics) publiziert, womit vorherige Nachrichten mit demselben Key zur Löschung freigegeben werden.
 
 Soll ein Datensatz eines „compacted“ Topics komplett gelöscht werden, so kann eine Nachricht mit dem entsprechenden Key und einem Value von null publiziert werden. Eine solche Nachricht wird als Tombstone bezeichnet.
 
@@ -96,9 +96,9 @@ Folgend sind tabellarisch aufgelistet weitere Themen, die bei Einführung von Ka
 
 ## Ein Beispiel mit Spring Kafka
 
-Auf GitHub habe ich eine minimale Spring-Boot-Anwendung mit [Kotlin](/programmiersprachen/kotlin/) gebaut, die Nachrichten an Kafka publiziert und konsumiert. Für diese Anwendung habe ich mehrere [Testcontainers](/werkzeuge/testcontainers/)-Tests geschrieben, die diesen Vorgang demonstrieren und auch das Verhalten eines Dead Letter Handlers abbilden. In einem weiteren Test wird die zuverlässige Massenverarbeitung von Nachrichten abgetestet. Mit meinem knapp vier Jahre alten MacBook Pro werden im Test zehntausend Nachrichten binnen ca. 1,3 Sekunden publiziert und direkt wieder konsumiert.
+Auf GitHub habe ich eine minimale Spring-Boot-Anwendung mit [Kotlin](../kotlin/index.md) gebaut, die Nachrichten an Kafka publiziert und konsumiert. Für diese Anwendung habe ich mehrere [Testcontainers](../testcontainers/index.md)-Tests geschrieben, die diesen Vorgang demonstrieren und auch das Verhalten eines Dead Letter Handlers abbilden. In einem weiteren Test wird die zuverlässige Massenverarbeitung von Nachrichten abgetestet. Mit meinem knapp vier Jahre alten MacBook Pro werden im Test zehntausend Nachrichten binnen ca. 1,3 Sekunden publiziert und direkt wieder konsumiert.
 
-Das Setup ist denkbar einfach. In der *application.yml* werden die in den Nachrichten verwendeten Klassen angegeben. Als einfache *POJOs* (Plain Old Java Objects) werden diese vom Standard-JsonSerializer/-Deserializer unterstützt. Die Adresse des einzelnen Brokers wird beim Hochfahren desselbigen im [Testcontainers](/werkzeuge/testcontainers/)-Test ermittelt. Das Topic wird über den in Spring Kafka enthaltenen `TopicBuilder` als [Java](/programmiersprachen/java/)–`Bean` angelegt.
+Das Setup ist denkbar einfach. In der *application.yml* werden die in den Nachrichten verwendeten Klassen angegeben. Als einfache *POJOs* (Plain Old Java Objects) werden diese vom Standard-JsonSerializer/-Deserializer unterstützt. Die Adresse des einzelnen Brokers wird beim Hochfahren desselbigen im [Testcontainers](../testcontainers/index.md)-Test ermittelt. Das Topic wird über den in Spring Kafka enthaltenen `TopicBuilder` als [Java](../java/index.md)–`Bean` angelegt.
 
 Der Producer verwendet `KafkaTemplate`, um die Instanz einer von vier Klassen in das konfigurierte Topic zu schreiben. Der Vorgang ist asynchron. Über ein Callback können im Erfolgs- oder Fehlerfall weitere Schritte durchgeführt werden, im Beispiel wird im Fehlerfall der Exception-Stacktrace nach standardout geschrieben:
 

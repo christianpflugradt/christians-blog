@@ -22,46 +22,46 @@ Eine Variable zeigt auf einen Wert. Sie referenziert ihn. Referenziert eine Vari
 
 Mit einer Nullreferenz kann in einer Bedingung sehr einfach und leicht erkennbar auf die Abwesenheit eines Wertes geprüft werden, wie die folgenden Beispiele verdeutlichen:
 
-In [C](/programmiersprachen/c/):
+In [C](../c/index.md):
 
 ```cpp
 if (foo == NULL)
 ```
 
-In [C#](/programmiersprachen/c-sharp/):
+In [C#](../c-sharp/index.md):
 
 ```csharp
 if (foo == null)
 ```
 
-In [Go](/programmiersprachen/go/):
+In [Go](../go/index.md):
 
 ```go
 if foo == nil
 ```
 
-In [Java](/programmiersprachen/java/):
+In [Java](../java/index.md):
 
 ```java
 if (foo == null)
 ```
 
-In [JavaScript](/programmiersprachen/javascript/):
+In [JavaScript](../javascript/index.md):
 
 ```javascript
 if (foo == null)
 ```
 
-In [Python](/programmiersprachen/python/):
+In [Python](../python/index.md):
 
 ```python
 if foo is None:
 ```
 
-Eine Nullreferenz kann auch zur verzögerten (`lazy`) Instanziierung verwendet werden, bei der ein Objekt erst dann erstellt wird, wenn es tatsächlich benötigt wird. In einigen Sprachen wie [C](/programmiersprachen/c/) und [Go](/programmiersprachen/go/) wird `null` auch zur Fehlerprüfung verwendet: Gibt eine Funktion, die beispielsweise eine Datenbankverbindung aufbauen soll, `null` zurück, so ist bei der Verarbeitung des Befehls ein Fehler aufgetreten. Über die allgemeine Abwesenheitsprüfung hinaus hat `null` in verschiedenen Kontexten domänenspezifische Bedeutungen:
+Eine Nullreferenz kann auch zur verzögerten (`lazy`) Instanziierung verwendet werden, bei der ein Objekt erst dann erstellt wird, wenn es tatsächlich benötigt wird. In einigen Sprachen wie [C](../c/index.md) und [Go](../go/index.md) wird `null` auch zur Fehlerprüfung verwendet: Gibt eine Funktion, die beispielsweise eine Datenbankverbindung aufbauen soll, `null` zurück, so ist bei der Verarbeitung des Befehls ein Fehler aufgetreten. Über die allgemeine Abwesenheitsprüfung hinaus hat `null` in verschiedenen Kontexten domänenspezifische Bedeutungen:
 
 -   In einer verketteten Liste zeigt `null` das Ende der Liste an, da der letzte Knoten keine weitere Referenz besitzt. Diese Konvention hilft dabei, die Struktur korrekt zu durchlaufen, ohne über das Ende hinauszugehen.
--   In [Go](/programmiersprachen/go/) blockiert ein `nil`-Channel jegliche Operationen, wodurch er effektiv deaktiviert ist. Dies wird häufig genutzt, um bestimmte `select`-Bedingungen gezielt auszuschalten, ohne den Code selbst zu ändern.
+-   In [Go](../go/index.md) blockiert ein `nil`-Channel jegliche Operationen, wodurch er effektiv deaktiviert ist. Dies wird häufig genutzt, um bestimmte `select`-Bedingungen gezielt auszuschalten, ohne den Code selbst zu ändern.
 -   Wenn ein Cache-Eintrag abläuft, wird er oft auf `null` gesetzt, um ihn als ungültig zu markieren. So können Programme erkennen, dass der Wert neu geladen werden muss, anstatt veraltete Daten zu verwenden.
 -   In *React* wird `null` häufig verwendet, um Komponenten bedingt nicht zu rendern. Durch die Rückgabe von `null` können Entwickler verhindern, dass eine Komponente in die Benutzeroberfläche geladen wird, falls sie nicht benötigt wird.
 
@@ -73,7 +73,7 @@ Dies bedeutet, dass theoretisch jede Variable vor ihrer Nutzung auf `null` gepr�
 
 Tools wie JaCoCo, die die Testabdeckung messen, erkennen nicht automatisch alle Randfälle, in denen `null` als Wert möglich ist. Dies kann eine trügerische Testabdeckung suggerieren, die Schwachstellen übersieht.
 
-Kommt es zu einer `NullPointerException`, wie sie in der Programmiersprache [Java](/programmiersprachen/java/) heißt, so ist selbst bei Vorliegen eines Stacktraces nicht garantiert, dass sich aus dem protokollierten Fehler die tatsächliche Ursache eindeutig erschließt.
+Kommt es zu einer `NullPointerException`, wie sie in der Programmiersprache [Java](../java/index.md) heißt, so ist selbst bei Vorliegen eines Stacktraces nicht garantiert, dass sich aus dem protokollierten Fehler die tatsächliche Ursache eindeutig erschließt.
 
 In Summe führt das Konzept der Nullreferenz zu erheblichem Mehraufwand in Entwicklung, Testing und Debugging und stellt eine häufige Fehlerquelle dar.
 
@@ -81,7 +81,7 @@ In Summe führt das Konzept der Nullreferenz zu erheblichem Mehraufwand in Entwi
 
 Software Craftmanship, geprägt von Persönlichkeiten wie *Robert C. Martin*, *Dave Thomas* und *Andy Hunt*, versteht Softwareentwicklung als Handwerk. Zentral dabei sind technische Exzellenz, stetiges Streben nach Verbesserung und das Schaffen hochwertigen, sauberen und wartbaren Codes.
 
-In vielen Fällen widerspricht der Einsatz von `null` diesen Grundsätzen direkt. Der Wert `null` verschleiert die eigentliche Absicht und erfordert Kommentare seitens des Autors oder Annahmen seitens der Person, die versucht, den Code zu verstehen. `null` stellt eine Art unausgesprochenen Vertrag dar, der von Entwicklerseite Annahmen verlangt, statt klare, explizite Bedingungen festzulegen. Während Software Craftsmanship Leitsätze wie das [Single Responsibility Principle](/entwicklung/single-responsibility-principle/) hochhält, wird `null` für alle möglichen Zwecke verwendet, wenn es gerade passt.
+In vielen Fällen widerspricht der Einsatz von `null` diesen Grundsätzen direkt. Der Wert `null` verschleiert die eigentliche Absicht und erfordert Kommentare seitens des Autors oder Annahmen seitens der Person, die versucht, den Code zu verstehen. `null` stellt eine Art unausgesprochenen Vertrag dar, der von Entwicklerseite Annahmen verlangt, statt klare, explizite Bedingungen festzulegen. Während Software Craftsmanship Leitsätze wie das [Single Responsibility Principle](../single-responsibility-principle/index.md) hochhält, wird `null` für alle möglichen Zwecke verwendet, wenn es gerade passt.
 
 Viele Entwickler preisen die Vorteile statischer Typisierung an: Klare Typdeklarationen fördern das Verständnis. Typfehler werden bereits zur Entwicklungs- oder Kompilierzeit erkannt. Typangaben fungieren als Dokumentation, erleichtern zukünftige Änderungen und verringern das Risiko typbasierter Fehler zur Laufzeit. Alle diese Vorteile werden durch die Möglichkeit einer Nullreferenz abgeschwächt, da jederzeit damit gerechnet werden muss, dass der Aufruf einer Methode scheitert, weil es sich um eine Nullreferenz handelt.
 
@@ -89,18 +89,18 @@ In Summe untergräbt `null` viele der Prinzipien, die Software Craftsmanship zu 
 
 ## Nicht-null-fähige Typen
 
-Viele moderne Sprachen bieten standardmäßig nicht-`null`-fähige Typen an, unterstützen aber weiterhin das Konzept der Nullreferenz. Das bietet einen großen Vorteil: Als Entwickler kann ich mich bewusst für den Einsatz von `null` entscheiden. Ist ein Typ `null`-fähig, so zeigt dies, dass der Einsatz von `null` bewusst in das Design integriert wurde. In Sprachen wie [Kotlin](/programmiersprachen/kotlin/) ermöglichen `null`-fähige Typen eine bessere Kompatibilität mit [Java](/programmiersprachen/java/)-Frameworks, die `null` voraussetzen, etwa in der Serialisierung oder [Dependency Injection](/entwicklung/dependency-injection/).
+Viele moderne Sprachen bieten standardmäßig nicht-`null`-fähige Typen an, unterstützen aber weiterhin das Konzept der Nullreferenz. Das bietet einen großen Vorteil: Als Entwickler kann ich mich bewusst für den Einsatz von `null` entscheiden. Ist ein Typ `null`-fähig, so zeigt dies, dass der Einsatz von `null` bewusst in das Design integriert wurde. In Sprachen wie [Kotlin](../kotlin/index.md) ermöglichen `null`-fähige Typen eine bessere Kompatibilität mit [Java](../java/index.md)-Frameworks, die `null` voraussetzen, etwa in der Serialisierung oder [Dependency Injection](../dependency-injection/index.md).
 
 Im Folgenden werden Beispiele für die Deklaration und Zuweisung einer `null`– und nicht-`null`-fähigen Variablen in verschiedenen Sprachen gezeigt. Viele Sprachen verwenden das Fragezeichen als Kennzeichnung für `null`-fähige Typen.
 
-In [Dart](/programmiersprachen/dart/):
+In [Dart](../dart/index.md):
 
 ```javascript
 String? nullable = null;
 String nonNullable = "foo";
 ```
 
-In [Kotlin](/programmiersprachen/kotlin/):
+In [Kotlin](../kotlin/index.md):
 
 ```java
 var nullable: String? = null
@@ -114,7 +114,7 @@ var nullable: String? = nil
 var nonNullable: String = "foo"
 ```
 
-In [TypeScript](/programmiersprachen/typescript/) mit strictNullChecks:
+In [TypeScript](../typescript/index.md) mit strictNullChecks:
 
 ```javascript
 let nullable: string | null = null;
@@ -135,7 +135,7 @@ Eine elegante Lösung für den Umgang mit fehlenden Werten stammt aus der Katego
 
 Monaden, vereinfacht gesprochen, lassen sich als Container für Werte und Berechnungen beschreiben. Der Typ `Maybe` (in vielen Sprachen auch als `Option` oder `Optional` bekannt) bietet einen solchen Container, der entweder einen Wert enthält oder leer ist.
 
-In Sprachen wie [Java](/programmiersprachen/java/) bieten solche Container Methoden, um festzustellen, ob sie einen Wert enthalten, diesen zu extrahieren oder bei Abwesenheit einen Standardwert zurückzugeben. In vielen Sprachen können Monaden mit Pattern Matching kombiniert werden, was die Lesbarkeit und Erweiterbarkeit des Codes verbessert, aber auch die Vollständigkeit der behandelten Randfälle durch den Compiler garantieren kann, wenn kein catch-all-Fall implementiert wird. In Sprachen wie [Java](/programmiersprachen/java/) und [Kotlin](/programmiersprachen/kotlin/) lässt sich dies durch den Einsatz von *Sealed Classes* erreichen.
+In Sprachen wie [Java](../java/index.md) bieten solche Container Methoden, um festzustellen, ob sie einen Wert enthalten, diesen zu extrahieren oder bei Abwesenheit einen Standardwert zurückzugeben. In vielen Sprachen können Monaden mit Pattern Matching kombiniert werden, was die Lesbarkeit und Erweiterbarkeit des Codes verbessert, aber auch die Vollständigkeit der behandelten Randfälle durch den Compiler garantieren kann, wenn kein catch-all-Fall implementiert wird. In Sprachen wie [Java](../java/index.md) und [Kotlin](../kotlin/index.md) lässt sich dies durch den Einsatz von *Sealed Classes* erreichen.
 
 Die folgenden Beispiele demonstrieren die Verwendung des Typs in unterschiedlichen Sprachen:
 
@@ -148,7 +148,7 @@ match foo with
 | None -> printfn "ist leer"
 ```
 
-In [Haskell](/programmiersprachen/haskell/):
+In [Haskell](../haskell/index.md):
 
 ```haskell
 checkFoo :: Maybe String -> String
@@ -161,7 +161,7 @@ main = do
   putStrLn (checkFoo foo)
 ```
 
-In [Java](/programmiersprachen/java/):
+In [Java](../java/index.md):
 
 ```java
 Optional<String> foo = Optional.of("foo");
@@ -171,7 +171,7 @@ foo.ifPresentOrElse(
 );
 ```
 
-In [Rust](/programmiersprachen/rust/):
+In [Rust](../rust/index.md):
 
 ```cpp
 let foo: Option<&str> = Some("foo");
@@ -191,7 +191,7 @@ In Scala:
  }
 ```
 
-Dass optionale Typen kein Alleinstellungsmerkmal moderner High-Level-Sprachen mit einem hohen Maß an Abstraktion sein müssen, demonstriert die Sprache [Rust](/programmiersprachen/rust/), die ähnlich performant wie [C](/programmiersprachen/c/) und [C++](/programmiersprachen/cpp/) ist und mittlerweile offiziell im Linux-Kernel Einzug erhalten hat.
+Dass optionale Typen kein Alleinstellungsmerkmal moderner High-Level-Sprachen mit einem hohen Maß an Abstraktion sein müssen, demonstriert die Sprache [Rust](../rust/index.md), die ähnlich performant wie [C](../c/index.md) und [C++](../cpp/index.md) ist und mittlerweile offiziell im Linux-Kernel Einzug erhalten hat.
 
 ## Fazit
 

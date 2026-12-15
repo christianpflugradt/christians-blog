@@ -8,15 +8,15 @@ description: "TypeScript ist eine funktionale und objektorientierte optional typ
 image: "./Untitled-design1.jpg"
 ---
 
-TypeScript ist eine funktionale und objektorientierte optional typisierte Programmiersprache, die zu [JavaScript](/programmiersprachen/javascript/) transpiliert wird und zugleich eine Obermenge derselbigen Sprache ist. Als Begründer der Sprache gilt der bei Microsoft angestellte dänische Software Engineer *Anders Hejlsberg*, der auch maßgeblich [C#](/programmiersprachen/c-sharp/) mitgestaltet hat.
+TypeScript ist eine funktionale und objektorientierte optional typisierte Programmiersprache, die zu [JavaScript](../javascript/index.md) transpiliert wird und zugleich eine Obermenge derselbigen Sprache ist. Als Begründer der Sprache gilt der bei Microsoft angestellte dänische Software Engineer *Anders Hejlsberg*, der auch maßgeblich [C#](../c-sharp/index.md) mitgestaltet hat.
 
 Nach zwei Jahren Entwicklungszeit wurde TypeScript im Jahr 2012 unter der Version 0.8 das erste Mal der Öffentlichkeit zugänglich gemacht. Die Version 1.0 erschien im Jahr 2014. Im gleichen Jahr ist der Quellcode von TypeScript zu GitHub umgezogen.
 
 ## Alleinstellungsmerkmale
 
-[JavaScript](/programmiersprachen/javascript/) war in seiner Anfangszeit nicht dafür konzipiert, Enterprise-Anwendungen zu bauen. Durch die Einführung eines Typensystems kompensiert TypeScript dies und schafft eine Sprache, mit der sich auch große Projekte mit einer Vielzahl von Entwicklern gut umsetzen lassen.
+[JavaScript](../javascript/index.md) war in seiner Anfangszeit nicht dafür konzipiert, Enterprise-Anwendungen zu bauen. Durch die Einführung eines Typensystems kompensiert TypeScript dies und schafft eine Sprache, mit der sich auch große Projekte mit einer Vielzahl von Entwicklern gut umsetzen lassen.
 
-Zwar gibt es auch andersweitige Bestreben wie *JSDoc* und *Flow*, [JavaScript](/programmiersprachen/javascript/) um Typinformationen zu erweitern, im Unterschied zu TypeScript hat sich aber keine der Alternativen weitläufig durchsetzen können.
+Zwar gibt es auch andersweitige Bestreben wie *JSDoc* und *Flow*, [JavaScript](../javascript/index.md) um Typinformationen zu erweitern, im Unterschied zu TypeScript hat sich aber keine der Alternativen weitläufig durchsetzen können.
 
 ## Einsatzbereiche
 
@@ -24,15 +24,15 @@ Die IDE Visual Studio Code, die Frameworks Angular, Circle.js, Ionic, Nestjs und
 
 ## Pros
 
-TypeScript bringt die wesentlichen Vorteile in seinen Design Goals auf den Punkt. Das Typensystem, durch das sich TypeScript auszeichnet, liefert zusätzliche Kontextinformationen und gibt bessere Strukturierungsmöglichkeiten für große Codebasen als reines [JavaScript](/programmiersprachen/javascript/). IDEs können Entwickler durch die Typinformationen besser unterstützen, etwa mit Warnungen oder Refactoring-Möglichkeiten. Die zusätzliche Typsicherheit erhöht die Wartbarkeit und ermöglicht eine leichtere Skalierung, auch können gegenüber [JavaScript](/programmiersprachen/javascript/) potenziell weniger Fehler entstehen.
+TypeScript bringt die wesentlichen Vorteile in seinen Design Goals auf den Punkt. Das Typensystem, durch das sich TypeScript auszeichnet, liefert zusätzliche Kontextinformationen und gibt bessere Strukturierungsmöglichkeiten für große Codebasen als reines [JavaScript](../javascript/index.md). IDEs können Entwickler durch die Typinformationen besser unterstützen, etwa mit Warnungen oder Refactoring-Möglichkeiten. Die zusätzliche Typsicherheit erhöht die Wartbarkeit und ermöglicht eine leichtere Skalierung, auch können gegenüber [JavaScript](../javascript/index.md) potenziell weniger Fehler entstehen.
 
 TypeScript hat unter anderem als Design-Ziele formuliert, auf Breaking Changes nach Möglichkeit zu verzichten und keine unkonventionellen Syntaxkonstrukte einzuführen, womit sich TypeScript gut für den kommerziellen Einsatz eignet.
 
-Die Sprache ist leicht zu erlernen, da die Syntaxerweiterungen gegenüber [JavaScript](/programmiersprachen/javascript/) sich an anderen populären Sprachen orientieren. Gleichzeitig profitiert TypeScript von dem riesigen Ökosystem und der ebenso großen Community von [JavaScript](/programmiersprachen/javascript/). TypeScript selbst ist mittlerweile so verbreitet, dass es von den gängigen [JavaScript](/programmiersprachen/javascript/)-Frameworks gute Unterstützung erfährt und es kein Problem ist, Entwickler mit TypeScript-Kenntnissen zu finden.
+Die Sprache ist leicht zu erlernen, da die Syntaxerweiterungen gegenüber [JavaScript](../javascript/index.md) sich an anderen populären Sprachen orientieren. Gleichzeitig profitiert TypeScript von dem riesigen Ökosystem und der ebenso großen Community von [JavaScript](../javascript/index.md). TypeScript selbst ist mittlerweile so verbreitet, dass es von den gängigen [JavaScript](../javascript/index.md)-Frameworks gute Unterstützung erfährt und es kein Problem ist, Entwickler mit TypeScript-Kenntnissen zu finden.
 
 Zwar implizieren zusätzliche Typinformationen erstmal mehr Code, durch eine gute Typinferenz kann aber auf explizite Deklaration verzichtet werden, wenn der Typ eindeutig abgeleitet werden kann, etwa bei Variablen und Rückgabewerten von Funktionen.
 
-TypeScript bietet neben Interfaces und Generics eine Menge zusätzlicher Hilfstypen, die gut zum [prototypenbasierten](/entwicklung/prototypenbasierte-programmierung/) Ansatz von [JavaScript](/programmiersprachen/javascript/) passen, etwa die Typen Partial, Required und Readonly, die alle Attribute einer Klasse entsprechend optional, verbindlich oder immutable machen. Die Verwendung einiger weiterer Typen demonstriert der nachfolgende Code:
+TypeScript bietet neben Interfaces und Generics eine Menge zusätzlicher Hilfstypen, die gut zum [prototypenbasierten](../prototypenbasierte-programmierung/index.md) Ansatz von [JavaScript](../javascript/index.md) passen, etwa die Typen Partial, Required und Readonly, die alle Attribute einer Klasse entsprechend optional, verbindlich oder immutable machen. Die Verwendung einiger weiterer Typen demonstriert der nachfolgende Code:
 
 ```javascript
 interface Foo {
@@ -75,7 +75,7 @@ Wie mächtig das Typensystem von TypeScript wirklich ist, wird einem am ehesten 
 
 ## Cons
 
-Als Obermenge von [JavaScript](/programmiersprachen/javascript/) erhöht TypeScript die Komplexität, da es insgesamt mehr Syntax gibt. Da gängige Webbrowser nur [JavaScript](/programmiersprachen/javascript/) unterstützen, erhöht TypeScript zugleich die Komplexität des Build-Prozesses, da es immer zu [JavaScript](/programmiersprachen/javascript/) transpiliert werden muss.
+Als Obermenge von [JavaScript](../javascript/index.md) erhöht TypeScript die Komplexität, da es insgesamt mehr Syntax gibt. Da gängige Webbrowser nur [JavaScript](../javascript/index.md) unterstützen, erhöht TypeScript zugleich die Komplexität des Build-Prozesses, da es immer zu [JavaScript](../javascript/index.md) transpiliert werden muss.
 
 TypeScript kann ein falsches Gefühl der Sicherheit vermitteln, da die Typsicherheit leicht ausgetrickst werden kann. Dies ist eine bewusste Design-Entscheidung und als Nicht-Ziel in den Design-Zielen formuliert. Der folgende Code verdeutlicht, wie aus einer vermeindlichen `String`-Property eine `Number` werden kann:
 

@@ -74,15 +74,15 @@ if (condition1) {
 
 Beide Alternativen haben gegenüber dem `if else` den Nachteil, dass jede Bedingung eine weitere Verschachtelungstiefe erfordert. Der Ternary Operator ist also Syntactic Sugar, der in einem ganz bestimmten Fall seinen Vorteil ausspielt: Wenn die Fallunterscheidung trivial ist.
 
-Ein grundsätzliches Problem beim Ternary Operator sehe ich darin, dass die Notation gänzlich anders ist als die des `if else`. Dadurch wird die Komplexität spürbar erhöht, denn nun können zwei völlig unterschiedliche Syntaxen das Gleiche ausdrücken. Dass es auch anders geht, zeigt die Sprache [Python](/programmiersprachen/python/), dort wird die Ternary Operation nämlich mit den Schlüsselwörtern `if` und `else` realisiert:
+Ein grundsätzliches Problem beim Ternary Operator sehe ich darin, dass die Notation gänzlich anders ist als die des `if else`. Dadurch wird die Komplexität spürbar erhöht, denn nun können zwei völlig unterschiedliche Syntaxen das Gleiche ausdrücken. Dass es auch anders geht, zeigt die Sprache [Python](../python/index.md), dort wird die Ternary Operation nämlich mit den Schlüsselwörtern `if` und `else` realisiert:
 
 ```python
 result = value1 if condition else value2
 ```
 
-Nicht jede Sprache unterstützt den Ternary Operator, [Go](/programmiersprachen/go/) z.B. verzichtet aufgrund der bekannten Nachteile bewusst darauf.
+Nicht jede Sprache unterstützt den Ternary Operator, [Go](../go/index.md) z.B. verzichtet aufgrund der bekannten Nachteile bewusst darauf.
 
-Ein weiteres Beispiel für Syntactic Sugar in Verzweigungen ist das Switch-Statement. Auch dieses hat seine Nachteile und ist nicht unumstritten. [Python](/programmiersprachen/python/) hat 30 Jahre lang, bis zur Einführung von Pattern Matching, auf ein Switch-ähnliches Konstrukt verzichtet, da die Abbildung von If-Else in [Python](/programmiersprachen/python/) prägnant genug ist.
+Ein weiteres Beispiel für Syntactic Sugar in Verzweigungen ist das Switch-Statement. Auch dieses hat seine Nachteile und ist nicht unumstritten. [Python](../python/index.md) hat 30 Jahre lang, bis zur Einführung von Pattern Matching, auf ein Switch-ähnliches Konstrukt verzichtet, da die Abbildung von If-Else in [Python](../python/index.md) prägnant genug ist.
 
 > Today’s syntactic sugar is tomorrow’s syntax
 
@@ -90,7 +90,7 @@ Dieses Zitat unbekannter Herkunft finde ich sehr treffend. Die wenigsten würden
 
 ## Strings
 
-Dass Strings auch nur Syntactic Sugar für Char-Arrays sind, zeigt die Sprache [C](/programmiersprachen/c/) sehr deutlich. Die folgenden Anweisungen in [C](/programmiersprachen/c/) führen dazu, dass 3x die Zeichenkette `hello` ausgegeben wird:
+Dass Strings auch nur Syntactic Sugar für Char-Arrays sind, zeigt die Sprache [C](../c/index.md) sehr deutlich. Die folgenden Anweisungen in [C](../c/index.md) führen dazu, dass 3x die Zeichenkette `hello` ausgegeben wird:
 
 ```cpp
 char string1[7] = {'h', 'e', 'l', 'l', 'o', '\n', '\0'};
@@ -101,14 +101,14 @@ printf(string2);
 printf(string3);
 ```
 
-Strings in [C++](/programmiersprachen/cpp/) sind Objekte und Objekte werden über den Aufruf eines Konstruktors erzeugt. Jedoch kann man sich über Syntactic Sugar den expliziten Konstruktoraufruf ersparen:
+Strings in [C++](../cpp/index.md) sind Objekte und Objekte werden über den Aufruf eines Konstruktors erzeugt. Jedoch kann man sich über Syntactic Sugar den expliziten Konstruktoraufruf ersparen:
 
 ```cpp
 std::string s = std::string("hello"); // klassischer Konstruktor
 std::string s = "hello"; // Syntactic Sugar
 ```
 
-In [Java](/programmiersprachen/java/), einer Sprache die sich syntaktisch sehr an [C](/programmiersprachen/c/) und [C++](/programmiersprachen/cpp/) orientiert hat, ist es sogar so, dass die Konstruktor-Variante bei Strings in der Regel unbeabsichtigte Nebeneffekte hat und daher fast immer die Kurzform verwendet werden sollte.
+In [Java](../java/index.md), einer Sprache die sich syntaktisch sehr an [C](../c/index.md) und [C++](../cpp/index.md) orientiert hat, ist es sogar so, dass die Konstruktor-Variante bei Strings in der Regel unbeabsichtigte Nebeneffekte hat und daher fast immer die Kurzform verwendet werden sollte.
 
 ```java
 var string1 = new String("hello"); // bad practice
@@ -119,7 +119,7 @@ Strings sind ein weiteres Beispiel für Syntactic Sugar, der sich zu einem Teil 
 
 ## Operatoren
 
-Einige Sprachen wie [Java](/programmiersprachen/java/) bieten vielfältige Möglichkeiten, eine Zahl um eins zu erhöhen:
+Einige Sprachen wie [Java](../java/index.md) bieten vielfältige Möglichkeiten, eine Zahl um eins zu erhöhen:
 
 ```java
 var n;
@@ -139,11 +139,11 @@ n=3;
 
 Bei den letzten drei dieser vier Varianten handelt es sich um Syntactic Sugar. Während die letzten zwei Varianten die Zahl um eins erhöhen, bzw. analog mit `--` den Wert um eins reduzieren, kann der Wert im `addition assignment` um einen beliebigen Ausdruck inkrementiert werden. Analog gibt es meist weitere Operatoren wie `-=`, `*=`, `/=` und `%=` (Subtraktion, Multiplikation, Division, Modulo/Rest).
 
-Ich empfinde `+=` und `-=` klar als Bereicherung, da sie die Intention der Anweisung hervorheben: Die Berechnung wird auf Basis des aktuellen Wertes durchgeführt. `n = n + 1` bringt das nicht so klar zum Ausdruck, insbesondere dann nicht wenn die Formel auf der rechten Seite komplexer ist, etwa `n = 3 * m - 4 / 1 + n`. Die Operatoren `*=`, `/=` und vor allem `%=` finde ich weniger wertvoll. Zum einen ist es konsequent, auch diese Operatoren als Zuweisung anzubieten, zum anderen kommen sie aber deutlich seltener zum Einsatz und Syntactic Sugar kann nur dann seine Stärke ausspielen, wenn die Syntax gut verständlich ist. Gerade der Operator `%=` könnte eher Verwirrung stiften, wenn man an die Bedeutung von `%` in einigen Sprachen oder Frameworks denkt, wie etwa in [Perl](/programmiersprachen/perl/) oder [Java](/programmiersprachen/java/) Server Pages (JSP).
+Ich empfinde `+=` und `-=` klar als Bereicherung, da sie die Intention der Anweisung hervorheben: Die Berechnung wird auf Basis des aktuellen Wertes durchgeführt. `n = n + 1` bringt das nicht so klar zum Ausdruck, insbesondere dann nicht wenn die Formel auf der rechten Seite komplexer ist, etwa `n = 3 * m - 4 / 1 + n`. Die Operatoren `*=`, `/=` und vor allem `%=` finde ich weniger wertvoll. Zum einen ist es konsequent, auch diese Operatoren als Zuweisung anzubieten, zum anderen kommen sie aber deutlich seltener zum Einsatz und Syntactic Sugar kann nur dann seine Stärke ausspielen, wenn die Syntax gut verständlich ist. Gerade der Operator `%=` könnte eher Verwirrung stiften, wenn man an die Bedeutung von `%` in einigen Sprachen oder Frameworks denkt, wie etwa in [Perl](../perl/index.md) oder [Java](../java/index.md) Server Pages (JSP).
 
-Die Operatoren `++` und `--` sind umstritten, insbesondere wenn sie wie in [Java](/programmiersprachen/java/) in zwei Varianten vorliegen. Beim *post increment* wird der Wert erst inkrementiert, wenn der aktuelle Ausdruck ausgewertet wurde. Beim *pre increment* wird der Wert vorher erhöht. Diese Differenzierung macht nur dann Sinn, wenn der Operator in Zuweisungen oder Bedingungen integriert wird, was stark zu Lasten der Lesbarkeit geht und außerdem einen Seiteneffekt darstellt. Denn durch das wiederholte Auswerten eines solchen Ausdrucks in einem Debugger beispielsweise ändert sich der Wert permanent. Vielfach wird es daher als Best Practice angesehen, diese Operatoren wenn überhaupt nur alleinstehend zu verwenden.
+Die Operatoren `++` und `--` sind umstritten, insbesondere wenn sie wie in [Java](../java/index.md) in zwei Varianten vorliegen. Beim *post increment* wird der Wert erst inkrementiert, wenn der aktuelle Ausdruck ausgewertet wurde. Beim *pre increment* wird der Wert vorher erhöht. Diese Differenzierung macht nur dann Sinn, wenn der Operator in Zuweisungen oder Bedingungen integriert wird, was stark zu Lasten der Lesbarkeit geht und außerdem einen Seiteneffekt darstellt. Denn durch das wiederholte Auswerten eines solchen Ausdrucks in einem Debugger beispielsweise ändert sich der Wert permanent. Vielfach wird es daher als Best Practice angesehen, diese Operatoren wenn überhaupt nur alleinstehend zu verwenden.
 
-Einige Sprachen, darunter [C++](/programmiersprachen/cpp/), [Python](/programmiersprachen/python/) und [Ruby](/programmiersprachen/ruby/), ermöglichen es Operatoren zu überladen. Dies klingt auf den ersten Blick praktisch, denn lange Rechenformeln mit Objekten sind nicht besonders gut lesbar. Ein einfaches Beispiel mit einem [Java](/programmiersprachen/java/)-BigDecimal verdeutlicht dies:
+Einige Sprachen, darunter [C++](../cpp/index.md), [Python](../python/index.md) und [Ruby](../ruby/index.md), ermöglichen es Operatoren zu überladen. Dies klingt auf den ersten Blick praktisch, denn lange Rechenformeln mit Objekten sind nicht besonders gut lesbar. Ein einfaches Beispiel mit einem [Java](../java/index.md)-BigDecimal verdeutlicht dies:
 
 ```java
 System.out.println(new BigDecimal(100)
@@ -205,15 +205,15 @@ Das Beispiel zeigt eindrucksvoll, dass Syntactic Sugar seinen Preis und auch die
 
 ## Alles ist Syntactic Sugar
 
-Es gibt keine formale Definition von Syntactic Sugar, und damit bleibt dieser Begriff Auslegungssache. Bytes sind Syntactic Sugar für Bits. Assembler ist Syntactic Sugar für Maschinencode. [C](/programmiersprachen/c/) ist Syntactic Sugar für Assembler. [Java](/programmiersprachen/java/) ist Syntactic Sugar für [C](/programmiersprachen/c/). Quellcode ist Syntactic Sugar für den Abstract Syntax Tree. Schleifen sind Syntactic Sugar für Goto-Statements. Potenz ist Syntactic Sugar für Multiplikation. Multiplikation ist Syntactic Sugar für Addition. Ampel ist Syntactic Sugar für Lichtzeichenanlage.
+Es gibt keine formale Definition von Syntactic Sugar, und damit bleibt dieser Begriff Auslegungssache. Bytes sind Syntactic Sugar für Bits. Assembler ist Syntactic Sugar für Maschinencode. [C](../c/index.md) ist Syntactic Sugar für Assembler. [Java](../java/index.md) ist Syntactic Sugar für [C](../c/index.md). Quellcode ist Syntactic Sugar für den Abstract Syntax Tree. Schleifen sind Syntactic Sugar für Goto-Statements. Potenz ist Syntactic Sugar für Multiplikation. Multiplikation ist Syntactic Sugar für Addition. Ampel ist Syntactic Sugar für Lichtzeichenanlage.
 
 Was letztlich als Syntactic Sugar bezeichnet wird hängt meiner Meinung nach davon ab, wie etabliert und verbreitet bestimmte Syntax ist, zu welchem Zeitpunkt sie es in eine Sprache geschafft hat und ob sie ein Problem allgemein gut adressiert oder eher bei Randfällen punktet. Syntactic Sugar ist wie Umgangssprache, ein Akronym oder eine Abkürzung.
 
-Die Anforderungen an Software sind vielfältig. Wenn man aber nicht gerade zu systemnahen Sprachen wie [C](/programmiersprachen/c/), [C++](/programmiersprachen/cpp/), [Go](/programmiersprachen/go/) oder [Rust](/programmiersprachen/rust/) greift, dann sollten Aspekte wie Lesbarkeit und Erweiterbarkeit einen sehr hohen Stellenwert haben und Performanceoptimierungen sind erstmal zweitrangig. Syntactic Sugar kann dazu sehr gut beitragen, oder das Gegenteil bewirken und zu *Syntactic Salt* werden, wenn es falsch eingesetzt oder ins Extreme getrieben wird. In diesem Artikel habe ich einige Beispiele und ihre Fallstricke aufgezeigt.
+Die Anforderungen an Software sind vielfältig. Wenn man aber nicht gerade zu systemnahen Sprachen wie [C](../c/index.md), [C++](../cpp/index.md), [Go](../go/index.md) oder [Rust](../rust/index.md) greift, dann sollten Aspekte wie Lesbarkeit und Erweiterbarkeit einen sehr hohen Stellenwert haben und Performanceoptimierungen sind erstmal zweitrangig. Syntactic Sugar kann dazu sehr gut beitragen, oder das Gegenteil bewirken und zu *Syntactic Salt* werden, wenn es falsch eingesetzt oder ins Extreme getrieben wird. In diesem Artikel habe ich einige Beispiele und ihre Fallstricke aufgezeigt.
 
-Folgende Fragen sollte ich stellen, wenn ich Syntactic Sugar einsetze: Macht der Einsatz von Syntactic Sugar an dieser Stelle den Code lesbarer, ausdrucksstärker, konziser? Ist das Vorgehen anerkannt, passt es zu gängigen Best Practices, können wir uns im Team darauf verständigen und werden auch Neuzugänge den Code gut verstehen können? Es gibt ganze Bibliotheken für Syntactic Sugar, wie etwa [Lombok](/werkzeuge/lombok/) in [Java](/programmiersprachen/java/), die sich, wenn man sich darauf einlässt, durch den kompletten Code ziehen und damit einen starken Impact haben. Die Frage ob dies eine gute oder schlechte Entscheidung ist, kann aber nur das Team selbst für sich individuell beantworten. Für Syntactic Sugar gilt wie für vieles: Die Dosis macht das Gift.
+Folgende Fragen sollte ich stellen, wenn ich Syntactic Sugar einsetze: Macht der Einsatz von Syntactic Sugar an dieser Stelle den Code lesbarer, ausdrucksstärker, konziser? Ist das Vorgehen anerkannt, passt es zu gängigen Best Practices, können wir uns im Team darauf verständigen und werden auch Neuzugänge den Code gut verstehen können? Es gibt ganze Bibliotheken für Syntactic Sugar, wie etwa [Lombok](../lombok/index.md) in [Java](../java/index.md), die sich, wenn man sich darauf einlässt, durch den kompletten Code ziehen und damit einen starken Impact haben. Die Frage ob dies eine gute oder schlechte Entscheidung ist, kann aber nur das Team selbst für sich individuell beantworten. Für Syntactic Sugar gilt wie für vieles: Die Dosis macht das Gift.
 
-Abschließen möchte ich mit einem Zitat des Erfinders der Sprache [Perl](/programmiersprachen/perl/):
+Abschließen möchte ich mit einem Zitat des Erfinders der Sprache [Perl](../perl/index.md):
 
 > To me, one of the most agonizing aspects of language design is coming up with a useful system of operators. To other language designers, this may seem like a silly thing to agonize over. After all, you can view all operators as mere syntactic sugar – operators are just funny looking function calls.
 >

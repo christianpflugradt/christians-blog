@@ -8,7 +8,7 @@ description: "Scheme ist eine vorrangig funktionale Sprache und ein Dialekt aus 
 image: "./Untitled-design1.jpg"
 ---
 
-Scheme ist eine vorrangig funktionale Sprache und ein Dialekt aus der Familie der Lisp-Sprachen. Ebenso wie später [Common Lisp](/programmiersprachen/common-lisp/) ist Scheme gewissermaßen ein Nachfolger des Dialektes *Maclisp*.
+Scheme ist eine vorrangig funktionale Sprache und ein Dialekt aus der Familie der Lisp-Sprachen. Ebenso wie später [Common Lisp](../common-lisp/index.md) ist Scheme gewissermaßen ein Nachfolger des Dialektes *Maclisp*.
 
 Die Arbeit an Scheme begann in den 1970er Jahren und sollte den beiden Erfindern, *Guy L. Steele Jr.* und *Gerald Jay Sussman*, vom *MIT AI Lab* dazu dienen, das 1973 erstmal beschriebene Aktorenmodell von *Carl Hewitt* zu verstehen. In Anlehnung an die Lisp-Dialekte *Planner* und *Conniver* hieß Scheme ursprünglich *Schemer*.
 
@@ -18,9 +18,9 @@ Es gibt diverse Implementierungen von Scheme, die die verschiedenen Standardisie
 
 ## Alleinstellungsmerkmale
 
-Scheme ist der erste Lisp-Dialekt, der *Tail Call Optimization*, einen *lexikalischen Scope* und *First-Class Continuation* umsetzte. Scheme ist sehr minimalistisch und damit in der Lisp-Welt das passende Gegenstück zum industriereifen [Common Lisp](/programmiersprachen/common-lisp/) mit seinem großen Ökosystem und dem mächtigen CLOS (*Common Lisp Object System*).
+Scheme ist der erste Lisp-Dialekt, der *Tail Call Optimization*, einen *lexikalischen Scope* und *First-Class Continuation* umsetzte. Scheme ist sehr minimalistisch und damit in der Lisp-Welt das passende Gegenstück zum industriereifen [Common Lisp](../common-lisp/index.md) mit seinem großen Ökosystem und dem mächtigen CLOS (*Common Lisp Object System*).
 
-Scheme ist auch mit etwa 50 Jahren eine recht alte Sprache, gegenüber [Common Lisp](/programmiersprachen/common-lisp/) fristet Scheme zwar ein Nischendasein, verliert aber nicht an Popularität und wird aktiv weiter spezifiziert, während andere zu damaliger Zeit populäre Sprachen wie die *ALGOL*-Sprachenfamilie mittlerweile ausgestorben sind.
+Scheme ist auch mit etwa 50 Jahren eine recht alte Sprache, gegenüber [Common Lisp](../common-lisp/index.md) fristet Scheme zwar ein Nischendasein, verliert aber nicht an Popularität und wird aktiv weiter spezifiziert, während andere zu damaliger Zeit populäre Sprachen wie die *ALGOL*-Sprachenfamilie mittlerweile ausgestorben sind.
 
 ## Einsatzbereiche
 
@@ -36,11 +36,11 @@ Haxima/Nazghul sind eine Engine und ein darin geschriebenes Computerspiel, welch
 
 ## Pros
 
-Scheme bringt die zahlreichen Vorteile eines Lisp-Dialektes mit, die ich schon in meinem Beitag über [Common Lisp](/programmiersprachen/common-lisp/) beschrieben habe. Dazu zählen die allgemeine Syntax und die Homoikonität. Ebenfalls aus der Lisp-Welt bringt die Sprache Macros und Metaprogrammierung mit. Scheme ist minimalistisch und dadurch sehr schnell in Gänze zu erlernen. Es ist klein genug, um sich gut fürs Skripting und den Einsatz im Embedded-Bereich zu eignen, vor allem, da einige Scheme-Interpreter den Code direkt in [C](/programmiersprachen/c/)-Code übersetzen. Scheme-Code wird nativ kompiliert und ist in der Ausführung sehr schnell. Viele Interpreter kommen mit einer REPL und einem Foreign-Interface, so dass Interaktion mit [C](/programmiersprachen/c/)-Code möglich sind und dadurch das Ökosystem erweitert wird.
+Scheme bringt die zahlreichen Vorteile eines Lisp-Dialektes mit, die ich schon in meinem Beitag über [Common Lisp](../common-lisp/index.md) beschrieben habe. Dazu zählen die allgemeine Syntax und die Homoikonität. Ebenfalls aus der Lisp-Welt bringt die Sprache Macros und Metaprogrammierung mit. Scheme ist minimalistisch und dadurch sehr schnell in Gänze zu erlernen. Es ist klein genug, um sich gut fürs Skripting und den Einsatz im Embedded-Bereich zu eignen, vor allem, da einige Scheme-Interpreter den Code direkt in [C](../c/index.md)-Code übersetzen. Scheme-Code wird nativ kompiliert und ist in der Ausführung sehr schnell. Viele Interpreter kommen mit einer REPL und einem Foreign-Interface, so dass Interaktion mit [C](../c/index.md)-Code möglich sind und dadurch das Ökosystem erweitert wird.
 
 ## Cons
 
-Zwar ist Scheme standardisiert, die unterschiedlichen Interpreter sind aber zueinander oft nicht kompatibel, was Portierungen erschwert. Im Gegensatz zu [Common Lisp](/programmiersprachen/common-lisp/) liegen in Scheme alle Funktionen in einem gemeinsamen Namensraum. Scheme fehlen gegenüber [Common Lisp](/programmiersprachen/common-lisp/) das gewachsene Ökosystem und die große Community. Beruflich Scheme zu seinem Schwerpunkt zu machen, dürfte ein sehr schwieriges Unterfangen werden.
+Zwar ist Scheme standardisiert, die unterschiedlichen Interpreter sind aber zueinander oft nicht kompatibel, was Portierungen erschwert. Im Gegensatz zu [Common Lisp](../common-lisp/index.md) liegen in Scheme alle Funktionen in einem gemeinsamen Namensraum. Scheme fehlen gegenüber [Common Lisp](../common-lisp/index.md) das gewachsene Ökosystem und die große Community. Beruflich Scheme zu seinem Schwerpunkt zu machen, dürfte ein sehr schwieriges Unterfangen werden.
 
 ## Datenblatt
 
