@@ -1,7 +1,7 @@
 include = [
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/repository-conventions/mise.toml?ref=62f990c541828ce0c2cdfedf4e89b10b0ce1fb65",
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/security/mise.toml?ref=62f990c541828ce0c2cdfedf4e89b10b0ce1fb65",
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/open-source-software/mise.toml?ref=62f990c541828ce0c2cdfedf4e89b10b0ce1fb65",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/repository-conventions/mise.toml?ref=66a10b5aaf9f1a3c1d334fe4e08a4742ae00b82e",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/security/mise.toml?ref=66a10b5aaf9f1a3c1d334fe4e08a4742ae00b82e",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/open-source-software/mise.toml?ref=66a10b5aaf9f1a3c1d334fe4e08a4742ae00b82e",
 ]
 
 [tools]
