@@ -24,11 +24,11 @@ jobs:
           experimental: true
           version: 2026.12.6
       - name: Audit the npm dependencies
-        uses: christianpflugradt/repository-catalog/actions/dependency-audit/npm@325ed6090bab6a071045b0d364d43ceafb72dee6 # updates/actions/dependency-audit
+        uses: christianpflugradt/repository-catalog/actions/dependency-audit/npm@301eca4671a6ac02709f9525460c50f11705a846 # updates/actions/dependency-audit
         with:
           directory: .
       - name: Report the findings
         if: ${{ !cancelled() }}
-        uses: christianpflugradt/repository-catalog/actions/dependency-audit/report@325ed6090bab6a071045b0d364d43ceafb72dee6 # updates/actions/dependency-audit
+        uses: christianpflugradt/repository-catalog/actions/dependency-audit/report@301eca4671a6ac02709f9525460c50f11705a846 # updates/actions/dependency-audit
         with:
           fail-on: ${{ env.AUDIT_FAIL_ON }}
