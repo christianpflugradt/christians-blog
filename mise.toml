@@ -14,5 +14,15 @@ description = "Fetch the locked npm dependencies for CI and Git hooks"
 run = "npm ci --ignore-scripts && npx --no -- astro sync"
 
 [tasks.format]
-description = "Format all source files"
-run = "echo 'No formatter configured'"
+description = "Format JavaScript and TypeScript sources"
+run = "git ls-files -z --cached --others --exclude-standard '*.ts' '*.tsx' '*.mts' '*.cts' '*.js' '*.jsx' '*.mjs' '*.cjs' | xargs -0 -r biome format --write"
+
+[tasks.lint]
+description = "Format, then lint and type-check TypeScript sources"
+run = [
+  "mise run format",
+  "git ls-files -z --cached --others --exclude-standard '*.ts' '*.tsx' '*.mts' '*.cts' '*.js' '*.jsx' '*.mjs' '*.cjs' | xargs -0 -r biome lint --config-path=biome.jsonc --vcs-enabled=false --max-diagnostics=none --error-on-warnings",
+  "node_modules/.bin/tsc --project tsconfig.json --noEmit --checkJs false",
+  "knip --config knip.jsonc --no-progress",
+  "knip --config knip.jsonc --no-progress --production",
+]
