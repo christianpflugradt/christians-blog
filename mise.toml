@@ -6,7 +6,7 @@ include = [
 
 [tools]
 "github:please-behave/cli" = "4.6.1"
-node = "26.15.0"
+node = "26.15.1"
 
 [tasks.setup]
 description = "Fetch the locked npm dependencies for CI and Git hooks"
