@@ -1,11 +1,16 @@
-import { defineCollection } from "astro:content";
-import { glob } from "astro/loaders";
-import { z } from "astro/zod";
+import { defineCollection } from 'astro:content'
+import { glob } from 'astro/loaders'
+import { z } from 'astro/zod'
 
-const generateId = ({ entry }: { entry: string }) => entry.split("/")[0];
+const generateId = ({ entry }: { entry: string }) =>
+  entry.split('/')[0] ?? entry
 
 const posts = defineCollection({
-  loader: glob({ pattern: "*/index.md", base: "./src/content/posts", generateId }),
+  loader: glob({
+    pattern: '*/index.md',
+    base: './src/content/posts',
+    generateId,
+  }),
   schema: ({ image }) =>
     z.object({
       title: z.string(),
@@ -15,15 +20,19 @@ const posts = defineCollection({
       image: image().optional(),
       imageAlt: z.string().optional(),
     }),
-});
+})
 
 const pages = defineCollection({
-  loader: glob({ pattern: "*/index.md", base: "./src/content/pages", generateId }),
+  loader: glob({
+    pattern: '*/index.md',
+    base: './src/content/pages',
+    generateId,
+  }),
   schema: z.object({
     title: z.string(),
     updated: z.date(),
     parent: z.string().optional(),
   }),
-});
+})
 
-export const collections = { posts, pages };
+export const collections = { posts, pages }

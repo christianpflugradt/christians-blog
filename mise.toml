@@ -2,6 +2,7 @@ include = [
   "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/repository-conventions/mise.toml?ref=a9929df34ea1f81a95adf58da3d499e9f6041ed6",
   "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/security/mise.toml?ref=a9929df34ea1f81a95adf58da3d499e9f6041ed6",
   "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/open-source-software/mise.toml?ref=a9929df34ea1f81a95adf58da3d499e9f6041ed6",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/typescript/mise.toml?ref=a9929df34ea1f81a95adf58da3d499e9f6041ed6",
 ]
 
 [tools]
@@ -10,7 +11,7 @@ node = "26.15.1"
 
 [tasks.setup]
 description = "Fetch the locked npm dependencies for CI and Git hooks"
-run = "npm ci --ignore-scripts"
+run = "npm ci --ignore-scripts && npx --no -- astro sync"
 
 [tasks.format]
 description = "Format all source files"

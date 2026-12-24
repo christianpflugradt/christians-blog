@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["plugins/markdown-links.mjs!", "src/pages/**/*.{astro,ts}!"],
+  "project": ["src/**/*.{ts,astro}!", "plugins/**/*.mjs!"],
+  "ignoreDependencies": [
+    // astro.config.mjs imports it, which the production analysis does not follow.
+    "@astrojs/markdown-satteri"
+  ]
+}
