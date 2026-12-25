@@ -6,7 +6,7 @@ include = [
 ]
 
 [tools]
-"github:please-behave/cli" = "4.7.0"
+"github:please-behave/cli" = "4.8.0"
 node = "26.15.1"
 
 [tasks.setup]
