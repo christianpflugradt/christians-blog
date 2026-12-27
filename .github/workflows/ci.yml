@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: christianpflugradt/repository-catalog/.github/workflows/ci-check.yml@c7998a3ecede205638fb9c160eeb904890fb5615 # updates/workflows/ci
+    uses: christianpflugradt/repository-catalog/.github/workflows/ci-check.yml@69f9cc74b6380c1fe1fc829a37230893f081e3bc # updates/workflows/ci
     secrets:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GATEWAY_URL: ${{ secrets.GATEWAY_URL }}

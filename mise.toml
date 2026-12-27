@@ -1,8 +1,8 @@
 include = [
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/repository-conventions/mise.toml?ref=c7998a3ecede205638fb9c160eeb904890fb5615",
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/security/mise.toml?ref=c7998a3ecede205638fb9c160eeb904890fb5615",
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/open-source-software/mise.toml?ref=c7998a3ecede205638fb9c160eeb904890fb5615",
-  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/typescript/mise.toml?ref=c7998a3ecede205638fb9c160eeb904890fb5615",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/repository-conventions/mise.toml?ref=69f9cc74b6380c1fe1fc829a37230893f081e3bc",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/security/mise.toml?ref=69f9cc74b6380c1fe1fc829a37230893f081e3bc",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/open-source-software/mise.toml?ref=69f9cc74b6380c1fe1fc829a37230893f081e3bc",
+  "git::https://github.com/christianpflugradt/repository-catalog.git//rulesets/typescript/mise.toml?ref=69f9cc74b6380c1fe1fc829a37230893f081e3bc",
 ]
 
 [tools]
