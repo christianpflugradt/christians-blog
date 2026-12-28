@@ -22,7 +22,7 @@ jobs:
         with:
           install_args: node
           experimental: true
-          version: 2026.12.14
+          version: 2026.12.15
       - name: Audit the npm dependencies
         uses: christianpflugradt/repository-catalog/actions/dependency-audit/npm@8423fa6f7029c5d74acf9170e6c871a1134c98fb # updates/actions/dependency-audit
         with:
