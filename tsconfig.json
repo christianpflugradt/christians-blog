@@ -4,6 +4,6 @@
     "noImplicitOverride": true,
     "noImplicitReturns": true
   },
-  "include": [".astro/types.d.ts", "**/*"],
+  "include": [".astro/types.d.ts", "**/*", "src/pages/.well-known/*.ts"],
   "exclude": ["dist"]
 }

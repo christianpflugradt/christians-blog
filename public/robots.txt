@@ -1,4 +1,32 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+# Bing: allow search, refuse the use of pages for AI training.
+User-Agent: __usage_ai-training
+Disallow: /
+
 Sitemap: https://christians-blog.pflugradts.de/sitemap.xml
