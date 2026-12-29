@@ -9,7 +9,7 @@ export default defineConfig({
   markdown: {
     processor: satteri({ mdastPlugins: [markdownLinks] }),
     shikiConfig: {
-      themes: { light: 'github-light', dark: 'github-dark' },
+      themes: { light: 'github-light-default', dark: 'github-dark-default' },
       defaultColor: false,
     },
   },
