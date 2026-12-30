@@ -10,7 +10,7 @@ retry_seconds = 60
 [[imports]]
 git = "https://github.com/christianpflugradt/repository-catalog.git"
 path = "rulesets/repository-conventions"
-ref = "b82e815300765fb3323e5800ef5b922ff6c41bda"
+ref = "02bd451faa88d86853c141a5a6e88ff9e59ea9a9"
 
 [imports.rule_parameters.agents-size]
 max_tokens = "2000"
@@ -21,7 +21,7 @@ scopes_file = ".please/commit-scopes.txt"
 [[imports]]
 git = "https://github.com/christianpflugradt/repository-catalog.git"
 path = "rulesets/security"
-ref = "b82e815300765fb3323e5800ef5b922ff6c41bda"
+ref = "02bd451faa88d86853c141a5a6e88ff9e59ea9a9"
 
 [imports.rule_parameters.dependency-audit-workflow]
 dependencies = "audited"
@@ -29,7 +29,7 @@ dependencies = "audited"
 [[imports]]
 git = "https://github.com/christianpflugradt/repository-catalog.git"
 path = "rulesets/open-source-software"
-ref = "b82e815300765fb3323e5800ef5b922ff6c41bda"
+ref = "02bd451faa88d86853c141a5a6e88ff9e59ea9a9"
 
 [imports.rule_parameters.license]
 target = "LICENSE"
@@ -37,16 +37,16 @@ target = "LICENSE"
 [[imports]]
 git = "https://github.com/christianpflugradt/repository-catalog.git"
 path = "rulesets/typescript"
-ref = "b82e815300765fb3323e5800ef5b922ff6c41bda"
+ref = "02bd451faa88d86853c141a5a6e88ff9e59ea9a9"
 
 [[adapter_imports]]
 id = "gemini-flash-lite"
 git = "https://github.com/christianpflugradt/repository-catalog.git"
 path = "adapters/gemini-flash-lite"
-ref = "b82e815300765fb3323e5800ef5b922ff6c41bda"
+ref = "02bd451faa88d86853c141a5a6e88ff9e59ea9a9"
 
 [[adapter_imports]]
 id = "gemini-flash"
 git = "https://github.com/christianpflugradt/repository-catalog.git"
 path = "adapters/gemini-flash"
-ref = "b82e815300765fb3323e5800ef5b922ff6c41bda"
+ref = "02bd451faa88d86853c141a5a6e88ff9e59ea9a9"
